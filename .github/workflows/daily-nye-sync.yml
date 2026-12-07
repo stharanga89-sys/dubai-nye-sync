@@ -1,0 +1,82 @@
+name: Daily NYE Dubai 2026/27 Sync
+
+on:
+  schedule:
+    # 03:00 UTC = 07:00 AM GST (Asia/Dubai, UTC+4) daily
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Run live scrapers & deduplication without POSTing to /api/sync'
+        required: false
+        type: boolean
+        default: false
+      force_post:
+        description: 'POST to /api/sync even if 0 deltas are detected'
+        required: false
+        type: boolean
+        default: false
+      ignore_cutoff:
+        description: 'Override the 2026-12-31 GST auto-stop cutoff (manual test only)'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: daily-nye-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Scrape & Sync NYE Deltas
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check 2026-12-31 GST auto-stop cutoff
+        id: cutoff
+        env:
+          IGNORE_CUTOFF: ${{ inputs.ignore_cutoff || false }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TODAY_GST="$(TZ='Asia/Dubai' date +%Y-%m-%d)"
+          echo "today_gst=${TODAY_GST}" >> "$GITHUB_OUTPUT"
+          if [[ "${IGNORE_CUTOFF}" != "true" && "${TODAY_GST}" > "2026-12-31" ]]; then
+            echo "expired=true" >> "$GITHUB_OUTPUT"
+            echo "Auto-stopped: GST date (${TODAY_GST}) is after 2026-12-31."
+            {
+              echo "## Daily NYE Sync — Auto-Stopped"
+              echo ""
+              echo "Current GST date (\`${TODAY_GST}\`) is after the \`2026-12-31\` NYE 2026/27 season cutoff. Skipping sync."
+            } >> "$GITHUB_STEP_SUMMARY"
+            if [[ "${GITHUB_EVENT_NAME}" == "schedule" ]]; then
+              gh workflow disable daily-nye-sync.yml -R "${GITHUB_REPOSITORY}" || true
+            fi
+          else
+            echo "expired=false" >> "$GITHUB_OUTPUT"
+            echo "Active season (GST date: ${TODAY_GST} <= 2026-12-31)."
+          fi
+
+      - name: Checkout repository
+        if: steps.cutoff.outputs.expired != 'true'
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12 (zero external dependencies)
+        if: steps.cutoff.outputs.expired != 'true'
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run zero-dependency NYE scrapers & delta sync
+        if: steps.cutoff.outputs.expired != 'true'
+        env:
+          SYNC_TOKEN: ${{ secrets.SYNC_TOKEN }}
+          LISTINGS_URL: https://dubai-concierge.stharanga89.workers.dev/api/listings.json
+          SYNC_URL: https://dubai-concierge.stharanga89.workers.dev/api/sync
+          DRY_RUN: ${{ inputs.dry_run || false }}
+          FORCE_POST: ${{ inputs.force_post || false }}
+          IGNORE_CUTOFF: ${{ inputs.ignore_cutoff || false }}
+        run: python3 scripts/sync_nye.py
