@@ -27,7 +27,7 @@ from typing import Any
 # Allow running as `python3 scripts/sync_nye.py` from repo root or scripts/
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from scrapers.alerts import monitor_mediaoffice, monitor_rta
+from scrapers.alerts import monitor_mediaoffice, monitor_palm_monorail, monitor_rta
 from scrapers.common import (
     Deduplicator,
     ScraperResult,
@@ -37,9 +37,12 @@ from scrapers.common import (
     now_gst,
     post_json,
 )
+from scrapers.emaar_monitor import monitor_emaar
 from scrapers.five_festive import scrape_five_festive
 from scrapers.newyeardubai import scrape_newyeardubai
+from scrapers.platinumlist import scrape_platinumlist
 from scrapers.uncoverdxb import scrape_uncoverdxb
+from scrapers.whatson_rss import monitor_whatson_rss
 
 CUTOFF_DATE_GST = dt.date(2026, 12, 31)
 DEFAULT_LISTINGS_URL = "https://dubai-concierge.stharanga89.workers.dev/api/listings.json"
@@ -132,19 +135,24 @@ def main() -> int:
 
     print(f"Loaded {len(existing_items)} existing live listings for deduplication.")
     existing_urls = {normalize_url(it.get("url", "")) for it in existing_items if it.get("url")}
+    existing_by_id = {it["id"]: it for it in existing_items if it.get("id")}
     dedup = Deduplicator(existing_items)
 
-    # 3. Execute all 5 live scrapers / alert monitors concurrently
+    # 3. Execute all 9 live scrapers / official monitors concurrently
     tasks = [
         ("rta.ae", monitor_rta),
         ("mediaoffice.ae", monitor_mediaoffice),
+        ("mydubainewyear.emaar.com", lambda: monitor_emaar(existing_by_id)),
+        ("palmmonorail.com", lambda: monitor_palm_monorail(existing_by_id)),
+        ("dubai.platinumlist.net", scrape_platinumlist),
         ("newyeardubai.ae", lambda: scrape_newyeardubai(existing_urls)),
         ("festive.fivehotelsandresorts.com", lambda: scrape_five_festive(existing_urls)),
         ("uncoverdxb.com/new-years-eve/", scrape_uncoverdxb),
+        ("whatson.ae/feed/", monitor_whatson_rss),
     ]
 
     results_by_name: dict[str, ScraperResult] = {}
-    with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=9) as pool:
         future_map = {pool.submit(fn): name for name, fn in tasks}
         for fut in concurrent.futures.as_completed(future_map):
             name = future_map[fut]
@@ -170,7 +178,16 @@ def main() -> int:
         upd_count = 0
         dup_count = 0
 
-        for cand in res.candidates:
+        for raw_cand in res.candidates:
+            cand = dict(raw_cand)
+            force_reason = cand.pop("_force_update_reason", None)
+
+            if force_reason:
+                delta_items.append(cand)
+                upd_count += 1
+                changelog.append(f"[{res.source}] Updated {cand['title']}: {force_reason}")
+                continue
+
             kind, existing, reasons = dedup.classify(cand)
             if kind == "new":
                 dedup.register(cand)

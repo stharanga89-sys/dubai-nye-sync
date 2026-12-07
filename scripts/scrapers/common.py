@@ -5,6 +5,7 @@ from __future__ import annotations
 import datetime as dt
 import gzip
 import html
+import http.cookiejar
 import json
 import re
 import time
@@ -66,17 +67,27 @@ def fetch_text(
     headers: dict[str, str] | None = None,
     timeout: int = 25,
     retries: int = 2,
+    use_cookies: bool = False,
 ) -> tuple[int, str, str]:
     """Fetch a URL and return (status_code, final_url, decoded_text)."""
     req_headers = dict(DEFAULT_HEADERS)
     if headers:
         req_headers.update(headers)
 
+    opener = (
+        urllib.request.build_opener(
+            urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar())
+        )
+        if use_cookies
+        else None
+    )
+
     last_err: Exception | None = None
     for attempt in range(retries + 1):
         req = urllib.request.Request(url, headers=req_headers, method="GET")
         try:
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
+            resp_ctx = opener.open(req, timeout=timeout) if opener else urllib.request.urlopen(req, timeout=timeout)
+            with resp_ctx as resp:
                 raw = _decompress(resp.read(), resp.headers.get("Content-Encoding"))
                 charset = resp.headers.get_content_charset() or "utf-8"
                 text = raw.decode(charset, errors="replace")
@@ -255,7 +266,9 @@ DISTRICT_PATTERNS: list[tuple[str, str]] = [
     (r"\b(?:dubai hills|hills estate)\b", "Dubai Hills"),
     (r"\b(?:sheikh zayed|szr|world trade centre|wtc|emirates towers|one&only one za'?abeel|za'?abeel|conrad dubai|shangri-la|fairmont dubai|millennium plaza|h dubai)\b", "Sheikh Zayed Road"),
     (r"\b(?:al jaddaf|palazzo versace|marriott.*al jaddaf)\b", "Al Jaddaf"),
-    (r"\b(?:deira|garhoud|al garhoud|le meridien dubai|irish village|creekside)\b", "Deira / Garhoud"),
+    (r"\b(?:deira|garhoud|al garhoud|al bustan|le meridien dubai|irish village|creekside)\b", "Deira / Garhoud"),
+    (r"\b(?:zabeel park|zabeel)\b", "Zabeel"),
+    (r"\b(?:dubai polo|equestrian club|arabian ranches)\b", "Arabian Ranches"),
     (r"\b(?:expo city|al wasl plaza)\b", "Expo City Dubai"),
     (r"\b(?:bab al shams|al marmoom|desert)\b", "Desert / Al Marmoom"),
 ]
@@ -434,21 +447,25 @@ class Deduplicator:
                                 return existing
 
         # Check if a distinctive multi-word venue/artist name is already covered inside
-        # an existing curated card's description (e.g. "Indo Warehouse" in nl-five, "Jetty Lounge" in gal-royal-mirage)
-        if len(cand_core) >= 8 and len(cand_core_tokens) >= 2:
-            cand_dist = ascii_fold(candidate.get("district", ""))
-            for existing in self.existing_items:
-                ex_desc = ascii_fold(existing.get("desc", ""))
-                if not ex_desc or cand_core not in ex_desc:
-                    continue
-                ex_dist = ascii_fold(existing.get("district", ""))
-                ex_title = ascii_fold(existing.get("title", ""))
-                # Confirm geographic/hotel proximity so we never over-deduplicate unrelated venues
-                if (
-                    (cand_dist and cand_dist in ex_dist)
-                    or (cand_tokens & canonical_tokens(ex_title))
-                ):
+        # an existing curated card's description or title (e.g. "Indo Warehouse" in nl-five,
+        # "Katy Perry" in fw-atlantis, "Festival Bay" in fw-dfcm)
+        cand_dist = ascii_fold(candidate.get("district", ""))
+        cand_folded = ascii_fold(cand_title)
+        for existing in self.existing_items:
+            ex_dist = ascii_fold(existing.get("district", ""))
+            ex_title = ascii_fold(existing.get("title", ""))
+            ex_desc = ascii_fold(existing.get("desc", ""))
+            ex_blob = f"{ex_title} {ex_desc}"
+
+            if len(cand_core) >= 8 and len(cand_core_tokens) >= 2 and cand_core in ex_desc:
+                if (cand_dist and cand_dist in ex_dist) or (cand_tokens & canonical_tokens(ex_title)):
                     return existing
+
+            # Same-district match when candidate mentions a distinctive headliner or venue already in existing card
+            if cand_dist and ex_dist and (cand_dist in ex_dist or ex_dist in cand_dist):
+                for phrase in ("katy perry", "festival bay", "dubai festival city mall", "burj park", "sonny fodera", "argy", "pawsa", "blond ish", "bedouin"):
+                    if phrase in cand_folded and phrase in ex_blob:
+                        return existing
 
         # High Jaccard token similarity on full title (venue + hotel)
         if len(cand_tokens) >= 2:
@@ -467,17 +484,23 @@ class Deduplicator:
         """Detect meaningful changes on an already-tracked same-source item."""
         changes: list[str] = []
 
-        # Status upgrade: pending -> confirmed
+        # Status upgrade: pending -> confirmed (always propagate!)
         if existing.get("status") == "pending" and candidate.get("status") == "confirmed":
             changes.append("status confirmed")
 
-        # Price change (only when both have numeric AED values and minimum price changed)
+        # Only overwrite price in-place on scraper-owned items (exact same ID) to avoid
+        # clobbering hand-curated multi-venue/multi-tier pricing notes on curated cards.
+        if existing.get("id") != candidate.get("id"):
+            return changes
+
         old_nums = re.findall(r"\d[\d,]*", existing.get("price", ""))
         new_nums = re.findall(r"\d[\d,]*", candidate.get("price", ""))
         if new_nums and old_nums:
             old_vals = [int(n.replace(",", "")) for n in old_nums]
             new_vals = [int(n.replace(",", "")) for n in new_nums]
-            if old_vals != new_vals and min(old_vals) != min(new_vals):
+            # Ignore tiny FX rounding jitter (< 3%) on converted ticket prices
+            old_min, new_min = min(old_vals), min(new_vals)
+            if old_min > 0 and abs(new_min - old_min) / old_min >= 0.03:
                 changes.append(f"price {existing.get('price')} -> {candidate.get('price')}")
         elif new_nums and not old_nums and existing.get("price", "").lower() in ("tbc", "tba", "pending", ""):
             changes.append(f"price announced: {candidate.get('price')}")

@@ -339,3 +339,58 @@ def monitor_mediaoffice() -> ScraperResult:
         f"{len(result.candidates)} NYE 2026/27 alerts matched"
     )
     return result
+
+
+PALM_MONORAIL_URL = "https://www.palmmonorail.com/train-times"
+
+
+def monitor_palm_monorail(existing_by_id: dict[str, dict[str, Any]] | None = None) -> ScraperResult:
+    """Monitor palmmonorail.com/train-times for official Dec 31, 2026 extended NYE hours."""
+    result = ScraperResult(source="palmmonorail.com", url=PALM_MONORAIL_URL)
+    existing_by_id = existing_by_id or {}
+
+    try:
+        _, _, html = fetch_text(PALM_MONORAIL_URL, timeout=20, retries=1)
+    except Exception as exc:
+        result.ok = False
+        result.error = f"{type(exc).__name__}: {exc}"
+        return result
+
+    result.scanned_count = 1
+    text = strip_html(html)
+    low = ascii_fold(text)
+    stamp = format_gst_stamp()
+
+    has_nye_notice = bool(
+        re.search(r"\b(?:new\s+year'?s?\s+eve|31\s+dec|december\s+31|nye\s+202[67])\b", low)
+    )
+    if has_nye_notice:
+        m = re.search(
+            r".{0,80}(?:new\s+year'?s?\s+eve|31\s+dec|december\s+31|nye\s+202[67]).{0,160}",
+            text,
+            flags=re.I,
+        )
+        snippet = clean_ws(m.group(0)) if m else "Extended Palm Monorail NYE operating hours published."
+        existing = existing_by_id.get("tr-palm-jbr")
+        if existing and existing.get("status") == "pending":
+            updated = dict(existing)
+            updated["status"] = "confirmed"
+            updated["morningNote"] = f"Palm Monorail NYE hours published ({stamp}): {snippet[:140]}"
+            updated["_force_update_reason"] = "Palm Monorail NYE schedule published"
+            result.candidates.append(updated)
+        elif not existing:
+            result.candidates.append(
+                _build_alert_item(
+                    prefix="tr-palm",
+                    source_label="Palm Monorail",
+                    title="Palm Monorail Extended NYE 2026/27 Schedule",
+                    summary=snippet,
+                    url=PALM_MONORAIL_URL,
+                    date_str="Dec 2026",
+                )
+            )
+
+    result.notes.append(
+        f"palmmonorail.com: checked live train schedule, NYE notice={'YES' if has_nye_notice else 'not yet published'}"
+    )
+    return result
