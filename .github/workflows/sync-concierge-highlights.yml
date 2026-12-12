@@ -24,7 +24,7 @@ jobs:
       - name: Generate fresh grounded daily highlights
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-2.5-flash
+          GEMINI_MODEL: gemini-3.5-flash-lite
           FEED_OUT_PATH: concierge-highlights/public/feed.json
         run: |
           test -n "$GEMINI_API_KEY" || { echo "Missing GEMINI_API_KEY secret"; exit 1; }
