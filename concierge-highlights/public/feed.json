@@ -2,7 +2,7 @@
   "meta": {
     "dateDisplay": "Saturday, 12 December 2026",
     "dayOfWeek": "Saturday",
-    "statusPill": "Live Saturday Highlights • Updated 20:12 GST",
+    "statusPill": "Live Saturday Highlights • Updated 22:46 GST",
     "ttlSeconds": 86400
   },
   "items": [
@@ -49,6 +49,20 @@
       ]
     },
     {
+      "id": "dubai-shopping-festival-returns-this-winter",
+      "status": "happening",
+      "expiresAfter": "2026-12-15",
+      "category": "Festive Season",
+      "dateWindow": "Saturday Highlight",
+      "title": "Dubai Shopping Festival returns this winter",
+      "summary": "This winter, Dubai Shopping Festival (DSF) returns with huge shopping deals, live music, outdoor markets and food pop-ups—but the celebrations don’t stop in the city.",
+      "chips": [
+        "Hatta, Dubai",
+        "Festive Season",
+        "Happening Now"
+      ]
+    },
+    {
       "id": "winter-district-season-4-jet",
       "status": "new",
       "expiresAfter": "2026-12-27",
@@ -69,39 +83,25 @@
       "category": "Fine Dining",
       "dateWindow": "New in Dubai",
       "title": "Ergon Agora: Dubai’s new hybrid Greek restaurant and market",
-      "summary": "Ergon Agora: Dubai’s new hybrid Greek restaurant and market. Curated from Dubai's latest luxury dining, culture, and seasonal lifestyle calendar.",
+      "summary": "Discover its 72-hour Athenian bakery, imported goods market, and slow-cooked lamb dishes.",
       "chips": [
-        "Newly Featured",
+        "Dubai",
         "Fine Dining",
-        "Secret Dubai"
+        "New Opening"
       ]
     },
     {
-      "id": "7-places-to-celebrate-new-year-s-eve-2026-in-dubai-with-",
-      "status": "new",
+      "id": "jason-derulo-is-taking-front-stage-at-dubai-next-week",
+      "status": "upcoming",
       "expiresAfter": "2026-12-19",
-      "category": "Festive Season",
-      "dateWindow": "New in Dubai",
-      "title": "7 places to celebrate New Year’s Eve 2026 in Dubai with no minimum spend",
-      "summary": "All dressed up with no set menu to follow While much of Dubai switches to set menus and celebration packages on December 31, some prefer the idea of going with the flow on New Year’s Eve. Getting dolled up…",
+      "category": "Live Music & Events",
+      "dateWindow": "Upcoming in Dubai",
+      "title": "Jason Derulo is taking front stage at Dubai next week",
+      "summary": "When it comes to high-energy entertainment, Jason Derulo is already becoming one of the most talked-about live experiences. Ever since his cancelled Dubai World Cup performance, fans have been hungry and well, he listened.",
       "chips": [
-        "Newly Featured",
-        "Festive Season",
-        "What's On Dubai"
-      ]
-    },
-    {
-      "id": "unmissable-events-to-book-in-dubai-this-december-2026",
-      "status": "new",
-      "expiresAfter": "2026-12-19",
-      "category": "Festive Season",
-      "dateWindow": "New in Dubai",
-      "title": "Unmissable events to book in Dubai this December 2026",
-      "summary": "Beyond the festive fun, there’s plenty more to pencil into your Dubai calendar this December December in Dubai is packed with Christmas markets, festive brunches and New Year’s Eve celebrations, but that’s…",
-      "chips": [
-        "Newly Featured",
-        "Festive Season",
-        "What's On Dubai"
+        "Dubai",
+        "Live Music & Events",
+        "Upcoming Highlight"
       ]
     }
   ]
