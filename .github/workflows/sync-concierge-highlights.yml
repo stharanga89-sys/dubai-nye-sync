@@ -6,23 +6,56 @@ on:
     - cron: '0 3 * * *'
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
-  sync-feed:
+  generate-and-sync:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Push feed.json to Cloudflare Worker
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Generate fresh grounded daily highlights
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-2.5-flash
+          FEED_OUT_PATH: concierge-highlights/public/feed.json
+        run: |
+          test -n "$GEMINI_API_KEY" || { echo "Missing GEMINI_API_KEY secret"; exit 1; }
+          node concierge-highlights/scripts/generate-daily-feed.mjs
+
+      - name: Commit updated feed.json to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add concierge-highlights/public/feed.json
+          if ! git diff --cached --quiet; then
+            DUBAI_DATE=$(TZ=Asia/Dubai date '+%Y-%m-%d')
+            git commit -m "chore(concierge-highlights): auto-update feed for ${DUBAI_DATE}"
+            git push origin HEAD:main
+          else
+            echo "No changes to commit."
+          fi
+
+      - name: Push fresh feed.json to Cloudflare Worker
         env:
           CONCIERGE_SYNC_TOKEN: ${{ secrets.CONCIERGE_SYNC_TOKEN }}
           WORKER_SYNC_URL: https://concierge-highlights.stharanga89.workers.dev/api/sync
-          FEED_PATH: concierge-highlights/public/feed.json
         run: |
           test -n "$CONCIERGE_SYNC_TOKEN" || { echo "Missing CONCIERGE_SYNC_TOKEN secret"; exit 1; }
           curl --fail-with-body -sS -X POST \
             -H "Authorization: Bearer ${CONCIERGE_SYNC_TOKEN}" \
             -H "Content-Type: application/json" \
-            --data-binary "@${FEED_PATH}" \
+            --data-binary @concierge-highlights/public/feed.json \
             "${WORKER_SYNC_URL}"
           echo ""
+
+      - name: Verify live /api/feed response
+        run: |
+          curl --fail -sS https://concierge-highlights.stharanga89.workers.dev/api/feed | jq -c '{meta, count:(.items|length)}'
