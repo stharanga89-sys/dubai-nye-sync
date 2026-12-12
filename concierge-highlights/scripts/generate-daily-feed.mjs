@@ -1,24 +1,39 @@
 #!/usr/bin/env node
 /**
- * Daily Automated Dubai Concierge Highlights Generator
- * Uses Gemini API with live Google Search Grounding (zero external npm deps).
- * Writes validated JSON to concierge-highlights/public/feed.json.
+ * Zero-Cost Daily Dubai Concierge Highlights Generator (No AI API / No Billing)
+ * Fetches live public RSS feeds from authoritative Dubai lifestyle publications,
+ * prunes expired items by Asia/Dubai date, merges fresh Dubai-only highlights
+ * with active seasonal/multi-day items, and writes concierge-highlights/public/feed.json.
+ * Zero external npm dependencies (Node 20+ native fetch).
  */
 
 import { writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 
-const API_KEY = process.env.GEMINI_API_KEY;
-const MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 const OUT_PATH = resolve(process.env.FEED_OUT_PATH || 'concierge-highlights/public/feed.json');
+const MAX_ITEMS = 7;
+const MAX_AGE_DAYS = 10;
 
-if (!API_KEY) {
-  console.error('ERROR: Missing GEMINI_API_KEY environment variable.');
-  process.exit(1);
-}
+const RSS_SOURCES = [
+  { name: 'Time Out Dubai', url: 'https://www.timeoutdubai.com/things-to-do/feed', defaultCat: 'Culture & Events' },
+  { name: 'Time Out Dubai', url: 'https://www.timeoutdubai.com/feed', defaultCat: 'Fine Dining' },
+  { name: "What's On Dubai", url: 'https://whatson.ae/dubai/feed/', defaultCat: 'Lifestyle & Dining' },
+  { name: 'Secret Dubai', url: 'https://secretdubai.co/feed/', defaultCat: 'City Highlights' },
+  { name: 'Caterer Middle East', url: 'https://www.caterermiddleeast.com/feed', defaultCat: 'Fine Dining' },
+];
 
 const now = new Date();
-const dubaiIso = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Dubai' }).format(now);
+const dubaiParts = Object.fromEntries(
+  new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Asia/Dubai',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  })
+    .formatToParts(now)
+    .map((p) => [p.type, p.value]),
+);
+const dubaiIso = `${dubaiParts.year}-${dubaiParts.month}-${dubaiParts.day}`;
 const dubaiDisplay = new Intl.DateTimeFormat('en-GB', {
   timeZone: 'Asia/Dubai',
   weekday: 'long',
@@ -37,158 +52,250 @@ const dubaiTime = new Intl.DateTimeFormat('en-GB', {
   hour12: false,
 }).format(now);
 
-const prompt = `You are a luxury five-star Dubai hotel concierge editor.
-Today's exact date in Dubai (Asia/Dubai, GST) is: ${dubaiDisplay} (${dubaiIso}).
-
-Use live Google Search to find and verify 5 to 7 fresh, guest-facing Dubai luxury lifestyle highlights for TODAY (${dubaiDisplay}), prioritizing:
-1. Same-day highlights happening TODAY (${dubaiIso}) — concerts, festivals, dining events, pop-ups, and ongoing festive/seasonal tourist spots open today (with today's exact ${dubaiDay} operating hours).
-2. Newly opened luxury restaurants, beach clubs, or five-star hotels from the past 7 days.
-3. Top upcoming Dubai luxury lifestyle events in the next 7 days.
-
-STRICT EXCLUSIONS:
-- NEVER include weather forecasts, wind/dust/sea warnings, RTA transit advisories, road closures, or internal staff instructions.
-- NEVER include expired single-day events from before ${dubaiIso}.
-- Write 100% guest-facing luxury editorial copy (never say "advise guests" or mention hotel staff/desks).
-- Verify exact dates, operating hours, venue names, and ticket prices from authoritative sources (Visit Dubai, official venue pages, Time Out Dubai, What's On Dubai, Platinumlist).
-
-Return ONLY raw valid JSON (no markdown fences, no commentary) matching this exact schema:
-{
-  "meta": {
-    "dateDisplay": "${dubaiDisplay}",
-    "dayOfWeek": "${dubaiDay}",
-    "statusPill": "Live ${dubaiDay} Highlights • Verified ${dubaiTime} GST",
-    "ttlSeconds": 86400
-  },
-  "items": [
-    {
-      "id": "kebab-case-unique-slug",
-      "status": "happening | new | upcoming",
-      "expiresAfter": "YYYY-MM-DD",
-      "category": "Fine Dining | Festive Season | Live Music | Culture & Music | Beach Club | Luxury Hospitality | Waterfront & Events",
-      "dateWindow": "Short timing label e.g. Today Only • 12:00–21:00 or Nightly • 20:00 & 22:00",
-      "title": "Crisp Headline — Venue Name",
-      "summary": "1-2 concise guest-facing sentences with verified hours, pricing, and key details.",
-      "chips": ["Chip 1", "Chip 2", "Chip 3"]
-    }
-  ]
-}`;
-
-const BLOCKED_REGEX = /\b(weather|forecast|rough seas|blowing dust|rta|road closure|traffic diversion|metro closure|tram closure|advise guests)\b/i;
-
-function extractJson(text) {
-  const cleaned = text.trim().replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/i, '').trim();
-  const start = cleaned.indexOf('{');
-  const end = cleaned.lastIndexOf('}');
-  if (start === -1 || end === -1 || end <= start) {
-    throw new Error('Model response did not contain a JSON object.');
-  }
-  return JSON.parse(cleaned.slice(start, end + 1));
+function addDaysIso(isoDate, days) {
+  const [y, m, d] = isoDate.split('-').map(Number);
+  const dt = new Date(Date.UTC(y, m - 1, d + days));
+  return dt.toISOString().slice(0, 10);
 }
 
-function validateFeed(data) {
-  if (!data || !Array.isArray(data.items) || data.items.length < 4 || data.items.length > 8) {
-    throw new Error(`Expected 4-8 items, got ${data?.items?.length ?? 0}`);
+function decodeHtml(str) {
+  return String(str || '')
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#039;|&#39;|&apos;/g, "'")
+    .replace(/&#8217;|&#x2019;/g, '’')
+    .replace(/&#8216;|&#x2018;/g, '‘')
+    .replace(/&#8220;|&#x201C;/g, '“')
+    .replace(/&#8221;|&#x201D;/g, '”')
+    .replace(/&#8211;|&#x2013;/g, '–')
+    .replace(/&#8212;|&#x2014;/g, '—')
+    .replace(/&nbsp;|&#160;/g, ' ')
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function extractTag(xml, tag) {
+  const re = new RegExp(`<${tag}(?:\\s[^>]*)?>([\\s\\S]*?)<\\/${tag}>`, 'i');
+  const m = xml.match(re);
+  return m ? decodeHtml(m[1]) : '';
+}
+
+function extractAllTags(xml, tag) {
+  const re = new RegExp(`<${tag}(?:\\s[^>]*)?>([\\s\\S]*?)<\\/${tag}>`, 'gi');
+  const out = [];
+  let m;
+  while ((m = re.exec(xml)) !== null) {
+    const v = decodeHtml(m[1]);
+    if (v) out.push(v);
   }
-  const allowedStatus = new Set(['happening', 'new', 'upcoming']);
-  const validItems = [];
-  const seenIds = new Set();
+  return out;
+}
 
-  for (const raw of data.items) {
-    const title = String(raw.title || '').trim();
-    const summary = String(raw.summary || '').trim();
-    const combined = `${title} ${summary}`;
-    if (!title || !summary) continue;
-    if (BLOCKED_REGEX.test(combined)) {
-      console.warn(`Skipping blocked/non-lifestyle item: ${title}`);
-      continue;
-    }
-    const expiresAfter = /^\d{4}-\d{2}-\d{2}$/.test(String(raw.expiresAfter || ''))
-      ? String(raw.expiresAfter)
-      : dubaiIso;
-    if (expiresAfter < dubaiIso) {
-      console.warn(`Skipping expired item (${expiresAfter}): ${title}`);
-      continue;
-    }
-    const id = String(raw.id || title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')).slice(0, 64);
-    if (seenIds.has(id)) continue;
-    seenIds.add(id);
+function slugify(str) {
+  return String(str || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 56);
+}
 
-    validItems.push({
-      id,
-      status: allowedStatus.has(raw.status) ? raw.status : 'happening',
+const BLOCKED_CONTENT = /\b(weather|forecast|rough seas|blowing dust|rain warning|rta|road closure|traffic diversion|metro|dubai metro|tram|bus route|winter getaway|airfares?|flights?|explained|how to make your|salik|parking fee|fuel price|petrol price|sponsored|partner content|advise guests|back of house|water quality|operator|pastry teams|staffing|recruitment|appointment|gm named|general manager|ipo|earnings|megaproject|masterplan|housing|real estate|visa|immigration|fines?)\b/i;
+
+const OTHER_CITIES_ONLY = /\b(abu dhabi|ras al khaimah|rak\b|al marjan|sharjah|fujairah|ajman|riyadh|jeddah|doha|qatar|bahrain|oman|muscat|saudi|ksa)\b/i;
+
+const LIFESTYLE_SIGNAL = /\b(dubai|dsf|restaurant|dining|brunch|chef|michelin|beach club|pool|concert|live|festival|market|festive|christmas|winter|nye|new year|fireworks|drone|lounge|bar|rooftop|hotel|resort|spa|opera|theatre|cabaret|pop-up|opening|opens|new|difc|jbr|palm jumeirah|downtown|marina|expo city|bluewaters|madinat|creek|jumeirah)\b/i;
+
+function classifyCategory(title, desc, cats, fallback) {
+  const blob = `${title} ${desc} ${cats.join(' ')}`.toLowerCase();
+  if (/christmas|winter|festive|santa|nye|new year/.test(blob)) return 'Festive Season';
+  if (/concert|live music|gig|dj|opera|cabaret|festival|drone|fireworks|show/.test(blob)) return 'Live Music & Events';
+  if (/beach club|pool|waterfront|marina|jbr|bluewaters/.test(blob)) return 'Beach & Waterfront';
+  if (/restaurant|dining|brunch|bakery|café|cafe|bistro|chef|bar|rooftop|lounge|menu/.test(blob)) return 'Fine Dining';
+  if (/hotel|resort|spa|staycation|suite/.test(blob)) return 'Luxury Hospitality';
+  return fallback || 'City Highlights';
+}
+
+function classifyStatus(title, desc, pubDate) {
+  const blob = `${title} ${desc}`.toLowerCase();
+  const ageHours = pubDate ? (Date.now() - pubDate.getTime()) / 3600000 : 48;
+  if (/today|tonight|this weekend|happening now|live now|returns/.test(blob)) return 'happening';
+  if (/opens|opening|new |launched|landed|debuts|arrives/.test(blob) || ageHours <= 36) return 'new';
+  return 'upcoming';
+}
+
+function cleanSummary(desc, title) {
+  let s = desc
+    .replace(new RegExp(`The post\\s+.*?appeared first on\\s+.*$`, 'i'), '')
+    .replace(/^Sponsored:\s*/i, '')
+    .trim();
+  if (!s || s.length < 35 || s.toLowerCase() === title.toLowerCase()) {
+    s = `${title}. Curated from Dubai's latest luxury dining, culture, and seasonal lifestyle calendar.`;
+  }
+  if (s.length > 210) {
+    const cut = s.slice(0, 207);
+    const lastStop = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('! '), cut.lastIndexOf(' '));
+    s = (lastStop > 100 ? cut.slice(0, lastStop) : cut).replace(/[.,;:\s]+$/, '') + '…';
+  }
+  if (!/[.!?…]$/.test(s)) s += '.';
+  return s;
+}
+
+function buildChips(category, sourceName, status) {
+  const chips = [];
+  if (status === 'happening') chips.push('Happening in Dubai');
+  else if (status === 'new') chips.push('Newly Featured');
+  else chips.push('Upcoming');
+  chips.push(category);
+  chips.push(sourceName);
+  return chips.slice(0, 3);
+}
+
+async function fetchRss(source) {
+  const res = await fetch(source.url, {
+    headers: {
+      'User-Agent': 'ConciergeHighlightsFeed/1.0 (+https://github.com/stharanga89-sys/dubai-nye-sync)',
+      Accept: 'application/rss+xml, application/xml, text/xml, */*',
+    },
+    signal: AbortSignal.timeout(12000),
+  });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const xml = await res.text();
+  const itemMatches = xml.match(/<item\b[\s\S]*?<\/item>/gi) || [];
+  const items = [];
+
+  for (const block of itemMatches) {
+    const title = extractTag(block, 'title');
+    const rawDesc = extractTag(block, 'description');
+    const rawContent = extractTag(block, 'content:encoded');
+    const description = rawDesc.length >= 60 ? rawDesc : (rawContent || rawDesc);
+    const pubRaw = extractTag(block, 'pubDate');
+    const cats = extractAllTags(block, 'category');
+    const pubDate = pubRaw ? new Date(pubRaw) : null;
+    if (!title || !pubDate || Number.isNaN(pubDate.getTime())) continue;
+
+    const ageDays = (Date.now() - pubDate.getTime()) / 86400000;
+    if (ageDays > MAX_AGE_DAYS || ageDays < -1) continue;
+
+    const combined = `${title} ${description} ${cats.join(' ')}`;
+    if (BLOCKED_CONTENT.test(combined)) continue;
+    if (OTHER_CITIES_ONLY.test(title) && !/\bdubai\b/i.test(title)) continue;
+    if (!LIFESTYLE_SIGNAL.test(combined)) continue;
+
+    const category = classifyCategory(title, description, cats, source.defaultCat);
+    const status = classifyStatus(title, description, pubDate);
+    const expiresAfter = status === 'happening' ? addDaysIso(dubaiIso, 3) : addDaysIso(dubaiIso, 7);
+    const dateWindow =
+      status === 'happening'
+        ? `${dubaiDay} Highlight`
+        : status === 'new'
+          ? 'New in Dubai'
+          : 'Upcoming in Dubai';
+
+    items.push({
+      id: slugify(title),
+      status,
       expiresAfter,
-      category: String(raw.category || 'Highlights').trim(),
-      dateWindow: String(raw.dateWindow || dubaiDisplay).trim(),
-      title,
-      summary,
-      chips: Array.isArray(raw.chips)
-        ? raw.chips.map((c) => String(c).trim()).filter(Boolean).slice(0, 4)
-        : [],
+      category,
+      dateWindow,
+      title: title.slice(0, 110),
+      summary: cleanSummary(description, title),
+      chips: buildChips(category, source.name, status),
+      _pubMs: pubDate.getTime(),
+      _isLiveRss: true,
     });
   }
+  return items;
+}
 
-  if (validItems.length < 4) {
-    throw new Error(`Too few valid lifestyle items after filtering (${validItems.length}).`);
+function loadActiveExisting() {
+  if (!existsSync(OUT_PATH)) return [];
+  try {
+    const existing = JSON.parse(readFileSync(OUT_PATH, 'utf8'));
+    if (!Array.isArray(existing.items)) return [];
+    return existing.items.filter((item) => {
+      if (!item || !item.id || !item.title) return false;
+      if (BLOCKED_CONTENT.test(`${item.title} ${item.summary || ''}`)) return false;
+      if (item.expiresAfter && /^\d{4}-\d{2}-\d{2}$/.test(item.expiresAfter)) {
+        return item.expiresAfter >= dubaiIso;
+      }
+      return true;
+    });
+  } catch {
+    return [];
+  }
+}
+
+function normalizeKey(title) {
+  return String(title || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim()
+    .split(' ')
+    .slice(0, 5)
+    .join(' ');
+}
+
+async function run() {
+  console.log(`Syncing zero-cost Dubai RSS highlights for ${dubaiDisplay} (${dubaiIso})...`);
+
+  const results = await Promise.allSettled(RSS_SOURCES.map((s) => fetchRss(s)));
+  const rssCandidates = [];
+  for (let i = 0; i < results.length; i++) {
+    const r = results[i];
+    if (r.status === 'fulfilled') {
+      console.log(`  ✓ ${RSS_SOURCES[i].name}: ${r.value.length} qualified items`);
+      rssCandidates.push(...r.value);
+    } else {
+      console.warn(`  ! ${RSS_SOURCES[i].name} skipped: ${r.reason?.message || r.reason}`);
+    }
   }
 
-  // Sort: Today (happening) & New first, Upcoming last
-  const rank = { happening: 0, new: 1, upcoming: 2 };
-  validItems.sort((a, b) => (rank[a.status] ?? 9) - (rank[b.status] ?? 9));
+  // Sort fresh RSS candidates newest first
+  rssCandidates.sort((a, b) => b._pubMs - a._pubMs);
 
-  return {
+  // Keep still-active multi-day/seasonal highlights from existing feed.json (up to 4)
+  const existingActive = loadActiveExisting().slice(0, 4);
+  const seenIds = new Set();
+  const seenKeys = new Set();
+  const merged = [];
+
+  for (const item of [...existingActive, ...rssCandidates]) {
+    if (merged.length >= MAX_ITEMS) break;
+    const key = normalizeKey(item.title);
+    if (seenIds.has(item.id) || seenKeys.has(key)) continue;
+    seenIds.add(item.id);
+    seenKeys.add(key);
+    const { _pubMs, _isLiveRss, ...clean } = item;
+    merged.push(clean);
+  }
+
+  if (merged.length === 0) {
+    throw new Error('No active or fresh RSS highlights found — aborting without overwriting feed.json.');
+  }
+
+  const order = { happening: 0, new: 1, upcoming: 2 };
+  merged.sort((a, b) => (order[a.status] ?? 9) - (order[b.status] ?? 9));
+
+  const payload = {
     meta: {
       dateDisplay: dubaiDisplay,
       dayOfWeek: dubaiDay,
-      statusPill: `Live ${dubaiDay} Highlights • Verified ${dubaiTime} GST`,
+      statusPill: `Live ${dubaiDay} Highlights • Updated ${dubaiTime} GST`,
       ttlSeconds: 86400,
     },
-    items: validItems.slice(0, 7),
-  };
-}
-
-async function main() {
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(MODEL)}:generateContent`;
-  const body = {
-    contents: [{ role: 'user', parts: [{ text: prompt }] }],
-    tools: [{ google_search: {} }],
-    generationConfig: {
-      temperature: 0.2,
-    },
+    items: merged,
   };
 
-  console.log(`Generating grounded Dubai highlights for ${dubaiDisplay} using ${MODEL}...`);
-  const res = await fetch(endpoint, {
-    method: 'POST',
-    headers: { 'content-type': 'application/json', 'x-goog-api-key': API_KEY },
-    body: JSON.stringify(body),
-  });
-
-  if (!res.ok) {
-    const errText = await res.text();
-    throw new Error(`Gemini API HTTP ${res.status}: ${errText.slice(0, 400)}`);
-  }
-
-  const json = await res.json();
-  const parts = json?.candidates?.[0]?.content?.parts || [];
-  const rawText = parts.map((p) => p.text || '').join('\n').trim();
-  if (!rawText) {
-    throw new Error('Empty text response from Gemini API.');
-  }
-
-  const parsed = extractJson(rawText);
-  const validated = validateFeed(parsed);
-
-  const serialized = JSON.stringify(validated, null, 2) + '\n';
-  const previous = existsSync(OUT_PATH) ? readFileSync(OUT_PATH, 'utf8') : '';
-  if (serialized === previous) {
-    console.log('Feed unchanged.');
-  } else {
-    writeFileSync(OUT_PATH, serialized, 'utf8');
-    console.log(`Wrote ${validated.items.length} verified highlights to ${OUT_PATH}`);
-  }
+  writeFileSync(OUT_PATH, JSON.stringify(payload, null, 2) + '\n', 'utf8');
+  console.log(`Wrote ${merged.length} highlights to ${OUT_PATH}`);
 }
 
-main().catch((err) => {
-  console.error('Daily feed generation failed:', err.message);
+run().catch((err) => {
+  console.error('Daily feed sync failed:', err.message);
   process.exit(1);
 });
