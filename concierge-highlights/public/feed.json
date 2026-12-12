@@ -2,7 +2,7 @@
   "meta": {
     "dateDisplay": "Saturday, 12 December 2026",
     "dayOfWeek": "Saturday",
-    "statusPill": "Live Saturday Highlights • Updated 22:46 GST",
+    "statusPill": "Live Saturday Highlights • Updated 22:56 GST",
     "ttlSeconds": 86400
   },
   "items": [
@@ -49,17 +49,31 @@
       ]
     },
     {
-      "id": "dubai-shopping-festival-returns-this-winter",
+      "id": "dubai-shopping-festival-returns-this-winter-hatta-wadi-h",
       "status": "happening",
-      "expiresAfter": "2026-12-15",
+      "expiresAfter": "2026-12-13",
       "category": "Festive Season",
-      "dateWindow": "Saturday Highlight",
-      "title": "Dubai Shopping Festival returns this winter",
-      "summary": "This winter, Dubai Shopping Festival (DSF) returns with huge shopping deals, live music, outdoor markets and food pop-ups—but the celebrations don’t stop in the city.",
+      "dateWindow": "Today • Evening Showcase",
+      "title": "Dubai Shopping Festival returns this winter — Hatta Wadi Hub",
+      "summary": "This winter, Dubai Shopping Festival (DSF) returns with huge shopping deals, live music, outdoor markets and food pop-ups—but the celebrations don’t stop in the city. Location: Hatta Wadi Hub, Dubai-Hatta Road · Dates: 2, 12 and 31 Dec · Timings: Evening Showcase · Entry: Free Entry.",
       "chips": [
-        "Hatta, Dubai",
-        "Festive Season",
-        "Happening Now"
+        "Hatta Wadi Hub, Dubai-Hatta Road",
+        "2, 12 and 31 Dec • Evening Showcase",
+        "Free Entry"
+      ]
+    },
+    {
+      "id": "the-largest-marks-spencer-foodhall-outside-the-uk-has-of",
+      "status": "happening",
+      "expiresAfter": "2026-12-13",
+      "category": "Live Music & Events",
+      "dateWindow": "Now Open Daily",
+      "title": "The largest Marks & Spencer Foodhall outside the UK has officially opened at Dubai Festival City: inside the new flagship featuring fresh sushi stations, a live deli, and exclusive Deliveroo delivery",
+      "summary": "Shoppers at Dubai Festival City can now browse the aisles of the largest Marks & Spencer Foodhall located outside the United Kingdom. Timings: Now Open Daily · Entry: Walk-ins Welcome.",
+      "chips": [
+        "Dubai Festival City",
+        "Now Open Daily",
+        "Walk-ins Welcome"
       ]
     },
     {
@@ -77,31 +91,17 @@
       ]
     },
     {
-      "id": "ergon-agora-dubai-s-new-hybrid-greek-restaurant-and-mark",
-      "status": "new",
-      "expiresAfter": "2026-12-19",
-      "category": "Fine Dining",
-      "dateWindow": "New in Dubai",
-      "title": "Ergon Agora: Dubai’s new hybrid Greek restaurant and market",
-      "summary": "Discover its 72-hour Athenian bakery, imported goods market, and slow-cooked lamb dishes.",
-      "chips": [
-        "Dubai",
-        "Fine Dining",
-        "New Opening"
-      ]
-    },
-    {
-      "id": "jason-derulo-is-taking-front-stage-at-dubai-next-week",
+      "id": "jason-derulo-is-taking-front-stage-at-dubai-next-week-be",
       "status": "upcoming",
       "expiresAfter": "2026-12-19",
       "category": "Live Music & Events",
-      "dateWindow": "Upcoming in Dubai",
-      "title": "Jason Derulo is taking front stage at Dubai next week",
-      "summary": "When it comes to high-energy entertainment, Jason Derulo is already becoming one of the most talked-about live experiences. Ever since his cancelled Dubai World Cup performance, fans have been hungry and well, he listened.",
+      "dateWindow": "Dec 17 • From 9PM",
+      "title": "Jason Derulo is taking front stage at Dubai next week — Be Beach DXB",
+      "summary": "When it comes to high-energy entertainment, Jason Derulo is already becoming one of the most talked-about live experiences. Location: Be Beach DXB, Dubai Harbour · Dates: Dec 17 · Timings: From 9PM · Entry: From AED 100.",
       "chips": [
-        "Dubai",
-        "Live Music & Events",
-        "Upcoming Highlight"
+        "Be Beach DXB, Dubai Harbour",
+        "Dec 17 • From 9PM",
+        "From AED 100"
       ]
     }
   ]
