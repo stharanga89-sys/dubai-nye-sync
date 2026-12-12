@@ -2,24 +2,10 @@
   "meta": {
     "dateDisplay": "Saturday, 12 December 2026",
     "dayOfWeek": "Saturday",
-    "statusPill": "DSF Saturday Live • Verified 09:15 GST",
+    "statusPill": "Live Saturday Highlights • Updated 19:32 GST",
     "ttlSeconds": 86400
   },
   "items": [
-    {
-      "id": "winter-district-season-4-jet",
-      "status": "new",
-      "expiresAfter": "2026-12-27",
-      "category": "Festive Season",
-      "dateWindow": "Opens Today • 12:00–00:00",
-      "title": "Winter District Season 4 — Jumeirah Emirates Towers Plaza",
-      "summary": "Opening today beside the Museum of the Future through 27 December (daily 12:00–00:00; free entry), featuring festive gift pop-ups including Rituals alongside culinary stalls from La Baguette de L'Entrecôte, JOE & THE JUICE, Dave's Hot Chicken, and Vietnamese Foodies.",
-      "chips": [
-        "Opens Today",
-        "Free Entry",
-        "12:00–00:00 Daily"
-      ]
-    },
     {
       "id": "ar-rahman-shaam-e-rekhta-dec12",
       "status": "happening",
@@ -63,45 +49,59 @@
       ]
     },
     {
-      "id": "doggy-festive-market-els-club",
-      "status": "happening",
-      "expiresAfter": "2026-12-12",
-      "category": "Festive Lifestyle",
-      "dateWindow": "Today Only • 12:00–21:00",
-      "title": "Doggy Festive Market — The Els Club, Dubai Sports City",
-      "summary": "One-day pet-friendly festive market running today from 12:00 to 21:00 (AED 50 entry), featuring a giant paws-only paddling pool, dog show, Santa meet-and-greet, and seasonal food stalls.",
-      "chips": [
-        "Today Only",
-        "12:00–21:00",
-        "Entry AED 50"
-      ]
-    },
-    {
-      "id": "winter-city-expo-city-dubai",
-      "status": "happening",
-      "expiresAfter": "2026-12-31",
+      "id": "winter-district-season-4-jet",
+      "status": "new",
+      "expiresAfter": "2026-12-27",
       "category": "Festive Season",
-      "dateWindow": "Daily • 16:00–22:00",
-      "title": "Winter City & Disney+ — Al Wasl Plaza, Expo City Dubai",
-      "summary": "Open daily through 31 December (16:00–22:00; General Admission AED 60, Express Pass AED 175, under 3 free) with snowfall beneath Al Wasl Dome, Santa's Grotto, festive market chalets, and evening outdoor holiday movies.",
+      "dateWindow": "Opens Today • 12:00–00:00",
+      "title": "Winter District Season 4 — Jumeirah Emirates Towers Plaza",
+      "summary": "Opening today beside the Museum of the Future through 27 December (daily 12:00–00:00; free entry), featuring festive gift pop-ups including Rituals alongside culinary stalls from La Baguette de L'Entrecôte, JOE & THE JUICE, Dave's Hot Chicken, and Vietnamese Foodies.",
       "chips": [
-        "From AED 60",
-        "16:00–22:00 Daily",
-        "Al Wasl Dome"
+        "Opens Today",
+        "Free Entry",
+        "12:00–00:00 Daily"
       ]
     },
     {
-      "id": "dsf-waterfront-drone-shows-dec12",
-      "status": "happening",
-      "expiresAfter": "2027-01-17",
-      "category": "Waterfront & Events",
-      "dateWindow": "Nightly • 20:00 & 22:00",
-      "title": "DSF Light & Drone Shows — The Beach, JBR & Bluewaters Island",
-      "summary": "Two distinct music-synchronized drone displays nightly at 20:00 and 22:00 with free waterfront viewing through 17 January (19:30–22:30 light and laser programme; nightly 21:00 fireworks join from Monday, 14 December).",
+      "id": "ergon-agora-dubai-s-new-hybrid-greek-restaurant-and-mark",
+      "status": "new",
+      "expiresAfter": "2026-12-19",
+      "category": "Fine Dining",
+      "dateWindow": "New in Dubai",
+      "title": "Ergon Agora: Dubai’s new hybrid Greek restaurant and market",
+      "summary": "Ergon Agora: Dubai’s new hybrid Greek restaurant and market. Curated from Dubai's latest luxury dining, culture, and seasonal lifestyle calendar.",
       "chips": [
-        "Free Viewing",
-        "20:00 & 22:00 Nightly",
-        "Fireworks Start 14 Dec"
+        "Newly Featured",
+        "Fine Dining",
+        "Secret Dubai"
+      ]
+    },
+    {
+      "id": "7-places-to-celebrate-new-year-s-eve-2026-in-dubai-with-",
+      "status": "new",
+      "expiresAfter": "2026-12-19",
+      "category": "Festive Season",
+      "dateWindow": "New in Dubai",
+      "title": "7 places to celebrate New Year’s Eve 2026 in Dubai with no minimum spend",
+      "summary": "All dressed up with no set menu to follow While much of Dubai switches to set menus and celebration packages on December 31, some prefer the idea of going with the flow on New Year’s Eve. Getting dolled up…",
+      "chips": [
+        "Newly Featured",
+        "Festive Season",
+        "What's On Dubai"
+      ]
+    },
+    {
+      "id": "unmissable-events-to-book-in-dubai-this-december-2026",
+      "status": "new",
+      "expiresAfter": "2026-12-19",
+      "category": "Festive Season",
+      "dateWindow": "New in Dubai",
+      "title": "Unmissable events to book in Dubai this December 2026",
+      "summary": "Beyond the festive fun, there’s plenty more to pencil into your Dubai calendar this December December in Dubai is packed with Christmas markets, festive brunches and New Year’s Eve celebrations, but that’s…",
+      "chips": [
+        "Newly Featured",
+        "Festive Season",
+        "What's On Dubai"
       ]
     }
   ]
