@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "dateDisplay": "Saturday, 12 December 2026",
+    "dayOfWeek": "Saturday",
+    "statusPill": "DSF Saturday Live • Verified 09:15 GST",
+    "ttlSeconds": 86400
+  },
+  "items": [
+    {
+      "id": "winter-district-season-4-jet",
+      "status": "new",
+      "expiresAfter": "2026-12-27",
+      "category": "Festive Season",
+      "dateWindow": "Opens Today • 12:00–00:00",
+      "title": "Winter District Season 4 — Jumeirah Emirates Towers Plaza",
+      "summary": "Opening today beside the Museum of the Future through 27 December (daily 12:00–00:00; free entry), featuring festive gift pop-ups including Rituals alongside culinary stalls from La Baguette de L'Entrecôte, JOE & THE JUICE, Dave's Hot Chicken, and Vietnamese Foodies.",
+      "chips": [
+        "Opens Today",
+        "Free Entry",
+        "12:00–00:00 Daily"
+      ]
+    },
+    {
+      "id": "ar-rahman-shaam-e-rekhta-dec12",
+      "status": "happening",
+      "expiresAfter": "2026-12-12",
+      "category": "Live Music",
+      "dateWindow": "Tonight Only • Doors 16:00",
+      "title": "A. R. Rahman Live: Shaam-e-Rekhta — Dubai Media City Amphitheatre",
+      "summary": "One-night Sufi and orchestral celebration opening with Pratibha Singh Baghel (Aahang-e-Mohabbat, 18:00–19:30), followed by Oscar-winning composer A. R. Rahman performing Noor-e-Ishq live under the stars.",
+      "chips": [
+        "Tonight Only",
+        "Doors 16:00",
+        "Media City Amphitheatre"
+      ]
+    },
+    {
+      "id": "sole-dxb-2026-day2",
+      "status": "happening",
+      "expiresAfter": "2026-12-13",
+      "category": "Culture & Music",
+      "dateWindow": "Sat 12 Dec • Through Tomorrow",
+      "title": "Sole DXB 2026 — The Square, Nad Al Sheba",
+      "summary": "Day two at its new Nad Al Sheba home featuring Saturday live sets by Lola Young and Nia Archives, exclusive brand drops, talks, basketball tournaments, and an optional 21+ Saturday Afterparty (IAMNOBODI & Khalil; site is 16+ after 20:00).",
+      "chips": [
+        "Lola Young & Nia Archives",
+        "VIP Grandstand 21+",
+        "Through Sun 13 Dec"
+      ]
+    },
+    {
+      "id": "sharmoofers-dsf-nights-festival-bay",
+      "status": "happening",
+      "expiresAfter": "2026-12-12",
+      "category": "Concerts & Waterfront",
+      "dateWindow": "Tonight • Sat 12 Dec",
+      "title": "Sharmoofers Live at etisalat DSF Nights — Festival Bay",
+      "summary": "Saturday headline waterfront concert at Dubai Festival City Mall (advance registration required), paired with nightly IMAGINE water-and-light shows at 19:45 and 21:00, nightly 21:00 fireworks, and Gabby's Dollhouse Bubble Festival.",
+      "chips": [
+        "Advance Registration",
+        "IMAGINE 19:45 & 21:00",
+        "21:00 Fireworks"
+      ]
+    },
+    {
+      "id": "doggy-festive-market-els-club",
+      "status": "happening",
+      "expiresAfter": "2026-12-12",
+      "category": "Festive Lifestyle",
+      "dateWindow": "Today Only • 12:00–21:00",
+      "title": "Doggy Festive Market — The Els Club, Dubai Sports City",
+      "summary": "One-day pet-friendly festive market running today from 12:00 to 21:00 (AED 50 entry), featuring a giant paws-only paddling pool, dog show, Santa meet-and-greet, and seasonal food stalls.",
+      "chips": [
+        "Today Only",
+        "12:00–21:00",
+        "Entry AED 50"
+      ]
+    },
+    {
+      "id": "winter-city-expo-city-dubai",
+      "status": "happening",
+      "expiresAfter": "2026-12-31",
+      "category": "Festive Season",
+      "dateWindow": "Daily • 16:00–22:00",
+      "title": "Winter City & Disney+ — Al Wasl Plaza, Expo City Dubai",
+      "summary": "Open daily through 31 December (16:00–22:00; General Admission AED 60, Express Pass AED 175, under 3 free) with snowfall beneath Al Wasl Dome, Santa's Grotto, festive market chalets, and evening outdoor holiday movies.",
+      "chips": [
+        "From AED 60",
+        "16:00–22:00 Daily",
+        "Al Wasl Dome"
+      ]
+    },
+    {
+      "id": "dsf-waterfront-drone-shows-dec12",
+      "status": "happening",
+      "expiresAfter": "2027-01-17",
+      "category": "Waterfront & Events",
+      "dateWindow": "Nightly • 20:00 & 22:00",
+      "title": "DSF Light & Drone Shows — The Beach, JBR & Bluewaters Island",
+      "summary": "Two distinct music-synchronized drone displays nightly at 20:00 and 22:00 with free waterfront viewing through 17 January (19:30–22:30 light and laser programme; nightly 21:00 fireworks join from Monday, 14 December).",
+      "chips": [
+        "Free Viewing",
+        "20:00 & 22:00 Nightly",
+        "Fireworks Start 14 Dec"
+      ]
+    }
+  ]
+}

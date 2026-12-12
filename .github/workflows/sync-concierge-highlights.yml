@@ -1,0 +1,28 @@
+name: Sync Concierge Highlights Daily
+
+on:
+  schedule:
+    # 07:00 AM GST (Asia/Dubai, UTC+4)
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+
+jobs:
+  sync-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Push feed.json to Cloudflare Worker
+        env:
+          CONCIERGE_SYNC_TOKEN: ${{ secrets.CONCIERGE_SYNC_TOKEN }}
+          WORKER_SYNC_URL: https://concierge-highlights.stharanga89.workers.dev/api/sync
+          FEED_PATH: concierge-highlights/public/feed.json
+        run: |
+          test -n "$CONCIERGE_SYNC_TOKEN" || { echo "Missing CONCIERGE_SYNC_TOKEN secret"; exit 1; }
+          curl --fail-with-body -sS -X POST \
+            -H "Authorization: Bearer ${CONCIERGE_SYNC_TOKEN}" \
+            -H "Content-Type: application/json" \
+            --data-binary "@${FEED_PATH}" \
+            "${WORKER_SYNC_URL}"
+          echo ""

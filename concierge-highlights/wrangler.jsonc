@@ -1,0 +1,22 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "concierge-highlights",
+  "main": "src/index.ts",
+  "upload_source_maps": true,
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true,
+    "logs": { "head_sampling_rate": 1 }
+  },
+  "kv_namespaces": [
+    {
+      "binding": "GUEST_UPDATES",
+      "id": "ce15e644a6b948b2a02636b77dae1f63"
+    }
+  ]
+}
