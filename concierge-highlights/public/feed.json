@@ -2,7 +2,7 @@
   "meta": {
     "dateDisplay": "Monday, 14 December 2026",
     "dayOfWeek": "Monday",
-    "statusPill": "Live Monday Highlights • Updated 09:02 GST",
+    "statusPill": "Live Monday Highlights • Updated 22:23 GST",
     "ttlSeconds": 86400
   },
   "items": [
@@ -63,45 +63,45 @@
       ]
     },
     {
-      "id": "ishq-by-chef-bhatia-raffles-dubai",
-      "status": "new",
-      "expiresAfter": "2026-12-31",
-      "category": "Fine Dining",
-      "dateWindow": "Nightly Sitting • 20:00",
-      "title": "ISHQ by Chef Bhatia — Raffles Dubai, Wafi City",
-      "summary": "Intimate 22-seat Indian tasting-menu dining room by Chef Nimish Bhatia offering one nightly dinner sitting at 20:00 with 13- or 19-course vegetarian and non-vegetarian menus starting from AED 799 (advance reservation required).",
+      "id": "the-largest-marks-spencer-foodhall-outside-the-uk-has-of",
+      "status": "happening",
+      "expiresAfter": "2026-12-15",
+      "category": "Live Music & Events",
+      "dateWindow": "Now Open Daily",
+      "title": "The largest Marks & Spencer Foodhall outside the UK has officially opened at Dubai Festival City: inside the new flagship featuring fresh sushi stations, a live deli, and exclusive Deliveroo delivery",
+      "summary": "Shoppers at Dubai Festival City can now browse the aisles of the largest Marks & Spencer Foodhall located outside the United Kingdom. Timings: Now Open Daily · Entry: Walk-ins Welcome.",
       "chips": [
-        "Raffles Dubai, Wafi City",
-        "Single Sitting 20:00",
-        "From AED 799"
+        "Dubai Festival City",
+        "Now Open Daily",
+        "Walk-ins Welcome"
       ]
     },
     {
-      "id": "gymkhana-dubai-difc",
-      "status": "new",
-      "expiresAfter": "2026-12-31",
-      "category": "Fine Dining",
-      "dateWindow": "Daily Dinner • 18:30–01:00",
-      "title": "Gymkhana Dubai — Gate Village 7, DIFC",
-      "summary": "Newly opened two-level Dubai outpost of Mayfair's acclaimed Indian social-club restaurant with an outdoor terrace in Gate Village 7, DIFC, currently open daily for dinner from 18:30 to 01:00.",
+      "id": "dubai-shopping-festival-returns-this-winter-hatta-wadi-h",
+      "status": "happening",
+      "expiresAfter": "2026-12-15",
+      "category": "Festive Season",
+      "dateWindow": "2, 12 and 31 Dec • Evening Showcase",
+      "title": "Dubai Shopping Festival returns this winter — Hatta Wadi Hub",
+      "summary": "This winter, Dubai Shopping Festival (DSF) returns with huge shopping deals, live music, outdoor markets and food pop-ups—but the celebrations don’t stop in the city. Location: Hatta Wadi Hub, Dubai-Hatta Road · Dates: 2, 12 and 31 Dec · Timings: Evening Showcase · Entry: Free Entry.",
       "chips": [
-        "Gate Village 7, DIFC",
-        "Daily 18:30–01:00",
-        "Advance Booking"
+        "Hatta Wadi Hub, Dubai-Hatta Road",
+        "2, 12 and 31 Dec • Evening Showcase",
+        "Free Entry"
       ]
     },
     {
-      "id": "chicago-the-musical-coca-cola-arena",
+      "id": "jason-derulo-is-taking-front-stage-at-dubai-next-week-be",
       "status": "upcoming",
-      "expiresAfter": "2026-12-20",
-      "category": "Theatre & Live Events",
-      "dateWindow": "Wed 16 – Sun 20 Dec",
-      "title": "Chicago The Musical — Coca-Cola Arena, City Walk",
-      "summary": "Broadway's Tony Award-winning Jazz Age musical arrives at Coca-Cola Arena for eight performances over five days (16–20 December), bringing All That Jazz, Cell Block Tango, and Bob Fosse choreography to Dubai.",
+      "expiresAfter": "2026-12-21",
+      "category": "Live Music & Events",
+      "dateWindow": "Dec 17 • From 9PM",
+      "title": "Jason Derulo is taking front stage at Dubai next week — Be Beach DXB",
+      "summary": "When it comes to high-energy entertainment, Jason Derulo is already becoming one of the most talked-about live experiences. Location: Be Beach DXB, Dubai Harbour · Dates: Dec 17 · Timings: From 9PM · Entry: From AED 100.",
       "chips": [
-        "Coca-Cola Arena, City Walk",
-        "16–20 Dec • 8 Shows",
-        "Advance Tickets"
+        "Be Beach DXB, Dubai Harbour",
+        "Dec 17 • From 9PM",
+        "From AED 100"
       ]
     }
   ]
