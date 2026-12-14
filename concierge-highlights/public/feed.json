@@ -1,37 +1,37 @@
 {
   "meta": {
-    "dateDisplay": "Sunday, 13 December 2026",
-    "dayOfWeek": "Sunday",
-    "statusPill": "Live Sunday Highlights • Updated 20:57 GST",
+    "dateDisplay": "Monday, 14 December 2026",
+    "dayOfWeek": "Monday",
+    "statusPill": "Live Monday Highlights • Updated 09:02 GST",
     "ttlSeconds": 86400
   },
   "items": [
     {
-      "id": "sole-dxb-2026-final-day",
+      "id": "dsf-light-drone-fireworks-launch-dec14",
       "status": "happening",
-      "expiresAfter": "2026-12-13",
-      "category": "Culture & Music",
-      "dateWindow": "Final Day Today • 16:00–02:30",
-      "title": "Sole DXB 2026 (Final Day) — The Square, Nad Al Sheba",
-      "summary": "Closing day at The Square, Nad Al Sheba (16:00–02:30; 16+ after 20:00) featuring Sunday live sets by Rema, Digable Planets, Fatoumata Diawara, and Odeal, plus an optional 21+ Sunday Afterparty with Louie Vega all night (AED 285 add-on; passes from AED 495 via Platinumlist).",
+      "expiresAfter": "2027-01-17",
+      "category": "Waterfront & Events",
+      "dateWindow": "Fireworks Launch Tonight • 20:00–22:00",
+      "title": "DSF Light Show & Nightly Fireworks — The Beach, JBR & Bluewaters",
+      "summary": "Nightly 21:00 DSF fireworks launch tonight across the bay between The Beach, JBR and Bluewaters Island (14 Dec – 17 Jan), joining two free music-synchronized drone and laser shows nightly at 20:00 and 22:00 (19:30–22:30 viewing window).",
       "chips": [
-        "The Square, Nad Al Sheba",
-        "Today 16:00–02:30",
-        "Rema & Digable Planets"
+        "The Beach, JBR & Bluewaters",
+        "Drones 20:00 & 22:00 • Fireworks 21:00",
+        "Free Viewing"
       ]
     },
     {
-      "id": "beach-canteen-sunday-sessions-dec13",
+      "id": "winter-city-expo-city-dubai-2026",
       "status": "happening",
-      "expiresAfter": "2026-12-27",
-      "category": "Beach & Dining",
-      "dateWindow": "Today • 16:00–00:00",
-      "title": "etisalat Beach Canteen: Sunday Sessions — Nessnass Beach, Jumeirah",
-      "summary": "Free-entry beachfront food and music festival open daily 16:00–00:00 through 27 December with 50+ dining pop-ups including UAE debuts L'Industrie Pizzeria, Dough Doughnuts, and Bun n Sum, kicking off its new Sunday Sessions concert series tonight with DJ Mubarak and Anthony Touma.",
+      "expiresAfter": "2026-12-31",
+      "category": "Festive Season",
+      "dateWindow": "Today • 16:00–22:00",
+      "title": "Winter City & Disney+ — Al Wasl Plaza, Expo City Dubai",
+      "summary": "Open daily 16:00–22:00 through 31 December beneath Al Wasl Dome (General Admission AED 60, Express Pass AED 175, under 3 free), featuring snowfall, Santa's Grotto, Mrs. Claus' Bakery, festive market chalets, and evening outdoor holiday films.",
       "chips": [
-        "Nessnass Beach, Jumeirah",
-        "Daily 16:00–00:00",
-        "Free Entry • Live Music 18:00+"
+        "Al Wasl Plaza, Expo City",
+        "Daily 16:00–22:00",
+        "From AED 60 • Under 3 Free"
       ]
     },
     {
@@ -39,12 +39,12 @@
       "status": "happening",
       "expiresAfter": "2026-12-27",
       "category": "Festive Season",
-      "dateWindow": "Sun Hours • 12:00–Late",
+      "dateWindow": "Mon Hours • 15:00–Late",
       "title": "Madinat Jumeirah Festive Market — Fort Island",
-      "summary": "Open today from 12:00 midday until late (Fri–Sun weekend hours; Mon–Thu from 15:00) through 27 December with free first-come entry, featuring a 36-foot Christmas tree with light-and-sound shows, festive Abra rides, a Venetian carousel, artisan stalls, and live bands.",
+      "summary": "Open today on weekday hours from 15:00 until late (Mon–Thu 15:00–late; Fri–Sun from 12:00) through 27 December with free first-come entry, featuring a 36-foot Christmas tree with light-and-sound shows, festive Abra rides, Venetian carousel, and live bands.",
       "chips": [
         "Madinat Jumeirah Fort Island",
-        "Today 12:00–Late",
+        "Today 15:00–Late",
         "Free Entry • Taxi Advised"
       ]
     },
@@ -53,55 +53,55 @@
       "status": "happening",
       "expiresAfter": "2026-12-23",
       "category": "Waterfront & Events",
-      "dateWindow": "Tonight • Fireworks 21:00",
+      "dateWindow": "Tonight • IMAGINE 19:00–22:00",
       "title": "Etisalat DSF Nights Fireworks & IMAGINE — Festival Bay",
-      "summary": "Free waterfront evening at Dubai Festival City Mall (Sunday dining open 10:00–00:00) featuring IMAGINE water, laser, and projection shows from 19:00 to 23:00 and nightly fireworks over the creek at 21:00 through 23 December.",
+      "summary": "Free Monday waterfront evening at Dubai Festival City Mall (weekday F&B open 10:00–23:00; mall 10:00–22:00) with IMAGINE water-and-laser shows from 19:00 to 22:00 and nightly fireworks over the creek at 21:00 through 23 December.",
       "chips": [
         "Festival Bay, Dubai Festival City",
-        "IMAGINE 19:00–23:00",
+        "IMAGINE 19:00–22:00",
         "21:00 Fireworks • Free"
       ]
     },
     {
-      "id": "the-largest-marks-spencer-foodhall-outside-the-uk-has-of",
-      "status": "happening",
-      "expiresAfter": "2026-12-14",
-      "category": "Live Music & Events",
-      "dateWindow": "Now Open Daily",
-      "title": "The largest Marks & Spencer Foodhall outside the UK has officially opened at Dubai Festival City: inside the new flagship featuring fresh sushi stations, a live deli, and exclusive Deliveroo delivery",
-      "summary": "Shoppers at Dubai Festival City can now browse the aisles of the largest Marks & Spencer Foodhall located outside the United Kingdom. Timings: Now Open Daily · Entry: Walk-ins Welcome.",
+      "id": "ishq-by-chef-bhatia-raffles-dubai",
+      "status": "new",
+      "expiresAfter": "2026-12-31",
+      "category": "Fine Dining",
+      "dateWindow": "Nightly Sitting • 20:00",
+      "title": "ISHQ by Chef Bhatia — Raffles Dubai, Wafi City",
+      "summary": "Intimate 22-seat Indian tasting-menu dining room by Chef Nimish Bhatia offering one nightly dinner sitting at 20:00 with 13- or 19-course vegetarian and non-vegetarian menus starting from AED 799 (advance reservation required).",
       "chips": [
-        "Dubai Festival City",
-        "Now Open Daily",
-        "Walk-ins Welcome"
+        "Raffles Dubai, Wafi City",
+        "Single Sitting 20:00",
+        "From AED 799"
       ]
     },
     {
-      "id": "dubai-shopping-festival-returns-this-winter-hatta-wadi-h",
-      "status": "happening",
-      "expiresAfter": "2026-12-14",
-      "category": "Festive Season",
-      "dateWindow": "2, 12 and 31 Dec • Evening Showcase",
-      "title": "Dubai Shopping Festival returns this winter — Hatta Wadi Hub",
-      "summary": "This winter, Dubai Shopping Festival (DSF) returns with huge shopping deals, live music, outdoor markets and food pop-ups—but the celebrations don’t stop in the city. Location: Hatta Wadi Hub, Dubai-Hatta Road · Dates: 2, 12 and 31 Dec · Timings: Evening Showcase · Entry: Free Entry.",
+      "id": "gymkhana-dubai-difc",
+      "status": "new",
+      "expiresAfter": "2026-12-31",
+      "category": "Fine Dining",
+      "dateWindow": "Daily Dinner • 18:30–01:00",
+      "title": "Gymkhana Dubai — Gate Village 7, DIFC",
+      "summary": "Newly opened two-level Dubai outpost of Mayfair's acclaimed Indian social-club restaurant with an outdoor terrace in Gate Village 7, DIFC, currently open daily for dinner from 18:30 to 01:00.",
       "chips": [
-        "Hatta Wadi Hub, Dubai-Hatta Road",
-        "2, 12 and 31 Dec • Evening Showcase",
-        "Free Entry"
+        "Gate Village 7, DIFC",
+        "Daily 18:30–01:00",
+        "Advance Booking"
       ]
     },
     {
-      "id": "jason-derulo-is-taking-front-stage-at-dubai-next-week-be",
+      "id": "chicago-the-musical-coca-cola-arena",
       "status": "upcoming",
       "expiresAfter": "2026-12-20",
-      "category": "Live Music & Events",
-      "dateWindow": "Dec 17 • From 9PM",
-      "title": "Jason Derulo is taking front stage at Dubai next week — Be Beach DXB",
-      "summary": "When it comes to high-energy entertainment, Jason Derulo is already becoming one of the most talked-about live experiences. Location: Be Beach DXB, Dubai Harbour · Dates: Dec 17 · Timings: From 9PM · Entry: From AED 100.",
+      "category": "Theatre & Live Events",
+      "dateWindow": "Wed 16 – Sun 20 Dec",
+      "title": "Chicago The Musical — Coca-Cola Arena, City Walk",
+      "summary": "Broadway's Tony Award-winning Jazz Age musical arrives at Coca-Cola Arena for eight performances over five days (16–20 December), bringing All That Jazz, Cell Block Tango, and Bob Fosse choreography to Dubai.",
       "chips": [
-        "Be Beach DXB, Dubai Harbour",
-        "Dec 17 • From 9PM",
-        "From AED 100"
+        "Coca-Cola Arena, City Walk",
+        "16–20 Dec • 8 Shows",
+        "Advance Tickets"
       ]
     }
   ]
