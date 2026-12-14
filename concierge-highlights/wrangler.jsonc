@@ -13,10 +13,31 @@
     "enabled": true,
     "logs": { "head_sampling_rate": 1 }
   },
+  "vars": {
+    "ENVIRONMENT": "production"
+  },
   "kv_namespaces": [
     {
       "binding": "GUEST_UPDATES",
       "id": "ce15e644a6b948b2a02636b77dae1f63"
     }
-  ]
+  ],
+  "env": {
+    "production": {
+      "name": "concierge-highlights",
+      "observability": {
+        "enabled": true,
+        "logs": { "head_sampling_rate": 1 }
+      },
+      "vars": {
+        "ENVIRONMENT": "production"
+      },
+      "kv_namespaces": [
+        {
+          "binding": "GUEST_UPDATES",
+          "id": "ce15e644a6b948b2a02636b77dae1f63"
+        }
+      ]
+    }
+  }
 }
