@@ -1,19 +1,33 @@
 {
   "meta": {
-    "dateDisplay": "Monday, 14 December 2026",
-    "dayOfWeek": "Monday",
-    "statusPill": "Live Monday Highlights • Updated 22:23 GST",
+    "dateDisplay": "Tuesday, 15 December 2026",
+    "dayOfWeek": "Tuesday",
+    "statusPill": "Live Tuesday Highlights • Updated 09:26 GST",
     "ttlSeconds": 86400
   },
   "items": [
     {
-      "id": "dsf-light-drone-fireworks-launch-dec14",
+      "id": "global-village-season-31-tuesday-dec15",
+      "status": "happening",
+      "expiresAfter": "2026-12-15",
+      "category": "Culture & Festive",
+      "dateWindow": "Tue Hours • 16:00–00:00",
+      "title": "Global Village Season 31 — Family, Couples & Ladies Tuesday",
+      "summary": "Open today 16:00–00:00 on Sheikh Mohammed Bin Zayed Road (Tuesdays reserved exclusively for families, couples, and ladies). Any Day entry is AED 30 (weekday AED 25 tickets are not valid 11 Dec – 11 Jan; under 3, 65+, and PoD + 1 companion free).",
+      "chips": [
+        "Global Village",
+        "Today 16:00–00:00",
+        "AED 30 • Families & Ladies"
+      ]
+    },
+    {
+      "id": "dsf-light-drone-fireworks-jbr-bluewaters",
       "status": "happening",
       "expiresAfter": "2027-01-17",
       "category": "Waterfront & Events",
-      "dateWindow": "Fireworks Launch Tonight • 20:00–22:00",
+      "dateWindow": "Tonight • 20:00, 21:00 & 22:00",
       "title": "DSF Light Show & Nightly Fireworks — The Beach, JBR & Bluewaters",
-      "summary": "Nightly 21:00 DSF fireworks launch tonight across the bay between The Beach, JBR and Bluewaters Island (14 Dec – 17 Jan), joining two free music-synchronized drone and laser shows nightly at 20:00 and 22:00 (19:30–22:30 viewing window).",
+      "summary": "Free waterfront spectacle nightly through 17 January with two music-synchronized drone and laser shows at 20:00 and 22:00 plus nightly fireworks at 21:00 across the bay between The Beach, JBR and Bluewaters Island (19:30–22:30 viewing window).",
       "chips": [
         "The Beach, JBR & Bluewaters",
         "Drones 20:00 & 22:00 • Fireworks 21:00",
@@ -21,87 +35,73 @@
       ]
     },
     {
-      "id": "winter-city-expo-city-dubai-2026",
-      "status": "happening",
-      "expiresAfter": "2026-12-31",
-      "category": "Festive Season",
-      "dateWindow": "Today • 16:00–22:00",
-      "title": "Winter City & Disney+ — Al Wasl Plaza, Expo City Dubai",
-      "summary": "Open daily 16:00–22:00 through 31 December beneath Al Wasl Dome (General Admission AED 60, Express Pass AED 175, under 3 free), featuring snowfall, Santa's Grotto, Mrs. Claus' Bakery, festive market chalets, and evening outdoor holiday films.",
-      "chips": [
-        "Al Wasl Plaza, Expo City",
-        "Daily 16:00–22:00",
-        "From AED 60 • Under 3 Free"
-      ]
-    },
-    {
-      "id": "madinat-jumeirah-festive-market-2026",
+      "id": "etisalat-beach-canteen-nessnass-beach",
       "status": "happening",
       "expiresAfter": "2026-12-27",
-      "category": "Festive Season",
-      "dateWindow": "Mon Hours • 15:00–Late",
-      "title": "Madinat Jumeirah Festive Market — Fort Island",
-      "summary": "Open today on weekday hours from 15:00 until late (Mon–Thu 15:00–late; Fri–Sun from 12:00) through 27 December with free first-come entry, featuring a 36-foot Christmas tree with light-and-sound shows, festive Abra rides, Venetian carousel, and live bands.",
+      "category": "Beach & Dining",
+      "dateWindow": "Today • 16:00–00:00",
+      "title": "etisalat Beach Canteen — Nessnass Beach, Jumeirah",
+      "summary": "Free-entry beachfront food and music festival open daily 16:00–00:00 through 27 December with 50+ dining pop-ups including UAE debuts L'Industrie Pizzeria, Dough Doughnuts, and Bun n Sum, daily Live Kitchen chef workshops, and free live music from 18:00.",
       "chips": [
-        "Madinat Jumeirah Fort Island",
-        "Today 15:00–Late",
-        "Free Entry • Taxi Advised"
+        "Nessnass Beach, Jumeirah",
+        "Daily 16:00–00:00",
+        "Free Entry • Live Music 18:00+"
       ]
     },
     {
-      "id": "dsf-nights-fireworks-imagine-festival-bay",
-      "status": "happening",
-      "expiresAfter": "2026-12-23",
-      "category": "Waterfront & Events",
-      "dateWindow": "Tonight • IMAGINE 19:00–22:00",
-      "title": "Etisalat DSF Nights Fireworks & IMAGINE — Festival Bay",
-      "summary": "Free Monday waterfront evening at Dubai Festival City Mall (weekday F&B open 10:00–23:00; mall 10:00–22:00) with IMAGINE water-and-laser shows from 19:00 to 22:00 and nightly fireworks over the creek at 21:00 through 23 December.",
+      "id": "lavenue-by-costes-dubai-mall",
+      "status": "new",
+      "expiresAfter": "2026-12-31",
+      "category": "Fine Dining",
+      "dateWindow": "Daily • 10:00–01:00",
+      "title": "L'Avenue by Costes — Fashion Avenue, The Dubai Mall",
+      "summary": "Newly opened first UAE outpost of Paris's iconic Costes brasserie on Fashion Avenue (2nd Floor, Fountain View), open daily 10:00–01:00 (last order 23:45) with Parisian Evenings live singer and musicians nightly 20:00–22:30 (smart elegant attire).",
       "chips": [
-        "Festival Bay, Dubai Festival City",
-        "IMAGINE 19:00–22:00",
-        "21:00 Fireworks • Free"
+        "Fashion Avenue, Dubai Mall",
+        "Daily 10:00–01:00",
+        "Live Music 20:00–22:30"
       ]
     },
     {
-      "id": "the-largest-marks-spencer-foodhall-outside-the-uk-has-of",
-      "status": "happening",
-      "expiresAfter": "2026-12-15",
-      "category": "Live Music & Events",
-      "dateWindow": "Now Open Daily",
-      "title": "The largest Marks & Spencer Foodhall outside the UK has officially opened at Dubai Festival City: inside the new flagship featuring fresh sushi stations, a live deli, and exclusive Deliveroo delivery",
-      "summary": "Shoppers at Dubai Festival City can now browse the aisles of the largest Marks & Spencer Foodhall located outside the United Kingdom. Timings: Now Open Daily · Entry: Walk-ins Welcome.",
+      "id": "iris-harbour-dubai-harbour",
+      "status": "new",
+      "expiresAfter": "2026-12-31",
+      "category": "Waterfront & Nightlife",
+      "dateWindow": "Sunsets • Mon–Fri 16:00–19:00",
+      "title": "Iris Harbour — Dubai Harbour",
+      "summary": "Newly opened waterfront terrace home of Dubai favorite Iris sitting above Bar Du Port at Dubai Harbour, featuring Mon–Fri Sunset Sessions (16:00–19:00), marina views, elevated cocktails, sharing plates, and late-night deep house.",
       "chips": [
-        "Dubai Festival City",
-        "Now Open Daily",
-        "Walk-ins Welcome"
+        "Dubai Harbour",
+        "Sunsets 16:00–19:00",
+        "Marina Terrace"
       ]
     },
     {
-      "id": "dubai-shopping-festival-returns-this-winter-hatta-wadi-h",
-      "status": "happening",
-      "expiresAfter": "2026-12-15",
-      "category": "Festive Season",
-      "dateWindow": "2, 12 and 31 Dec • Evening Showcase",
-      "title": "Dubai Shopping Festival returns this winter — Hatta Wadi Hub",
-      "summary": "This winter, Dubai Shopping Festival (DSF) returns with huge shopping deals, live music, outdoor markets and food pop-ups—but the celebrations don’t stop in the city. Location: Hatta Wadi Hub, Dubai-Hatta Road · Dates: 2, 12 and 31 Dec · Timings: Evening Showcase · Entry: Free Entry.",
-      "chips": [
-        "Hatta Wadi Hub, Dubai-Hatta Road",
-        "2, 12 and 31 Dec • Evening Showcase",
-        "Free Entry"
-      ]
-    },
-    {
-      "id": "jason-derulo-is-taking-front-stage-at-dubai-next-week-be",
+      "id": "denis-matsuev-dubai-opera-dec16",
       "status": "upcoming",
-      "expiresAfter": "2026-12-21",
-      "category": "Live Music & Events",
-      "dateWindow": "Dec 17 • From 9PM",
-      "title": "Jason Derulo is taking front stage at Dubai next week — Be Beach DXB",
-      "summary": "When it comes to high-energy entertainment, Jason Derulo is already becoming one of the most talked-about live experiences. Location: Be Beach DXB, Dubai Harbour · Dates: Dec 17 · Timings: From 9PM · Entry: From AED 100.",
+      "expiresAfter": "2026-12-16",
+      "category": "Classical & Jazz",
+      "dateWindow": "Tomorrow Wed 16 Dec • 20:00",
+      "title": "Denis Matsuev: Classics & Jazz — Dubai Opera, Downtown Dubai",
+      "summary": "Virtuoso pianist Denis Matsuev performs his Classics & Jazz programme with ensemble tomorrow at 20:00 (building opens 18:00, doors 19:30; ~2 hours with interval; tickets from AED 350; strict no-latecomer policy).",
       "chips": [
-        "Be Beach DXB, Dubai Harbour",
-        "Dec 17 • From 9PM",
-        "From AED 100"
+        "Dubai Opera, Downtown",
+        "Wed 16 Dec • 20:00",
+        "From AED 350"
+      ]
+    },
+    {
+      "id": "chicago-the-musical-coca-cola-arena",
+      "status": "upcoming",
+      "expiresAfter": "2026-12-20",
+      "category": "Theatre & Live Events",
+      "dateWindow": "Opens Tomorrow • 16–20 Dec",
+      "title": "Chicago The Musical — Coca-Cola Arena, City Walk",
+      "summary": "Broadway's Tony Award-winning Jazz Age musical opens tomorrow for eight shows over five days (daily 15:00 matinees; Fri–Sun 20:00 evening shows; doors 1 hour prior; ages 12+; tickets from AED 49 to AED 699).",
+      "chips": [
+        "Coca-Cola Arena, City Walk",
+        "16–20 Dec • 8 Shows",
+        "From AED 49 • 12+"
       ]
     }
   ]
