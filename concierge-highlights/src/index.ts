@@ -119,7 +119,7 @@ export default {
 
     try {
       if (url.pathname === '/healthz' && request.method === 'GET') {
-        return jsonResponse({ ok: true, dubaiDate: getDubaiDateIso() }, 200, 'no-store', requestId);
+        return jsonResponse({ ok: true, service: 'concierge-highlights', dubaiDate: getDubaiDateIso() }, 200, 'no-store', requestId);
       }
 
       if (url.pathname === '/readyz' && request.method === 'GET') {
