@@ -1,25 +1,11 @@
 {
   "meta": {
-    "dateDisplay": "Tuesday, 15 December 2026",
-    "dayOfWeek": "Tuesday",
-    "statusPill": "Live Tuesday Highlights • Updated 09:26 GST",
+    "dateDisplay": "Wednesday, 16 December 2026",
+    "dayOfWeek": "Wednesday",
+    "statusPill": "Live Wednesday Highlights • Updated 02:33 GST",
     "ttlSeconds": 86400
   },
   "items": [
-    {
-      "id": "global-village-season-31-tuesday-dec15",
-      "status": "happening",
-      "expiresAfter": "2026-12-15",
-      "category": "Culture & Festive",
-      "dateWindow": "Tue Hours • 16:00–00:00",
-      "title": "Global Village Season 31 — Family, Couples & Ladies Tuesday",
-      "summary": "Open today 16:00–00:00 on Sheikh Mohammed Bin Zayed Road (Tuesdays reserved exclusively for families, couples, and ladies). Any Day entry is AED 30 (weekday AED 25 tickets are not valid 11 Dec – 11 Jan; under 3, 65+, and PoD + 1 companion free).",
-      "chips": [
-        "Global Village",
-        "Today 16:00–00:00",
-        "AED 30 • Families & Ladies"
-      ]
-    },
     {
       "id": "dsf-light-drone-fireworks-jbr-bluewaters",
       "status": "happening",
@@ -46,6 +32,20 @@
         "Nessnass Beach, Jumeirah",
         "Daily 16:00–00:00",
         "Free Entry • Live Music 18:00+"
+      ]
+    },
+    {
+      "id": "dubai-shopping-festival-returns-this-winter-hatta-wadi-h",
+      "status": "happening",
+      "expiresAfter": "2026-12-17",
+      "category": "Festive Season",
+      "dateWindow": "2, 12 and 31 Dec • Evening Showcase",
+      "title": "Dubai Shopping Festival returns this winter — Hatta Wadi Hub",
+      "summary": "This winter, Dubai Shopping Festival (DSF) returns with huge shopping deals, live music, outdoor markets and food pop-ups—but the celebrations don’t stop in the city. Location: Hatta Wadi Hub, Dubai-Hatta Road · Dates: 2, 12 and 31 Dec · Timings: Evening Showcase · Entry: Free Entry.",
+      "chips": [
+        "Hatta Wadi Hub, Dubai-Hatta Road",
+        "2, 12 and 31 Dec • Evening Showcase",
+        "Free Entry"
       ]
     },
     {
@@ -77,31 +77,31 @@
       ]
     },
     {
-      "id": "denis-matsuev-dubai-opera-dec16",
-      "status": "upcoming",
-      "expiresAfter": "2026-12-16",
-      "category": "Classical & Jazz",
-      "dateWindow": "Tomorrow Wed 16 Dec • 20:00",
-      "title": "Denis Matsuev: Classics & Jazz — Dubai Opera, Downtown Dubai",
-      "summary": "Virtuoso pianist Denis Matsuev performs his Classics & Jazz programme with ensemble tomorrow at 20:00 (building opens 18:00, doors 19:30; ~2 hours with interval; tickets from AED 350; strict no-latecomer policy).",
+      "id": "london-s-indo-chinese-favourite-fatt-pundit-is-coming-to",
+      "status": "new",
+      "expiresAfter": "2026-12-23",
+      "category": "Fine Dining",
+      "dateWindow": "Now Open in Dubai",
+      "title": "London’s Indo-Chinese favourite Fatt Pundit is coming to Dubai in 2027",
+      "summary": "Good things come in bamboo steamers Good news for anyone who’s had Fatt Pundit on their London restaurant list. Location: The Hangout by Mall · Entry: Walk-ins Welcome.",
       "chips": [
-        "Dubai Opera, Downtown",
-        "Wed 16 Dec • 20:00",
-        "From AED 350"
+        "The Hangout by Mall",
+        "Walk-ins Welcome",
+        "Fine Dining"
       ]
     },
     {
-      "id": "chicago-the-musical-coca-cola-arena",
+      "id": "jason-derulo-is-taking-front-stage-at-dubai-next-week-be",
       "status": "upcoming",
-      "expiresAfter": "2026-12-20",
-      "category": "Theatre & Live Events",
-      "dateWindow": "Opens Tomorrow • 16–20 Dec",
-      "title": "Chicago The Musical — Coca-Cola Arena, City Walk",
-      "summary": "Broadway's Tony Award-winning Jazz Age musical opens tomorrow for eight shows over five days (daily 15:00 matinees; Fri–Sun 20:00 evening shows; doors 1 hour prior; ages 12+; tickets from AED 49 to AED 699).",
+      "expiresAfter": "2026-12-23",
+      "category": "Live Music & Events",
+      "dateWindow": "Dec 17 • From 9PM",
+      "title": "Jason Derulo is taking front stage at Dubai next week — Be Beach DXB",
+      "summary": "When it comes to high-energy entertainment, Jason Derulo is already becoming one of the most talked-about live experiences. Location: Be Beach DXB, Dubai Harbour · Dates: Dec 17 · Timings: From 9PM · Entry: From AED 100.",
       "chips": [
-        "Coca-Cola Arena, City Walk",
-        "16–20 Dec • 8 Shows",
-        "From AED 49 • 12+"
+        "Be Beach DXB, Dubai Harbour",
+        "Dec 17 • From 9PM",
+        "From AED 100"
       ]
     }
   ]
