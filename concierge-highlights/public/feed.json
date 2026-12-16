@@ -2,7 +2,7 @@
   "meta": {
     "dateDisplay": "Wednesday, 16 December 2026",
     "dayOfWeek": "Wednesday",
-    "statusPill": "Live Wednesday Highlights • Updated 09:18 GST",
+    "statusPill": "Live Wednesday Highlights • Updated 17:54 GST",
     "ttlSeconds": 86400
   },
   "items": [
@@ -49,6 +49,20 @@
       ]
     },
     {
+      "id": "dubai-shopping-festival-returns-this-winter-hatta-wadi-h",
+      "status": "happening",
+      "expiresAfter": "2026-12-17",
+      "category": "Festive Season",
+      "dateWindow": "2, 12 and 31 Dec • Evening Showcase",
+      "title": "Dubai Shopping Festival returns this winter — Hatta Wadi Hub",
+      "summary": "This winter, Dubai Shopping Festival (DSF) returns with huge shopping deals, live music, outdoor markets and food pop-ups—but the celebrations don’t stop in the city. Location: Hatta Wadi Hub, Dubai-Hatta Road · Dates: 2, 12 and 31 Dec · Timings: Evening Showcase · Entry: Free Entry.",
+      "chips": [
+        "Hatta Wadi Hub, Dubai-Hatta Road",
+        "2, 12 and 31 Dec • Evening Showcase",
+        "Free Entry"
+      ]
+    },
+    {
       "id": "ossiano-reopened-atlantis-the-palm",
       "status": "new",
       "expiresAfter": "2026-12-31",
@@ -63,45 +77,31 @@
       ]
     },
     {
-      "id": "casita-by-casa-amor-mandarin-oriental",
+      "id": "aventura-parks-dubai-ziplines-and-aerial-obstacle-course",
       "status": "new",
-      "expiresAfter": "2026-12-31",
-      "category": "Beach & Dining",
-      "dateWindow": "Daily • 12:00–18:30",
-      "title": "Casita by Casa Amor — Mandarin Oriental Jumeira",
-      "summary": "Newly launched relaxed winter beachfront dining concept at Mandarin Oriental Jumeira blending Mediterranean cooking with Latin American accents (restaurant daily 12:00–18:30, Thu–Sat dinner 18:30–22:00; beach 09:00–sunset).",
+      "expiresAfter": "2026-12-23",
+      "category": "City Highlights",
+      "dateWindow": "Now Open in Dubai",
+      "title": "Aventura Parks Dubai ziplines and aerial obstacle courses",
+      "summary": "Watch visitors tackle extreme aerial skateboards, giant rope webs, and Dubai’s longest ziplines hidden in the natural tree canopy at Aventura Parks.",
       "chips": [
-        "Mandarin Oriental Jumeira",
-        "Today 12:00–18:30",
-        "Beachfront Dining"
+        "Aventura Park",
+        "City Highlights",
+        "Now Open"
       ]
     },
     {
-      "id": "christmas-carol-theatre-by-qe2-dec17",
+      "id": "jason-derulo-is-taking-front-stage-at-dubai-next-week-be",
       "status": "upcoming",
-      "expiresAfter": "2026-12-26",
-      "category": "Festive Family Theatre",
-      "dateWindow": "Opens Tomorrow • 18:30",
-      "title": "A Christmas Carol — Theatre by QE2, Port Rashid",
-      "summary": "Charles Dickens's festive classic opens tomorrow aboard the QE2 at Port Rashid (Thu 17 Dec 18:30–20:45; eight performances through 26 December; ~2 hours with interval; ages 3+; tickets from AED 79).",
-      "chips": [
-        "Theatre by QE2, Port Rashid",
-        "Thu 17 Dec • 18:30",
-        "From AED 79 • 3+"
-      ]
-    },
-    {
-      "id": "jason-derulo-live-be-beach-dxb-dec17",
-      "status": "upcoming",
-      "expiresAfter": "2026-12-17",
-      "category": "Live Music & Nightlife",
-      "dateWindow": "Tomorrow Thu 17 Dec • From 21:00",
-      "title": "Jason Derulo Live — Be Beach DXB, Dubai Harbour",
-      "summary": "Multi-platinum pop headliner takes over the beachfront stage at Be Beach DXB, Dubai Harbour tomorrow night from 21:00 onwards (21+ only; tickets from AED 100).",
+      "expiresAfter": "2026-12-23",
+      "category": "Live Music & Events",
+      "dateWindow": "Dec 17 • From 9PM",
+      "title": "Jason Derulo is taking front stage at Dubai next week — Be Beach DXB",
+      "summary": "When it comes to high-energy entertainment, Jason Derulo is already becoming one of the most talked-about live experiences. Location: Be Beach DXB, Dubai Harbour · Dates: Dec 17 · Timings: From 9PM · Entry: From AED 100.",
       "chips": [
         "Be Beach DXB, Dubai Harbour",
-        "Thu 17 Dec • From 21:00",
-        "From AED 100 • 21+"
+        "Dec 17 • From 9PM",
+        "From AED 100"
       ]
     }
   ]
