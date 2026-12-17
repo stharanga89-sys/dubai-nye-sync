@@ -1,25 +1,11 @@
 {
   "meta": {
-    "dateDisplay": "Wednesday, 16 December 2026",
-    "dayOfWeek": "Wednesday",
-    "statusPill": "Live Wednesday Highlights • Updated 17:54 GST",
+    "dateDisplay": "Thursday, 17 December 2026",
+    "dayOfWeek": "Thursday",
+    "statusPill": "Live Thursday Highlights • Updated 13:10 GST",
     "ttlSeconds": 86400
   },
   "items": [
-    {
-      "id": "denis-matsuev-dubai-opera-dec16",
-      "status": "happening",
-      "expiresAfter": "2026-12-16",
-      "category": "Classical & Jazz",
-      "dateWindow": "Tonight Only • 20:00",
-      "title": "Denis Matsuev: Classics & Jazz — Dubai Opera, Downtown Dubai",
-      "summary": "One-night-only classical and jazz showcase tonight at 20:00 (building opens 18:00, auditorium doors 19:30; ~2 hours with interval; tickets from AED 350; strict no-latecomer policy once the concert begins).",
-      "chips": [
-        "Dubai Opera, Downtown",
-        "Tonight 20:00",
-        "From AED 350"
-      ]
-    },
     {
       "id": "chicago-the-musical-opening-day-dec16",
       "status": "happening",
@@ -63,6 +49,20 @@
       ]
     },
     {
+      "id": "jason-derulo-is-taking-front-stage-at-dubai-next-week-be",
+      "status": "happening",
+      "expiresAfter": "2026-12-18",
+      "category": "Live Music & Events",
+      "dateWindow": "Today • From 9PM",
+      "title": "Jason Derulo is taking front stage at Dubai next week — Be Beach DXB",
+      "summary": "When it comes to high-energy entertainment, Jason Derulo is already becoming one of the most talked-about live experiences. Location: Be Beach DXB, Dubai Harbour · Dates: Dec 17 · Timings: From 9PM · Entry: From AED 100.",
+      "chips": [
+        "Be Beach DXB, Dubai Harbour",
+        "Dec 17 • From 9PM",
+        "From AED 100"
+      ]
+    },
+    {
       "id": "ossiano-reopened-atlantis-the-palm",
       "status": "new",
       "expiresAfter": "2026-12-31",
@@ -78,30 +78,16 @@
     },
     {
       "id": "aventura-parks-dubai-ziplines-and-aerial-obstacle-course",
-      "status": "new",
-      "expiresAfter": "2026-12-23",
+      "status": "upcoming",
+      "expiresAfter": "2026-12-24",
       "category": "City Highlights",
-      "dateWindow": "Now Open in Dubai",
+      "dateWindow": "Upcoming in Dubai",
       "title": "Aventura Parks Dubai ziplines and aerial obstacle courses",
       "summary": "Watch visitors tackle extreme aerial skateboards, giant rope webs, and Dubai’s longest ziplines hidden in the natural tree canopy at Aventura Parks.",
       "chips": [
         "Aventura Park",
         "City Highlights",
-        "Now Open"
-      ]
-    },
-    {
-      "id": "jason-derulo-is-taking-front-stage-at-dubai-next-week-be",
-      "status": "upcoming",
-      "expiresAfter": "2026-12-23",
-      "category": "Live Music & Events",
-      "dateWindow": "Dec 17 • From 9PM",
-      "title": "Jason Derulo is taking front stage at Dubai next week — Be Beach DXB",
-      "summary": "When it comes to high-energy entertainment, Jason Derulo is already becoming one of the most talked-about live experiences. Location: Be Beach DXB, Dubai Harbour · Dates: Dec 17 · Timings: From 9PM · Entry: From AED 100.",
-      "chips": [
-        "Be Beach DXB, Dubai Harbour",
-        "Dec 17 • From 9PM",
-        "From AED 100"
+        "Upcoming"
       ]
     }
   ]
