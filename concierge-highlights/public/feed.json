@@ -1,8 +1,8 @@
 {
   "meta": {
-    "dateDisplay": "Thursday, 17 December 2026",
-    "dayOfWeek": "Thursday",
-    "statusPill": "Live Thursday Highlights • Updated 13:10 GST",
+    "dateDisplay": "Friday, 18 December 2026",
+    "dayOfWeek": "Friday",
+    "statusPill": "Live Friday Highlights • Updated 13:04 GST",
     "ttlSeconds": 86400
   },
   "items": [
@@ -35,20 +35,6 @@
       ]
     },
     {
-      "id": "dubai-shopping-festival-returns-this-winter-hatta-wadi-h",
-      "status": "happening",
-      "expiresAfter": "2026-12-17",
-      "category": "Festive Season",
-      "dateWindow": "2, 12 and 31 Dec • Evening Showcase",
-      "title": "Dubai Shopping Festival returns this winter — Hatta Wadi Hub",
-      "summary": "This winter, Dubai Shopping Festival (DSF) returns with huge shopping deals, live music, outdoor markets and food pop-ups—but the celebrations don’t stop in the city. Location: Hatta Wadi Hub, Dubai-Hatta Road · Dates: 2, 12 and 31 Dec · Timings: Evening Showcase · Entry: Free Entry.",
-      "chips": [
-        "Hatta Wadi Hub, Dubai-Hatta Road",
-        "2, 12 and 31 Dec • Evening Showcase",
-        "Free Entry"
-      ]
-    },
-    {
       "id": "jason-derulo-is-taking-front-stage-at-dubai-next-week-be",
       "status": "happening",
       "expiresAfter": "2026-12-18",
@@ -60,6 +46,34 @@
         "Be Beach DXB, Dubai Harbour",
         "Dec 17 • From 9PM",
         "From AED 100"
+      ]
+    },
+    {
+      "id": "madrid-s-celebrated-japanese-peruvian-hand-roll-bar-make",
+      "status": "happening",
+      "expiresAfter": "2026-12-19",
+      "category": "Fine Dining",
+      "dateWindow": "Now Open Daily",
+      "title": "Madrid’s celebrated Japanese-Peruvian hand roll bar makes its Dubai debut",
+      "summary": "Akiro , a celebrated hand roll bar originally born in Madrid, has officially opened its doors in Dubai. Location: Dar Wasl Mall · Timings: Now Open Daily · Entry: Walk-ins Welcome.",
+      "chips": [
+        "Dar Wasl Mall",
+        "Now Open Daily",
+        "Walk-ins Welcome"
+      ]
+    },
+    {
+      "id": "dubai-shopping-festival-returns-this-winter-hatta-wadi-h",
+      "status": "happening",
+      "expiresAfter": "2026-12-19",
+      "category": "Festive Season",
+      "dateWindow": "2, 12 and 31 Dec • Evening Showcase",
+      "title": "Dubai Shopping Festival returns this winter — Hatta Wadi Hub",
+      "summary": "This winter, Dubai Shopping Festival (DSF) returns with huge shopping deals, live music, outdoor markets and food pop-ups—but the celebrations don’t stop in the city. Location: Hatta Wadi Hub, Dubai-Hatta Road · Dates: 2, 12 and 31 Dec · Timings: Evening Showcase · Entry: Free Entry.",
+      "chips": [
+        "Hatta Wadi Hub, Dubai-Hatta Road",
+        "2, 12 and 31 Dec • Evening Showcase",
+        "Free Entry"
       ]
     },
     {
@@ -79,7 +93,7 @@
     {
       "id": "aventura-parks-dubai-ziplines-and-aerial-obstacle-course",
       "status": "upcoming",
-      "expiresAfter": "2026-12-24",
+      "expiresAfter": "2026-12-25",
       "category": "City Highlights",
       "dateWindow": "Upcoming in Dubai",
       "title": "Aventura Parks Dubai ziplines and aerial obstacle courses",
