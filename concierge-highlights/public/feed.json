@@ -1,8 +1,8 @@
 {
   "meta": {
-    "dateDisplay": "Friday, 18 December 2026",
-    "dayOfWeek": "Friday",
-    "statusPill": "Live Friday Highlights • Updated 13:04 GST",
+    "dateDisplay": "Saturday, 19 December 2026",
+    "dayOfWeek": "Saturday",
+    "statusPill": "Live Saturday Highlights • Updated 12:51 GST",
     "ttlSeconds": 86400
   },
   "items": [
@@ -35,20 +35,6 @@
       ]
     },
     {
-      "id": "jason-derulo-is-taking-front-stage-at-dubai-next-week-be",
-      "status": "happening",
-      "expiresAfter": "2026-12-18",
-      "category": "Live Music & Events",
-      "dateWindow": "Today • From 9PM",
-      "title": "Jason Derulo is taking front stage at Dubai next week — Be Beach DXB",
-      "summary": "When it comes to high-energy entertainment, Jason Derulo is already becoming one of the most talked-about live experiences. Location: Be Beach DXB, Dubai Harbour · Dates: Dec 17 · Timings: From 9PM · Entry: From AED 100.",
-      "chips": [
-        "Be Beach DXB, Dubai Harbour",
-        "Dec 17 • From 9PM",
-        "From AED 100"
-      ]
-    },
-    {
       "id": "madrid-s-celebrated-japanese-peruvian-hand-roll-bar-make",
       "status": "happening",
       "expiresAfter": "2026-12-19",
@@ -77,23 +63,9 @@
       ]
     },
     {
-      "id": "ossiano-reopened-atlantis-the-palm",
-      "status": "new",
-      "expiresAfter": "2026-12-31",
-      "category": "Fine Dining",
-      "dateWindow": "Open Tonight • Tue–Sat 18:00–23:00",
-      "title": "Ossiano (Reopened) — Atlantis, The Palm",
-      "summary": "MICHELIN-starred underwater dining icon reopened after refurbishment (Tue–Sat 18:00–23:00), serving a nine-course seasonal tasting menu at AED 1,350 (wine pairings from AED 1,195; non-alcoholic AED 385; ages 13+; smart elegant attire).",
-      "chips": [
-        "Atlantis, The Palm",
-        "Tue–Sat 18:00–23:00",
-        "AED 1,350 • 13+"
-      ]
-    },
-    {
       "id": "aventura-parks-dubai-ziplines-and-aerial-obstacle-course",
       "status": "upcoming",
-      "expiresAfter": "2026-12-25",
+      "expiresAfter": "2026-12-26",
       "category": "City Highlights",
       "dateWindow": "Upcoming in Dubai",
       "title": "Aventura Parks Dubai ziplines and aerial obstacle courses",
