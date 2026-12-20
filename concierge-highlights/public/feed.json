@@ -1,8 +1,8 @@
 {
   "meta": {
-    "dateDisplay": "Saturday, 19 December 2026",
-    "dayOfWeek": "Saturday",
-    "statusPill": "Live Saturday Highlights • Updated 12:51 GST",
+    "dateDisplay": "Sunday, 20 December 2026",
+    "dayOfWeek": "Sunday",
+    "statusPill": "Live Sunday Highlights • Updated 12:57 GST",
     "ttlSeconds": 86400
   },
   "items": [
@@ -37,7 +37,7 @@
     {
       "id": "madrid-s-celebrated-japanese-peruvian-hand-roll-bar-make",
       "status": "happening",
-      "expiresAfter": "2026-12-19",
+      "expiresAfter": "2026-12-21",
       "category": "Fine Dining",
       "dateWindow": "Now Open Daily",
       "title": "Madrid’s celebrated Japanese-Peruvian hand roll bar makes its Dubai debut",
@@ -51,7 +51,7 @@
     {
       "id": "dubai-shopping-festival-returns-this-winter-hatta-wadi-h",
       "status": "happening",
-      "expiresAfter": "2026-12-19",
+      "expiresAfter": "2026-12-21",
       "category": "Festive Season",
       "dateWindow": "2, 12 and 31 Dec • Evening Showcase",
       "title": "Dubai Shopping Festival returns this winter — Hatta Wadi Hub",
@@ -65,7 +65,7 @@
     {
       "id": "aventura-parks-dubai-ziplines-and-aerial-obstacle-course",
       "status": "upcoming",
-      "expiresAfter": "2026-12-26",
+      "expiresAfter": "2026-12-27",
       "category": "City Highlights",
       "dateWindow": "Upcoming in Dubai",
       "title": "Aventura Parks Dubai ziplines and aerial obstacle courses",
