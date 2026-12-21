@@ -2,7 +2,7 @@
   "meta": {
     "dateDisplay": "Monday, 21 December 2026",
     "dayOfWeek": "Monday",
-    "statusPill": "Live Monday Highlights • Updated 09:46 GST",
+    "statusPill": "Live Monday Highlights • Updated 13:59 GST",
     "ttlSeconds": 86400
   },
   "items": [
@@ -63,45 +63,45 @@
       ]
     },
     {
-      "id": "mirabelle-bistro-marsa-al-arab-dec21",
+      "id": "madrid-s-celebrated-japanese-peruvian-hand-roll-bar-make",
+      "status": "happening",
+      "expiresAfter": "2026-12-22",
+      "category": "Fine Dining",
+      "dateWindow": "Now Open Daily",
+      "title": "Madrid’s celebrated Japanese-Peruvian hand roll bar makes its Dubai debut",
+      "summary": "Akiro , a celebrated hand roll bar originally born in Madrid, has officially opened its doors in Dubai. Location: Dar Wasl Mall · Timings: Now Open Daily · Entry: Walk-ins Welcome.",
+      "chips": [
+        "Dar Wasl Mall",
+        "Now Open Daily",
+        "Walk-ins Welcome"
+      ]
+    },
+    {
+      "id": "subway-uae-launches-a-limited-buldak-menu-with-protectiv",
       "status": "new",
-      "expiresAfter": "2027-01-31",
-      "category": "New Luxury Dining",
-      "dateWindow": "Newly Reopened • Daily 14:00–23:30",
-      "title": "Mirabelle — Jumeirah Marsa Al Arab, Umm Suqeim",
-      "summary": "Newly reopened as a refined all-day Southern French bistro with a marina-facing terrace and seafood-led menu; open today 14:00–23:30 with à la carte and a AED 495 festive set menu (smart casual, all ages welcome).",
+      "expiresAfter": "2026-12-28",
+      "category": "Fine Dining",
+      "dateWindow": "2 Jan",
+      "title": "Subway UAE launches a limited Buldak menu with protective goggles",
+      "summary": "What’s on the Subway x Buldak menu Where to get the goggles Prizes: a trip to South Korea, up to AED 10,000 and merch. Location: Downtown Dubai · Dates: 2 Jan · Entry: from AED 14,.",
       "chips": [
-        "Jumeirah Marsa Al Arab",
-        "Daily • 14:00–23:30",
-        "Festive Menu AED 495"
+        "Downtown Dubai",
+        "2 Jan",
+        "from AED 14,"
       ]
     },
     {
-      "id": "max-amini-live-dubai-opera-dec22",
-      "status": "upcoming",
-      "expiresAfter": "2026-12-25",
-      "category": "Stand-Up Comedy",
-      "dateWindow": "Opens Tomorrow • Tue 22–Fri 25 Dec • 18:30",
-      "title": "Max Amini Live — Dubai Opera, Downtown Dubai",
-      "summary": "Acclaimed stand-up comedian Max Amini opens his four-night Christmas-week residency at Dubai Opera tomorrow (Tuesday, 22 December) at 18:30 GST; tickets from AED 185 to AED 1,650 via Platinumlist.",
+      "id": "dubai-s-original-viral-chocolate-brand-fix-is-opening-it",
+      "status": "new",
+      "expiresAfter": "2026-12-28",
+      "category": "Lifestyle & Dining",
+      "dateWindow": "Dec 26",
+      "title": "Dubai’s original viral chocolate brand FIX is opening its first physical location",
+      "summary": "The chocolate that broke the internet has a new address It’s the chocolate that put pistachio and Kunafa on the global food map, and until now, it’s never had an address of its own. Location: Nad Al Sheba · Dates: Dec 26.",
       "chips": [
-        "Dubai Opera, Downtown",
-        "Opens Tomorrow • 18:30",
-        "From AED 185"
-      ]
-    },
-    {
-      "id": "nutcracker-live-global-village-dec22",
-      "status": "upcoming",
-      "expiresAfter": "2026-12-29",
-      "category": "Festive & Ballet",
-      "dateWindow": "Opens Tomorrow • 22–29 Dec • Evenings",
-      "title": "The Nutcracker Live — Main Stage, Global Village",
-      "summary": "Festive evening staging of The Nutcracker debuts tomorrow on the Global Village Main Stage through 29 December; complimentary with AED 30 Any Day park entry (Tuesdays reserved for families, couples, and ladies; open 16:00–00:00).",
-      "chips": [
-        "Global Village Main Stage",
-        "Starts Tomorrow • 16:00–00:00",
-        "Included • AED 30 Entry"
+        "Nad Al Sheba",
+        "Dec 26",
+        "Lifestyle & Dining"
       ]
     }
   ]
