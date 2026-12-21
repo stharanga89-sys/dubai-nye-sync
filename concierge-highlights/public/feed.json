@@ -1,79 +1,107 @@
 {
   "meta": {
-    "dateDisplay": "Sunday, 20 December 2026",
-    "dayOfWeek": "Sunday",
-    "statusPill": "Live Sunday Highlights • Updated 12:57 GST",
+    "dateDisplay": "Monday, 21 December 2026",
+    "dayOfWeek": "Monday",
+    "statusPill": "Live Monday Highlights • Updated 09:46 GST",
     "ttlSeconds": 86400
   },
   "items": [
     {
-      "id": "chicago-the-musical-opening-day-dec16",
+      "id": "dxb-winter-festival-chapter3-dfc-dec21",
       "status": "happening",
-      "expiresAfter": "2026-12-20",
-      "category": "Theatre & Live Events",
-      "dateWindow": "Opens Today • 15:00 Matinee",
-      "title": "Chicago The Musical — Coca-Cola Arena, City Walk",
-      "summary": "Broadway's Tony Award-winning Jazz Age musical opens today for eight shows through 20 December (today's matinee at 15:00, doors 14:00; evening shows Fri–Sun at 20:00; ages 12+; tickets from AED 49 to AED 699).",
+      "expiresAfter": "2026-12-31",
+      "category": "Festive & Family",
+      "dateWindow": "Chapter III Opens Today • 14:00–00:00",
+      "title": "DXB Winter Festival: Under a Winter Sky — Dubai Festival City Mall",
+      "summary": "Chapter III ('Under a Winter Sky') launches today through 31 December at South Gate with hourly snowfall in the Mystical Forest (until 23:00), three nightly Grand Parades, and festive dining; open 14:00–00:00, AED 35 adults, AED 25 under-21, under-3s free.",
       "chips": [
-        "Coca-Cola Arena, City Walk",
-        "Opens Today • 15:00",
-        "From AED 49 • 12+"
+        "South Gate, Festival City",
+        "Today • 14:00–00:00",
+        "AED 35 • Under 3 Free"
       ]
     },
     {
-      "id": "snow-white-panto-meyana-theatre-dec16",
+      "id": "cinderella-holiday-pantomime-moe-dec21",
       "status": "happening",
-      "expiresAfter": "2026-12-28",
-      "category": "Festive Family Theatre",
-      "dateWindow": "Opens Today • 16–28 Dec",
-      "title": "Snow White and the Seven Dwarfs — Meyana Theatre, JBH",
-      "summary": "Dubai Panto's festive family production opens today at Meyana Theatre, Jumeirah Beach Hotel, running daily through 28 December (except Christmas Day) with tickets from AED 100 via Platinumlist.",
+      "expiresAfter": "2026-12-24",
+      "category": "Family Theatre",
+      "dateWindow": "Today • 11:00 & 15:00 • Until 24 Dec",
+      "title": "Cinderella: A Holiday Pantomime — Mall of the Emirates",
+      "summary": "Festive stage pantomime with indoor snowfall inside The New Covent Garden Theatre (Level 2, Mall of the Emirates); two performances today at 11:00 and 15:00 (approx. 2 hours, doors 30 mins prior), ages 3+, tickets from AED 150.",
       "chips": [
-        "Jumeirah Beach Hotel",
-        "Opens Today • 16–28 Dec",
-        "From AED 100"
+        "Mall of the Emirates",
+        "Today • 11:00 & 15:00",
+        "From AED 150 • 3+"
       ]
     },
     {
-      "id": "madrid-s-celebrated-japanese-peruvian-hand-roll-bar-make",
+      "id": "etisalat-dsf-nights-festival-bay-dec21",
       "status": "happening",
-      "expiresAfter": "2026-12-21",
-      "category": "Fine Dining",
-      "dateWindow": "Now Open Daily",
-      "title": "Madrid’s celebrated Japanese-Peruvian hand roll bar makes its Dubai debut",
-      "summary": "Akiro , a celebrated hand roll bar originally born in Madrid, has officially opened its doors in Dubai. Location: Dar Wasl Mall · Timings: Now Open Daily · Entry: Walk-ins Welcome.",
+      "expiresAfter": "2026-12-23",
+      "category": "Festive & Nightlife",
+      "dateWindow": "Tonight • IMAGINE 19:00–22:00 • Fireworks 21:00",
+      "title": "Etisalat DSF Nights & Fireworks — Festival Bay, Dubai Festival City",
+      "summary": "Monday weekday waterfront showcase pairing hourly IMAGINE laser, water, and projection displays (19:00–22:00) with a 21:00 nightly fireworks show over Festival Bay; complimentary entry.",
       "chips": [
-        "Dar Wasl Mall",
-        "Now Open Daily",
-        "Walk-ins Welcome"
-      ]
-    },
-    {
-      "id": "dubai-shopping-festival-returns-this-winter-hatta-wadi-h",
-      "status": "happening",
-      "expiresAfter": "2026-12-21",
-      "category": "Festive Season",
-      "dateWindow": "2, 12 and 31 Dec • Evening Showcase",
-      "title": "Dubai Shopping Festival returns this winter — Hatta Wadi Hub",
-      "summary": "This winter, Dubai Shopping Festival (DSF) returns with huge shopping deals, live music, outdoor markets and food pop-ups—but the celebrations don’t stop in the city. Location: Hatta Wadi Hub, Dubai-Hatta Road · Dates: 2, 12 and 31 Dec · Timings: Evening Showcase · Entry: Free Entry.",
-      "chips": [
-        "Hatta Wadi Hub, Dubai-Hatta Road",
-        "2, 12 and 31 Dec • Evening Showcase",
+        "Festival Bay, DFC Mall",
+        "Tonight • 19:00–22:00",
         "Free Entry"
       ]
     },
     {
-      "id": "aventura-parks-dubai-ziplines-and-aerial-obstacle-course",
-      "status": "upcoming",
+      "id": "madinat-jumeirah-festive-market-dec21",
+      "status": "happening",
       "expiresAfter": "2026-12-27",
-      "category": "City Highlights",
-      "dateWindow": "Upcoming in Dubai",
-      "title": "Aventura Parks Dubai ziplines and aerial obstacle courses",
-      "summary": "Watch visitors tackle extreme aerial skateboards, giant rope webs, and Dubai’s longest ziplines hidden in the natural tree canopy at Aventura Parks.",
+      "category": "Festive & Seasonal",
+      "dateWindow": "Weekday Hours Today • 15:00–Late",
+      "title": "Madinat Jumeirah Festive Market — Fort Island, Madinat Jumeirah",
+      "summary": "Waterfront holiday market opens today at 15:00 (Monday–Thursday weekday hours) with a 36-foot tree, North Pole train, festive abra rides, and seasonal chalets; complimentary first-come entry with lighter weekday crowds.",
       "chips": [
-        "Aventura Park",
-        "City Highlights",
-        "Upcoming"
+        "Fort Island, Madinat Jumeirah",
+        "Mon Hours • 15:00–Late",
+        "Free Entry"
+      ]
+    },
+    {
+      "id": "mirabelle-bistro-marsa-al-arab-dec21",
+      "status": "new",
+      "expiresAfter": "2027-01-31",
+      "category": "New Luxury Dining",
+      "dateWindow": "Newly Reopened • Daily 14:00–23:30",
+      "title": "Mirabelle — Jumeirah Marsa Al Arab, Umm Suqeim",
+      "summary": "Newly reopened as a refined all-day Southern French bistro with a marina-facing terrace and seafood-led menu; open today 14:00–23:30 with à la carte and a AED 495 festive set menu (smart casual, all ages welcome).",
+      "chips": [
+        "Jumeirah Marsa Al Arab",
+        "Daily • 14:00–23:30",
+        "Festive Menu AED 495"
+      ]
+    },
+    {
+      "id": "max-amini-live-dubai-opera-dec22",
+      "status": "upcoming",
+      "expiresAfter": "2026-12-25",
+      "category": "Stand-Up Comedy",
+      "dateWindow": "Opens Tomorrow • Tue 22–Fri 25 Dec • 18:30",
+      "title": "Max Amini Live — Dubai Opera, Downtown Dubai",
+      "summary": "Acclaimed stand-up comedian Max Amini opens his four-night Christmas-week residency at Dubai Opera tomorrow (Tuesday, 22 December) at 18:30 GST; tickets from AED 185 to AED 1,650 via Platinumlist.",
+      "chips": [
+        "Dubai Opera, Downtown",
+        "Opens Tomorrow • 18:30",
+        "From AED 185"
+      ]
+    },
+    {
+      "id": "nutcracker-live-global-village-dec22",
+      "status": "upcoming",
+      "expiresAfter": "2026-12-29",
+      "category": "Festive & Ballet",
+      "dateWindow": "Opens Tomorrow • 22–29 Dec • Evenings",
+      "title": "The Nutcracker Live — Main Stage, Global Village",
+      "summary": "Festive evening staging of The Nutcracker debuts tomorrow on the Global Village Main Stage through 29 December; complimentary with AED 30 Any Day park entry (Tuesdays reserved for families, couples, and ladies; open 16:00–00:00).",
+      "chips": [
+        "Global Village Main Stage",
+        "Starts Tomorrow • 16:00–00:00",
+        "Included • AED 30 Entry"
       ]
     }
   ]
