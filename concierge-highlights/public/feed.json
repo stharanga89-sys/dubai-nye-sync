@@ -2,7 +2,7 @@
   "meta": {
     "dateDisplay": "Tuesday, 22 December 2026",
     "dayOfWeek": "Tuesday",
-    "statusPill": "Live Tuesday Highlights • Updated 09:36 GST",
+    "statusPill": "Live Tuesday Highlights • Updated 13:47 GST",
     "ttlSeconds": 86400
   },
   "items": [
@@ -63,45 +63,45 @@
       ]
     },
     {
-      "id": "winter-district-season4-emirates-towers-dec22",
+      "id": "madrid-s-celebrated-japanese-peruvian-hand-roll-bar-make",
       "status": "happening",
-      "expiresAfter": "2026-12-27",
-      "category": "Festive & Seasonal",
-      "dateWindow": "Open Today • 12:00–00:00 • Final Week",
-      "title": "Winter District Season 4 — Jumeirah Emirates Towers Plaza",
-      "summary": "Open-air holiday market directly across from the Museum of the Future featuring a snow play area, Santa's Grotto, festive food stalls, and kids' workshops; open daily 12:00–00:00 through Sunday 27 December, complimentary entry.",
-      "chips": [
-        "Emirates Towers Plaza",
-        "Today • 12:00–00:00",
-        "Free Entry"
-      ]
-    },
-    {
-      "id": "restaurant-1206-marsa-al-arab-dec22",
-      "status": "new",
-      "expiresAfter": "2027-01-31",
-      "category": "New Luxury Dining",
-      "dateWindow": "Open Tonight • Tue–Sat 18:00–23:00",
-      "title": "1206 — Level 4, Jumeirah Marsa Al Arab",
-      "summary": "Newly opened British-Nordic fine-dining destination at Jumeirah Marsa Al Arab reopens for the week tonight (Tue–Sat 18:00–23:00; closed Sun–Mon); advance reservations recommended for special-occasion dining.",
-      "chips": [
-        "Jumeirah Marsa Al Arab",
-        "Tue–Sat • 18:00–23:00",
-        "Reservations Advised"
-      ]
-    },
-    {
-      "id": "dubai-basketball-panathinaikos-euroleague-dec23",
-      "status": "upcoming",
       "expiresAfter": "2026-12-23",
-      "category": "EuroLeague Sports",
-      "dateWindow": "Tomorrow • Wed 23 Dec • Doors 18:30 • Tip-Off 20:00",
-      "title": "Dubai Basketball vs Panathinaikos — Coca-Cola Arena",
-      "summary": "Marquee EuroLeague Round 19 clash tomorrow night at City Walk as Dubai Basketball defends home court against Greek giants Panathinaikos Aktor Athens; doors open 18:30, tip-off 20:00 GST.",
+      "category": "Fine Dining",
+      "dateWindow": "Now Open Daily",
+      "title": "Madrid’s celebrated Japanese-Peruvian hand roll bar makes its Dubai debut",
+      "summary": "Akiro , a celebrated hand roll bar originally born in Madrid, has officially opened its doors in Dubai. Location: Dar Wasl Mall · Timings: Now Open Daily · Entry: Walk-ins Welcome.",
       "chips": [
-        "Coca-Cola Arena, City Walk",
-        "Tomorrow • 20:00 GST",
-        "EuroLeague Round 19"
+        "Dar Wasl Mall",
+        "Now Open Daily",
+        "Walk-ins Welcome"
+      ]
+    },
+    {
+      "id": "8-fabulous-new-year-s-eve-parties-and-events-in-dubai-to",
+      "status": "new",
+      "expiresAfter": "2026-12-29",
+      "category": "Festive Season",
+      "dateWindow": "Dec 31 • Evening Showcase",
+      "title": "8 fabulous New Year’s Eve parties and events in Dubai to ring in 2027",
+      "summary": "And that brings us to the close of the year that was 2026. Location: Palm Jumeirah · Dates: Dec 31 · Timings: Evening Showcase.",
+      "chips": [
+        "Palm Jumeirah",
+        "Dec 31 • Evening Showcase",
+        "Festive Season"
+      ]
+    },
+    {
+      "id": "subway-uae-launches-a-limited-buldak-menu-with-protectiv",
+      "status": "new",
+      "expiresAfter": "2026-12-29",
+      "category": "Fine Dining",
+      "dateWindow": "2 Jan",
+      "title": "Subway UAE launches a limited Buldak menu with protective goggles",
+      "summary": "What’s on the Subway x Buldak menu Where to get the goggles Prizes: a trip to South Korea, up to AED 10,000 and merch. Location: Downtown Dubai · Dates: 2 Jan · Entry: from AED 14,.",
+      "chips": [
+        "Downtown Dubai",
+        "2 Jan",
+        "from AED 14,"
       ]
     }
   ]
