@@ -20,11 +20,11 @@ const USER_AGENT =
   'ConciergeHighlightsFeed/1.0 (+https://github.com/stharanga89-sys/dubai-nye-sync)';
 
 const RSS_SOURCES = [
-  { name: "What's On Dubai", url: 'https://whatson.ae/dubai/feed/', defaultCat: 'Lifestyle & Dining' },
+  { name: "What's On Dubai", url: 'https://whatson.ae/feed/', defaultCat: 'Lifestyle & Dining' },
   { name: 'Secret Dubai', url: 'https://secretdubai.co/feed/', defaultCat: 'City Highlights' },
-  { name: 'Time Out Dubai', url: 'https://www.timeoutdubai.com/things-to-do/feed', defaultCat: 'Culture & Events' },
-  { name: 'Time Out Dubai', url: 'https://www.timeoutdubai.com/feed', defaultCat: 'Fine Dining' },
-  { name: 'Caterer Middle East', url: 'https://www.caterermiddleeast.com/feed', defaultCat: 'Fine Dining' },
+  { name: 'Emirates Woman', url: 'https://emirateswoman.com/feed/', defaultCat: 'Lifestyle & Dining' },
+  { name: 'Esquire Middle East', url: 'https://www.esquireme.com/feed', defaultCat: 'Culture & Events' },
+  { name: "Harper's Bazaar Arabia", url: 'https://www.harpersbazaararabia.com/feed', defaultCat: 'Culture & Events' },
 ];
 
 const PUBLISHER_NAMES = new Set([
@@ -34,6 +34,7 @@ const PUBLISHER_NAMES = new Set([
   'caterer middle east',
   'emirates woman',
   'esquire middle east',
+  "harper's bazaar arabia",
   'lovin dubai',
 ]);
 
