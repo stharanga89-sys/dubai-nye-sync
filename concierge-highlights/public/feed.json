@@ -2,8 +2,57 @@
   "meta": {
     "dateDisplay": "Tuesday, 22 December 2026",
     "dayOfWeek": "Tuesday",
-    "statusPill": "Live Tuesday Highlights • Updated 13:47 GST",
-    "ttlSeconds": 86400
+    "dubaiDateIso": "2026-12-22",
+    "updatedAt": "2026-12-22T19:28:23.074Z",
+    "statusPill": "Live Tuesday Highlights • Updated 23:28 GST",
+    "ttlSeconds": 86400,
+    "syncHealth": {
+      "syncedAt": "2026-12-22T19:28:23.074Z",
+      "dubaiDateIso": "2026-12-22",
+      "sourcesOk": 5,
+      "sourcesTotal": 5,
+      "degradedSources": [],
+      "totalCandidates": 8,
+      "itemsWritten": 7,
+      "durationMs": 570,
+      "sourceDetails": [
+        {
+          "name": "What's On Dubai",
+          "url": "https://whatson.ae/feed/",
+          "ok": true,
+          "items": 1,
+          "durationMs": 419
+        },
+        {
+          "name": "Secret Dubai",
+          "url": "https://secretdubai.co/feed/",
+          "ok": true,
+          "items": 4,
+          "durationMs": 527
+        },
+        {
+          "name": "Emirates Woman",
+          "url": "https://emirateswoman.com/feed/",
+          "ok": true,
+          "items": 1,
+          "durationMs": 324
+        },
+        {
+          "name": "Esquire Middle East",
+          "url": "https://www.esquireme.com/feed",
+          "ok": true,
+          "items": 0,
+          "durationMs": 194
+        },
+        {
+          "name": "Harper's Bazaar Arabia",
+          "url": "https://www.harpersbazaararabia.com/feed",
+          "ok": true,
+          "items": 2,
+          "durationMs": 235
+        }
+      ]
+    }
   },
   "items": [
     {
@@ -92,7 +141,7 @@
     },
     {
       "id": "subway-uae-launches-a-limited-buldak-menu-with-protectiv",
-      "status": "new",
+      "status": "upcoming",
       "expiresAfter": "2026-12-29",
       "category": "Fine Dining",
       "dateWindow": "2 Jan",
