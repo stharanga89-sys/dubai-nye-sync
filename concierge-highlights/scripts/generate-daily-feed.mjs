@@ -9,7 +9,7 @@
  * - Zero listicles, zero weather/RTA/B2B notices, zero publisher chips, $0/mo.
  */
 
-import { writeFileSync, readFileSync, existsSync } from 'node:fs';
+import { appendFileSync, writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const OUT_PATH = resolve(process.env.FEED_OUT_PATH || 'concierge-highlights/public/feed.json');
@@ -656,18 +656,61 @@ function normalizeKey(title) {
 }
 
 async function run() {
+  const syncStartedAt = new Date().toISOString();
+  const syncStartMs = Date.now();
   console.log(`Syncing same-day zero-cost Dubai highlights for ${dubaiDisplay} (${dubaiIso})...`);
 
-  const results = await Promise.allSettled(RSS_SOURCES.map((s) => fetchRss(s)));
+  const sourceDetails = await Promise.all(
+    RSS_SOURCES.map(async (s) => {
+      const t0 = Date.now();
+      try {
+        const items = await fetchRss(s);
+        return { name: s.name, url: s.url, ok: true, items: items.length, durationMs: Date.now() - t0, _data: items };
+      } catch (err) {
+        return {
+          name: s.name,
+          url: s.url,
+          ok: false,
+          items: 0,
+          durationMs: Date.now() - t0,
+          error: err?.message || String(err),
+          _data: [],
+        };
+      }
+    }),
+  );
+
   const rssCandidates = [];
-  for (let i = 0; i < results.length; i++) {
-    const r = results[i];
-    if (r.status === 'fulfilled') {
-      console.log(`  ✓ ${RSS_SOURCES[i].name}: ${r.value.length} logistics-complete items`);
-      rssCandidates.push(...r.value);
+  const degradedSources = [];
+  for (const detail of sourceDetails) {
+    if (detail.ok) {
+      console.log(`  ✓ ${detail.name} (${detail.durationMs}ms): ${detail.items} logistics-complete items`);
+      rssCandidates.push(...detail._data);
     } else {
-      console.warn(`  ! ${RSS_SOURCES[i].name} skipped: ${r.reason?.message || r.reason}`);
+      console.warn(`  ! ${detail.name} skipped (${detail.durationMs}ms): ${detail.error}`);
+      degradedSources.push({ name: detail.name, url: detail.url, error: detail.error });
     }
+  }
+  const sourcesOk = sourceDetails.filter((d) => d.ok).length;
+  const sourcesTotal = sourceDetails.length;
+  const cleanSourceDetails = sourceDetails.map(({ _data, ...rest }) => rest);
+
+  const summaryPath = process.env.GITHUB_STEP_SUMMARY;
+  if (summaryPath) {
+    const rows = cleanSourceDetails.map(
+      (d) => `| ${d.name} | ${d.ok ? 'OK' : 'FAIL'} | ${d.items} | ${d.durationMs}ms | ${d.error ? d.error.replace(/\|/g, '/') : '-'} |`,
+    );
+    const md = [
+      `### RSS Source Health (${sourcesOk}/${sourcesTotal} OK, ${Date.now() - syncStartMs}ms)`,
+      '',
+      '| Source | Status | Items | Latency | Error |',
+      '| :--- | :---: | :---: | :---: | :--- |',
+      ...rows,
+      '',
+    ].join('\n');
+    try {
+      appendFileSync(summaryPath, md, 'utf8');
+    } catch {}
   }
 
   // Maximize same-day highlights first, then logistics richness, then recency
@@ -693,6 +736,10 @@ async function run() {
   if (merged.length === 0) {
     throw new Error('No active or fresh RSS highlights found — aborting without overwriting feed.json.');
   }
+  const minHealthySources = Number(process.env.MIN_HEALTHY_SOURCES || 2);
+  if (sourcesOk < minHealthySources) {
+    throw new Error(`Only ${sourcesOk}/${sourcesTotal} RSS sources healthy (minimum ${minHealthySources}) — degraded: ${degradedSources.map((d) => `${d.name}: ${d.error}`).join('; ')}`);
+  }
 
   const order = { happening: 0, new: 1, upcoming: 2 };
   merged.sort((a, b) => (order[a.status] ?? 9) - (order[b.status] ?? 9));
@@ -701,14 +748,27 @@ async function run() {
     meta: {
       dateDisplay: dubaiDisplay,
       dayOfWeek: dubaiDay,
+      dubaiDateIso: dubaiIso,
+      updatedAt: syncStartedAt,
       statusPill: `Live ${dubaiDay} Highlights • Updated ${dubaiTime} GST`,
       ttlSeconds: 86400,
+      syncHealth: {
+        syncedAt: syncStartedAt,
+        dubaiDateIso: dubaiIso,
+        sourcesOk,
+        sourcesTotal,
+        degradedSources,
+        totalCandidates: rssCandidates.length,
+        itemsWritten: merged.length,
+        durationMs: Date.now() - syncStartMs,
+        sourceDetails: cleanSourceDetails,
+      },
     },
     items: merged,
   };
 
   writeFileSync(OUT_PATH, JSON.stringify(payload, null, 2) + '\n', 'utf8');
-  console.log(`Wrote ${merged.length} highlights to ${OUT_PATH}`);
+  console.log(`Wrote ${merged.length} highlights (${sourcesOk}/${sourcesTotal} sources OK) to ${OUT_PATH}`);
 }
 
 run().catch((err) => {

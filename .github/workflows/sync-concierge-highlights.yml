@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   generate-and-sync:
@@ -47,6 +48,35 @@ jobs:
             --data-binary @concierge-highlights/public/feed.json \
             https://concierge-highlights.stharanga89.workers.dev/api/sync
 
-      - name: Verify live /api/feed response
+      - name: Verify live /api/feed and /readyz freshness
         run: |
           curl --fail --silent --show-error https://concierge-highlights.stharanga89.workers.dev/api/feed | jq -c '{date:.meta.dateDisplay, pill:.meta.statusPill, count:(.items|length)}'
+          curl --fail --silent --show-error https://concierge-highlights.stharanga89.workers.dev/readyz | jq -c '{status:.status, freshness:.freshness, sourcesOk:.syncHealth.sourcesOk, sourcesTotal:.syncHealth.sourcesTotal}'
+
+      - name: Alert on failed highlights sync
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ALERT_TITLE: '[Sync Alert] Auto-Generate & Sync Concierge Highlights failed'
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh label create sync-alert --color B60205 --description "Automated daily sync or SLA alert" --force || true
+          EXISTING=$(gh issue list -R "${GITHUB_REPOSITORY}" --state open --label sync-alert --search "in:title \"${ALERT_TITLE}\"" --json number -q '.[0].number // empty')
+          BODY="Automated alert: \`sync-concierge-highlights.yml\` failed on \`${GITHUB_REF_NAME}\` (${GITHUB_EVENT_NAME}) at $(TZ=Asia/Dubai date '+%Y-%m-%d %H:%M GST').\n\nRun: ${RUN_URL}"
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" -R "${GITHUB_REPOSITORY}" --body "$(printf '%b' "$BODY")"
+          else
+            gh issue create -R "${GITHUB_REPOSITORY}" --label sync-alert --title "${ALERT_TITLE}" --body "$(printf '%b' "$BODY")"
+          fi
+
+      - name: Auto-close resolved highlights sync alert
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ALERT_TITLE: '[Sync Alert] Auto-Generate & Sync Concierge Highlights failed'
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          EXISTING=$(gh issue list -R "${GITHUB_REPOSITORY}" --state open --label sync-alert --search "in:title \"${ALERT_TITLE}\"" --json number -q '.[0].number // empty')
+          if [ -n "$EXISTING" ]; then
+            gh issue close "$EXISTING" -R "${GITHUB_REPOSITORY}" --comment "Recovered: \`sync-concierge-highlights.yml\` succeeded at $(TZ=Asia/Dubai date '+%Y-%m-%d %H:%M GST'). Run: ${RUN_URL}"
+          fi
