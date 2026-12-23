@@ -1,55 +1,55 @@
 {
   "meta": {
-    "dateDisplay": "Tuesday, 22 December 2026",
-    "dayOfWeek": "Tuesday",
-    "dubaiDateIso": "2026-12-22",
-    "updatedAt": "2026-12-22T19:28:23.074Z",
-    "statusPill": "Live Tuesday Highlights • Updated 23:28 GST",
+    "dateDisplay": "Wednesday, 23 December 2026",
+    "dayOfWeek": "Wednesday",
+    "dubaiDateIso": "2026-12-23",
+    "updatedAt": "2026-12-23T09:29:12.576Z",
+    "statusPill": "Live Wednesday Highlights • Updated 13:29 GST",
     "ttlSeconds": 86400,
     "syncHealth": {
-      "syncedAt": "2026-12-22T19:28:23.074Z",
-      "dubaiDateIso": "2026-12-22",
+      "syncedAt": "2026-12-23T09:29:12.576Z",
+      "dubaiDateIso": "2026-12-23",
       "sourcesOk": 5,
       "sourcesTotal": 5,
       "degradedSources": [],
-      "totalCandidates": 8,
+      "totalCandidates": 9,
       "itemsWritten": 7,
-      "durationMs": 570,
+      "durationMs": 1078,
       "sourceDetails": [
         {
           "name": "What's On Dubai",
           "url": "https://whatson.ae/feed/",
           "ok": true,
           "items": 1,
-          "durationMs": 419
+          "durationMs": 347
         },
         {
           "name": "Secret Dubai",
           "url": "https://secretdubai.co/feed/",
           "ok": true,
           "items": 4,
-          "durationMs": 527
+          "durationMs": 520
         },
         {
           "name": "Emirates Woman",
           "url": "https://emirateswoman.com/feed/",
           "ok": true,
-          "items": 1,
-          "durationMs": 324
+          "items": 2,
+          "durationMs": 346
         },
         {
           "name": "Esquire Middle East",
           "url": "https://www.esquireme.com/feed",
           "ok": true,
           "items": 0,
-          "durationMs": 194
+          "durationMs": 667
         },
         {
           "name": "Harper's Bazaar Arabia",
           "url": "https://www.harpersbazaararabia.com/feed",
           "ok": true,
           "items": 2,
-          "durationMs": 235
+          "durationMs": 1027
         }
       ]
     }
@@ -114,7 +114,7 @@
     {
       "id": "madrid-s-celebrated-japanese-peruvian-hand-roll-bar-make",
       "status": "happening",
-      "expiresAfter": "2026-12-23",
+      "expiresAfter": "2026-12-24",
       "category": "Fine Dining",
       "dateWindow": "Now Open Daily",
       "title": "Madrid’s celebrated Japanese-Peruvian hand roll bar makes its Dubai debut",
@@ -128,7 +128,7 @@
     {
       "id": "8-fabulous-new-year-s-eve-parties-and-events-in-dubai-to",
       "status": "new",
-      "expiresAfter": "2026-12-29",
+      "expiresAfter": "2026-12-30",
       "category": "Festive Season",
       "dateWindow": "Dec 31 • Evening Showcase",
       "title": "8 fabulous New Year’s Eve parties and events in Dubai to ring in 2027",
@@ -142,7 +142,7 @@
     {
       "id": "subway-uae-launches-a-limited-buldak-menu-with-protectiv",
       "status": "upcoming",
-      "expiresAfter": "2026-12-29",
+      "expiresAfter": "2026-12-30",
       "category": "Fine Dining",
       "dateWindow": "2 Jan",
       "title": "Subway UAE launches a limited Buldak menu with protective goggles",
