@@ -259,13 +259,13 @@ function mentionsToday(text) {
 }
 
 const BLOCKED_CONTENT =
-  /\b(weather|forecast|rough seas|blowing dust|rain warning|meteor shower|rta|road closure|traffic diversion|metro|dubai metro|tram|bus route|winter getaway|airfares?|flights?|explained|how to make your|salik|parking fee|fuel price|petrol price|sponsored|partner content|advise guests|back of house|water quality|operator|pastry teams|staffing|recruitment|appointment|gm named|general manager|ipo|earnings|megaproject|masterplan|housing|real estate|visa|immigration|fines?|protected:)\b/i;
+  /\b(weather|forecast|rough seas|blowing dust|rain warning|meteor shower|rta|road closure|traffic diversion|metro|dubai metro|tram|bus route|winter getaway|airfares?|flights?|explained|how to make your|salik|parking fee|fuel price|petrol price|sponsored|partner content|advise guests|back of house|water quality|operator|pastry teams|staffing|recruitment|appointment|gm named|general manager|ipo|earnings|megaproject|masterplan|housing|real estate|visa|immigration|fines?|protected:|subway\b|mcdonald'?s|burger king|kfc\b|wendy'?s|popeyes|taco bell|domino'?s|pizza hut|papa john'?s|hardee'?s|dunkin'?|tim hortons|krispy kreme|carrefour|lulu hypermarket|buldak|protective goggles)\b/i;
 
 const LISTICLE_OR_ROUNDUP =
-  /(^\d+\s+(best|top|amazing|fun|great|stylish|luxury|places|things|events|ways|restaurants|bars|cafes|clubs|brunches|concerts|festive|christmas|new year|nye|experiences|reasons|spots|dishes|drinks|hotels)\b|\b(unmissable events|things to do in dubai|things to do this|places to celebrate|places to have on your|where to celebrate|where to eat|roundup|everything we know|complete guide|ultimate guide|guide to)\b)/i;
+  /(^(?:[2-9]|[1-9]\d)\s+(?:of\s+the\s+)?(?:best|top|amazing|fabulous|incredible|unforgettable|magical|iconic|epic|essential|stunning|glamorous|spectacular|exciting|unmissable|ultimate|wonderful|fun|great|stylish|luxury|new|must-try|must-visit|places|things|events|parties|deals|offers|ways|restaurants|bars|cafes|clubs|brunches|concerts|festive|christmas|new year|nye|experiences|reasons|spots|dishes|drinks|hotels)\b|\b(unmissable events|things to do in dubai|things to do this|places to celebrate|places to have on your|where to celebrate|where to eat|roundup|everything we know|complete guide|ultimate guide|guide to|to ring in 202\d)\b)/i;
 
 const OTHER_CITIES_ONLY =
-  /\b(abu dhabi|ras al khaimah|rak\b|al marjan|sharjah|fujairah|ajman|riyadh|jeddah|doha|qatar|bahrain|oman|muscat|saudi|ksa)\b/i;
+  /\b(abu dhabi|ras al khaimah|rak\b|al marjan|sharjah|fujairah|ajman|riyadh|jeddah|doha|qatar|bahrain|oman|muscat|saudi|ksa|scotland|glasgow|edinburgh|maldives|switzerland|mykonos)\b/i;
 
 const LIFESTYLE_SIGNAL =
   /\b(dubai|dsf|restaurant|dining|brunch|chef|michelin|beach club|pool|concert|live music|festival|market|festive|christmas|winter|nye|new year|fireworks|drone|lounge|bar|rooftop|hotel|resort|spa|opera|theatre|cabaret|comedy|comedian|comedienne|pop-up|opening|opens|new|difc|jbr|palm jumeirah|downtown|marina|expo city|bluewaters|madinat|creek|jumeirah|hatta)\b/i;
