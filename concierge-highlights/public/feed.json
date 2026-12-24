@@ -2,8 +2,57 @@
   "meta": {
     "dateDisplay": "Thursday, 24 December 2026",
     "dayOfWeek": "Thursday",
-    "statusPill": "Live Christmas Eve Highlights • Updated 09:17 GST",
-    "ttlSeconds": 86400
+    "dubaiDateIso": "2026-12-24",
+    "updatedAt": "2026-12-24T09:45:53.207Z",
+    "statusPill": "Live Thursday Highlights • Updated 13:45 GST",
+    "ttlSeconds": 86400,
+    "syncHealth": {
+      "syncedAt": "2026-12-24T09:45:53.207Z",
+      "dubaiDateIso": "2026-12-24",
+      "sourcesOk": 5,
+      "sourcesTotal": 5,
+      "degradedSources": [],
+      "totalCandidates": 9,
+      "itemsWritten": 7,
+      "durationMs": 495,
+      "sourceDetails": [
+        {
+          "name": "What's On Dubai",
+          "url": "https://whatson.ae/feed/",
+          "ok": true,
+          "items": 1,
+          "durationMs": 216
+        },
+        {
+          "name": "Secret Dubai",
+          "url": "https://secretdubai.co/feed/",
+          "ok": true,
+          "items": 4,
+          "durationMs": 452
+        },
+        {
+          "name": "Emirates Woman",
+          "url": "https://emirateswoman.com/feed/",
+          "ok": true,
+          "items": 1,
+          "durationMs": 276
+        },
+        {
+          "name": "Esquire Middle East",
+          "url": "https://www.esquireme.com/feed",
+          "ok": true,
+          "items": 0,
+          "durationMs": 95
+        },
+        {
+          "name": "Harper's Bazaar Arabia",
+          "url": "https://www.harpersbazaararabia.com/feed",
+          "ok": true,
+          "items": 3,
+          "durationMs": 76
+        }
+      ]
+    }
   },
   "items": [
     {
@@ -63,45 +112,45 @@
       ]
     },
     {
-      "id": "global-village-extended-hours-nutcracker-dec24",
+      "id": "madrid-s-celebrated-japanese-peruvian-hand-roll-bar-make",
       "status": "happening",
-      "expiresAfter": "2026-12-29",
-      "category": "Festive & Seasonal",
-      "dateWindow": "Extended Hours Tonight • 16:00–01:00",
-      "title": "Global Village & The Nutcracker Live — Global Village",
-      "summary": "Extended Thursday–Saturday hours kick off tonight (16:00–01:00) alongside live evening stagings of The Nutcracker on the Main Stage; included with AED 30 Any Day park entry.",
-      "chips": [
-        "Global Village",
-        "Tonight • 16:00–01:00",
-        "AED 30 Entry"
-      ]
-    },
-    {
-      "id": "casita-by-casa-amor-mandarin-oriental-dec24",
-      "status": "new",
-      "expiresAfter": "2027-01-31",
-      "category": "New Luxury Dining",
-      "dateWindow": "Lunch 12:00–18:30 • Thu–Sat Dinner 18:30–22:00",
-      "title": "Casita by Casa Amor — Mandarin Oriental Jumeira",
-      "summary": "Newly relaunched beachfront dining concept blending Mediterranean cooking with subtle Latin American influences; Thursday–Saturday evening dinner service opens tonight (18:30–22:00) alongside daily beachfront lunch (12:00–18:30).",
-      "chips": [
-        "Mandarin Oriental Jumeira",
-        "Thu–Sat Dinner • 18:30–22:00",
-        "Beachfront Dining"
-      ]
-    },
-    {
-      "id": "kumar-sanu-christmas-day-dwtc-dec25",
-      "status": "upcoming",
       "expiresAfter": "2026-12-25",
-      "category": "Live Music",
-      "dateWindow": "Tomorrow • Christmas Day • Doors 19:00 • Show 20:00",
-      "title": "Kumar Sanu Live in Concert — Sheikh Rashid Hall, DWTC",
-      "summary": "Bollywood playback legend Kumar Sanu performs his 1990s classics tomorrow night (Friday, 25 December) at Dubai World Trade Centre; doors 19:00, concert 20:00–22:30 GST (no re-entry), tickets from AED 200 to AED 1,500 via Platinumlist.",
+      "category": "Fine Dining",
+      "dateWindow": "Now Open Daily",
+      "title": "Madrid’s celebrated Japanese-Peruvian hand roll bar makes its Dubai debut",
+      "summary": "Akiro , a celebrated hand roll bar originally born in Madrid, has officially opened its doors in Dubai. Location: Dar Wasl Mall · Timings: Now Open Daily · Entry: Walk-ins Welcome.",
       "chips": [
-        "Sheikh Rashid Hall, DWTC",
-        "Tomorrow • 20:00 GST",
-        "From AED 200"
+        "Dar Wasl Mall",
+        "Now Open Daily",
+        "Walk-ins Welcome"
+      ]
+    },
+    {
+      "id": "8-fabulous-new-year-s-eve-parties-and-events-in-dubai-to",
+      "status": "new",
+      "expiresAfter": "2026-12-31",
+      "category": "Festive Season",
+      "dateWindow": "Dec 31 • Evening Showcase",
+      "title": "8 fabulous New Year’s Eve parties and events in Dubai to ring in 2027",
+      "summary": "And that brings us to the close of the year that was 2026. Location: Palm Jumeirah · Dates: Dec 31 · Timings: Evening Showcase.",
+      "chips": [
+        "Palm Jumeirah",
+        "Dec 31 • Evening Showcase",
+        "Festive Season"
+      ]
+    },
+    {
+      "id": "subway-uae-launches-a-limited-buldak-menu-with-protectiv",
+      "status": "upcoming",
+      "expiresAfter": "2026-12-31",
+      "category": "Fine Dining",
+      "dateWindow": "2 Jan",
+      "title": "Subway UAE launches a limited Buldak menu with protective goggles",
+      "summary": "What’s on the Subway x Buldak menu Where to get the goggles Prizes: a trip to South Korea, up to AED 10,000 and merch. Location: Downtown Dubai · Dates: 2 Jan · Entry: from AED 14,.",
+      "chips": [
+        "Downtown Dubai",
+        "2 Jan",
+        "from AED 14,"
       ]
     }
   ]
