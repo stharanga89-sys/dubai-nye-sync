@@ -2,127 +2,106 @@
   "meta": {
     "dateDisplay": "Friday, 25 December 2026",
     "dayOfWeek": "Friday",
-    "dubaiDateIso": "2026-12-25",
-    "updatedAt": "2026-12-25T09:48:28.354Z",
-    "statusPill": "Live Friday Highlights • Updated 13:48 GST",
-    "ttlSeconds": 86400,
-    "syncHealth": {
-      "syncedAt": "2026-12-25T09:48:28.354Z",
-      "dubaiDateIso": "2026-12-25",
-      "sourcesOk": 5,
-      "sourcesTotal": 5,
-      "degradedSources": [],
-      "totalCandidates": 4,
-      "itemsWritten": 5,
-      "durationMs": 413,
-      "sourceDetails": [
-        {
-          "name": "What's On Dubai",
-          "url": "https://whatson.ae/feed/",
-          "ok": true,
-          "items": 0,
-          "durationMs": 216
-        },
-        {
-          "name": "Secret Dubai",
-          "url": "https://secretdubai.co/feed/",
-          "ok": true,
-          "items": 1,
-          "durationMs": 370
-        },
-        {
-          "name": "Emirates Woman",
-          "url": "https://emirateswoman.com/feed/",
-          "ok": true,
-          "items": 0,
-          "durationMs": 170
-        },
-        {
-          "name": "Esquire Middle East",
-          "url": "https://www.esquireme.com/feed",
-          "ok": true,
-          "items": 0,
-          "durationMs": 54
-        },
-        {
-          "name": "Harper's Bazaar Arabia",
-          "url": "https://www.harpersbazaararabia.com/feed",
-          "ok": true,
-          "items": 3,
-          "durationMs": 67
-        }
-      ]
-    }
+    "statusPill": "Live Christmas Day Highlights • Updated 09:07 GST",
+    "ttlSeconds": 86400
   },
   "items": [
     {
-      "id": "pluma-circus-show-festival-city-dec24",
-      "status": "happening",
-      "expiresAfter": "2027-01-03",
-      "category": "Family Circus",
-      "dateWindow": "Tonight • 19:00 • Runs to 3 Jan",
-      "title": "Pluma Circus Show — Dubai Festival City Mall",
-      "summary": "High-flying acrobatic family circus under the Pluma Circus Tent with a Christmas Eve performance tonight at 19:00 GST (Fri–Sat 17:00 & 20:00, Sun 16:00); tickets from AED 100, children aged 2 and under enter free.",
-      "chips": [
-        "Pluma Tent, Festival City",
-        "Tonight • 19:00 GST",
-        "From AED 100 • Under 3 Free"
-      ]
-    },
-    {
-      "id": "madrid-s-celebrated-japanese-peruvian-hand-roll-bar-make",
+      "id": "kumar-sanu-christmas-day-dwtc-dec25",
       "status": "happening",
       "expiresAfter": "2026-12-25",
-      "category": "Fine Dining",
-      "dateWindow": "Now Open Daily",
-      "title": "Madrid’s celebrated Japanese-Peruvian hand roll bar makes its Dubai debut",
-      "summary": "Akiro , a celebrated hand roll bar originally born in Madrid, has officially opened its doors in Dubai. Location: Dar Wasl Mall · Timings: Now Open Daily · Entry: Walk-ins Welcome.",
+      "category": "Live Music",
+      "dateWindow": "Tonight Only • Doors 19:00 • Show 20:00",
+      "title": "Kumar Sanu Live in Concert — Sheikh Rashid Hall, DWTC",
+      "summary": "Bollywood playback legend Kumar Sanu performs his iconic 1990s classics tonight on Christmas Day at Dubai World Trade Centre; doors open 19:00, concert 20:00–22:30 GST (no re-entry), tickets from AED 200 to AED 1,500 via Platinumlist.",
       "chips": [
-        "Dar Wasl Mall",
-        "Now Open Daily",
-        "Walk-ins Welcome"
+        "Sheikh Rashid Hall, DWTC",
+        "Tonight • 20:00 GST",
+        "From AED 200"
       ]
     },
     {
-      "id": "mirabelle-encore-the-french-bistro-dubai-loves-is-back-j",
-      "status": "new",
+      "id": "dubai-basketball-vs-bosna-christmas-dec25",
+      "status": "happening",
+      "expiresAfter": "2026-12-25",
+      "category": "ABA League Sports",
+      "dateWindow": "Tonight Only • Doors 18:00 • Tip-Off 19:30",
+      "title": "Dubai Basketball vs Bosna BH Telecom — Coca-Cola Arena",
+      "summary": "Christmas Day ABA League Round 13 home clash tonight at City Walk as Dubai Basketball hosts Bosna BH Telecom; doors open 18:00, tip-off 19:30 GST, tickets from AED 20 (student pass AED 15).",
+      "chips": [
+        "Coca-Cola Arena, City Walk",
+        "Tonight • Tip-Off 19:30",
+        "From AED 20"
+      ]
+    },
+    {
+      "id": "max-amini-christmas-day-dubai-opera-dec25",
+      "status": "happening",
+      "expiresAfter": "2026-12-29",
+      "category": "Stand-Up Comedy",
+      "dateWindow": "Tonight • Christmas Day • Returns 29 Dec",
+      "title": "Max Amini Live — Dubai Opera, Downtown Dubai",
+      "summary": "Iranian-American stand-up comedian Max Amini returns to Dubai Opera tonight for his Christmas Day residency (final Dubai Opera date 29 Dec); tickets from AED 185 via Platinumlist.",
+      "chips": [
+        "Dubai Opera, Downtown",
+        "Tonight • Christmas Day",
+        "From AED 185"
+      ]
+    },
+    {
+      "id": "gymkhana-dubai-christmas-feast-difc-dec25",
+      "status": "happening",
+      "expiresAfter": "2026-12-25",
+      "category": "Christmas Dining",
+      "dateWindow": "Today Only • Christmas Day Menu",
+      "title": "Gymkhana Dubai Christmas Day Feast — Gate Village 7, DIFC",
+      "summary": "Celebrated London-born Indian fine-dining destination in DIFC serving a special Christmas Day festive menu today at AED 345 per person (vegetarian) and AED 445 per person (signature); advance reservations recommended.",
+      "chips": [
+        "Gate Village 7, DIFC",
+        "Today Only • Christmas Day",
+        "AED 345–445"
+      ]
+    },
+    {
+      "id": "madinat-jumeirah-festive-market-dec25",
+      "status": "happening",
       "expiresAfter": "2026-12-31",
-      "category": "Fine Dining",
-      "dateWindow": "Now Open in Dubai",
-      "title": "Mirabelle, Encore: The French Bistro Dubai Loves Is Back — Jumeirah",
-      "summary": "Reopened and reimagined, Jumeirah Marsa Al Arab's waterside bistro has a new menu and all the old charm.",
+      "category": "Festive Market",
+      "dateWindow": "Extended Weekend Hours • 12:00–00:00",
+      "title": "Madinat Jumeirah Festive Market — Fort Island",
+      "summary": "Extended Friday–Sunday festive market hours run 12:00–00:00 today with a 36ft Christmas tree, abra rides, snow play, live band, and gourmet winter stalls overlooking Burj Al Arab; complimentary entry.",
       "chips": [
-        "Jumeirah",
-        "Fine Dining",
-        "Now Open"
+        "Fort Island, Madinat Jumeirah",
+        "Today • 12:00–00:00",
+        "Free Entry"
       ]
     },
     {
-      "id": "exclusive-inside-the-carlyle-s-glamorous-history-as-the-",
-      "status": "upcoming",
-      "expiresAfter": "2027-01-01",
-      "category": "Luxury Hospitality",
-      "dateWindow": "Upcoming in Dubai",
-      "title": "Exclusive: Inside The Carlyle’s Glamorous History As The Hotel Heads To Dubai",
-      "summary": "With a guest list that reads like a who’s who of the past century, the legendary Manhattan address is set to open its doors in DIFC in 2029.",
+      "id": "em-sherif-jumeirah-huna-opening-dec25",
+      "status": "new",
+      "expiresAfter": "2027-01-31",
+      "category": "New Luxury Dining",
+      "dateWindow": "Newly Opened • Open Daily 12:00–00:00",
+      "title": "Em Sherif — Huna, Al Wasl Road, Jumeirah",
+      "summary": "Beirut's acclaimed fine Lebanese dining institution from Mireille and Yasmina Hayek has opened its standalone Jumeirah flagship at Huna on Al Wasl Road; open daily 12:00–00:00.",
       "chips": [
-        "DIFC",
-        "Luxury Hospitality",
-        "Upcoming"
+        "Huna, Al Wasl Road",
+        "Open Today • 12:00–00:00",
+        "Fine Lebanese"
       ]
     },
     {
-      "id": "the-season-s-most-wanted-table-jumeirah",
+      "id": "rahat-fateh-ali-khan-coca-cola-arena-dec26",
       "status": "upcoming",
-      "expiresAfter": "2027-01-01",
-      "category": "Festive Season",
-      "dateWindow": "Upcoming in Dubai",
-      "title": "The Season’s Most Wanted Table — Jumeirah",
-      "summary": "The holidays are almost here and Dubai's in-the-know crowd already has its plans. Here's how to see out 2026 at Mandarin Oriental Jumeirah.",
+      "expiresAfter": "2026-12-26",
+      "category": "Live Music",
+      "dateWindow": "Tomorrow • Boxing Day • Doors 18:30 • Show 20:00",
+      "title": "Rahat Fateh Ali Khan & Shah Zaman Ali Khan — Coca-Cola Arena",
+      "summary": "Sufi and Qawwali maestro Ustad Rahat Fateh Ali Khan brings the Once Upon a Time World Tour to City Walk tomorrow night (Saturday, 26 December) with Shah Zaman Ali Khan; doors 18:30, show 20:00 GST, tickets from AED 149 (Elevate Deck AED 2,000, no re-entry).",
       "chips": [
-        "Jumeirah",
-        "Festive Season",
-        "Upcoming"
+        "Coca-Cola Arena, City Walk",
+        "Tomorrow • 20:00 GST",
+        "From AED 149"
       ]
     }
   ]
