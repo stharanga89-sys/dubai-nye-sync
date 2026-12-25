@@ -1,102 +1,60 @@
 {
   "meta": {
-    "dateDisplay": "Thursday, 24 December 2026",
-    "dayOfWeek": "Thursday",
-    "dubaiDateIso": "2026-12-24",
-    "updatedAt": "2026-12-24T17:32:45.206Z",
-    "statusPill": "Live Thursday Highlights • Updated 21:32 GST",
+    "dateDisplay": "Friday, 25 December 2026",
+    "dayOfWeek": "Friday",
+    "dubaiDateIso": "2026-12-25",
+    "updatedAt": "2026-12-25T09:48:28.354Z",
+    "statusPill": "Live Friday Highlights • Updated 13:48 GST",
     "ttlSeconds": 86400,
     "syncHealth": {
-      "syncedAt": "2026-12-24T17:32:45.206Z",
-      "dubaiDateIso": "2026-12-24",
+      "syncedAt": "2026-12-25T09:48:28.354Z",
+      "dubaiDateIso": "2026-12-25",
       "sourcesOk": 5,
       "sourcesTotal": 5,
       "degradedSources": [],
-      "totalCandidates": 5,
-      "itemsWritten": 7,
-      "durationMs": 1051,
+      "totalCandidates": 4,
+      "itemsWritten": 5,
+      "durationMs": 413,
       "sourceDetails": [
         {
           "name": "What's On Dubai",
           "url": "https://whatson.ae/feed/",
           "ok": true,
           "items": 0,
-          "durationMs": 302
+          "durationMs": 216
         },
         {
           "name": "Secret Dubai",
           "url": "https://secretdubai.co/feed/",
           "ok": true,
-          "items": 2,
-          "durationMs": 422
+          "items": 1,
+          "durationMs": 370
         },
         {
           "name": "Emirates Woman",
           "url": "https://emirateswoman.com/feed/",
           "ok": true,
           "items": 0,
-          "durationMs": 258
+          "durationMs": 170
         },
         {
           "name": "Esquire Middle East",
           "url": "https://www.esquireme.com/feed",
           "ok": true,
           "items": 0,
-          "durationMs": 254
+          "durationMs": 54
         },
         {
           "name": "Harper's Bazaar Arabia",
           "url": "https://www.harpersbazaararabia.com/feed",
           "ok": true,
           "items": 3,
-          "durationMs": 989
+          "durationMs": 67
         }
       ]
     }
   },
   "items": [
-    {
-      "id": "jake-paul-vs-cedric-doumbe-coca-cola-arena-dec24",
-      "status": "happening",
-      "expiresAfter": "2026-12-24",
-      "category": "Combat Sports",
-      "dateWindow": "Tonight Only • Doors 16:00 • Card 16:30",
-      "title": "Jake Paul vs. Cédric Doumbé — Coca-Cola Arena",
-      "summary": "Christmas Eve boxing showdown tonight at City Walk as Jake Paul makes his Dubai debut against French kickboxing champion Cédric Doumbé on a 14-fight card; doors 16:00, start 16:30 GST, tickets from AED 195 (cashless venue, under-16s with 18+ adult, VIP PODs 21+).",
-      "chips": [
-        "Coca-Cola Arena, City Walk",
-        "Tonight • Doors 16:00",
-        "From AED 195 • Cashless"
-      ]
-    },
-    {
-      "id": "christmas-eve-joe-labero-paramount-dec24",
-      "status": "happening",
-      "expiresAfter": "2026-12-24",
-      "category": "Christmas Eve Show",
-      "dateWindow": "Tonight Only • Pre-Show 19:00 • Show 20:00",
-      "title": "Christmas Eve with Joe Labero — Paramount Hotel Dubai",
-      "summary": "Intimate Christmas Eve illusion show by master magician Joe Labero inside the Paramount Screening Room in Business Bay tonight; pre-show 19:00, showtime 20:00 GST, tickets from AED 250 via Platinumlist.",
-      "chips": [
-        "Paramount Hotel, Business Bay",
-        "Tonight • 19:00 / 20:00",
-        "From AED 250"
-      ]
-    },
-    {
-      "id": "cinderella-closing-day-moe-dec24",
-      "status": "happening",
-      "expiresAfter": "2026-12-24",
-      "category": "Family Theatre",
-      "dateWindow": "Final Day Today • 11:00 & 15:00",
-      "title": "Cinderella: A Holiday Pantomime (Closing Day) — Mall of the Emirates",
-      "summary": "Last chance to catch the festive stage pantomime with indoor snowfall inside The New Covent Garden Theatre (Level 2, Mall of the Emirates); final performances today at 11:00 and 15:00, ages 3+, tickets from AED 150.",
-      "chips": [
-        "Mall of the Emirates",
-        "Final Day • 11:00 & 15:00",
-        "From AED 150 • 3+"
-      ]
-    },
     {
       "id": "pluma-circus-show-festival-city-dec24",
       "status": "happening",
@@ -142,7 +100,7 @@
     {
       "id": "exclusive-inside-the-carlyle-s-glamorous-history-as-the-",
       "status": "upcoming",
-      "expiresAfter": "2026-12-31",
+      "expiresAfter": "2027-01-01",
       "category": "Luxury Hospitality",
       "dateWindow": "Upcoming in Dubai",
       "title": "Exclusive: Inside The Carlyle’s Glamorous History As The Hotel Heads To Dubai",
@@ -150,6 +108,20 @@
       "chips": [
         "DIFC",
         "Luxury Hospitality",
+        "Upcoming"
+      ]
+    },
+    {
+      "id": "the-season-s-most-wanted-table-jumeirah",
+      "status": "upcoming",
+      "expiresAfter": "2027-01-01",
+      "category": "Festive Season",
+      "dateWindow": "Upcoming in Dubai",
+      "title": "The Season’s Most Wanted Table — Jumeirah",
+      "summary": "The holidays are almost here and Dubai's in-the-know crowd already has its plans. Here's how to see out 2026 at Mandarin Oriental Jumeirah.",
+      "chips": [
+        "Jumeirah",
+        "Festive Season",
         "Upcoming"
       ]
     }
