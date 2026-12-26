@@ -2,7 +2,7 @@
   "meta": {
     "dateDisplay": "Saturday, 26 December 2026",
     "dayOfWeek": "Saturday",
-    "statusPill": "Live Boxing Day Highlights • Updated 13:48 GST",
+    "statusPill": "Live Boxing Day Highlights • Updated 09:03 GST",
     "ttlSeconds": 86400
   },
   "items": [
@@ -13,7 +13,7 @@
       "category": "Live Music",
       "dateWindow": "Tonight Only • Doors 18:30 • Show 20:00",
       "title": "Rahat Fateh Ali Khan & Shah Zaman Ali Khan — Coca-Cola Arena",
-      "summary": "Sufi and Qawwali maestro Ustad Rahat Fateh Ali Khan brings the Once Upon a Time World Tour to City Walk tonight with Shah Zaman Ali Khan; doors 18:30, show 20:00 GST (no re-entry, under-16s with 18+ adult), tickets from AED 149 via Coca-Cola Arena.",
+      "summary": "Sufi and Qawwali maestro Ustad Rahat Fateh Ali Khan headlines City Walk tonight on the Once Upon a Time World Tour with Shah Zaman Ali Khan; doors 18:30, show 20:00 GST, tickets from AED 149 (Elevate Deck VIP 2-seater lounge AED 2,000, under-16s with 18+ adult, no re-entry).",
       "chips": [
         "Coca-Cola Arena, City Walk",
         "Tonight • 20:00 GST",
@@ -21,87 +21,87 @@
       ]
     },
     {
-      "id": "sven-vath-house-rules-the-penthouse-dec26",
+      "id": "bohemia-carlo-the-lo-five-palm-dec26",
       "status": "happening",
       "expiresAfter": "2026-12-26",
-      "category": "Electronic & Nightlife",
-      "dateWindow": "Tonight Only • 22:00–04:00",
-      "title": "Sven Väth: House Rules — The Penthouse, FIVE Palm Jumeirah",
-      "summary": "German techno pioneer and Cocoon founder Sven Väth takes over the rooftop decks at The Penthouse, FIVE Palm Jumeirah tonight for House Rules; session runs 22:00–04:00 GST with Marina skyline views (21+ only).",
+      "category": "Beachfront Nightlife",
+      "dateWindow": "Tonight Only • 19:00–01:00 GST",
+      "title": "Bohemia Presents Carlo The Lo, Duvall, Hodges & Tori Levett — FIVE Palm",
+      "summary": "Open-air Boxing Day beachfront house and melodic techno showcase at Bohemia Beach Club tonight from 19:00 to 01:00 overlooking Dubai Marina; 21+ only, ladies AED 125, gents AED 175 (Backstage VIP from AED 300 with drinks).",
       "chips": [
-        "The Penthouse, FIVE Palm",
-        "Tonight • 22:00–04:00",
-        "21+ • Rooftop Club"
+        "Bohemia, FIVE Palm Jumeirah",
+        "Tonight • 19:00–01:00",
+        "AED 125–175 • 21+"
       ]
     },
     {
-      "id": "christmas-carol-closing-day-qe2-dec26",
+      "id": "snow-white-panto-meyana-theatre-jbh-dec26",
       "status": "happening",
-      "expiresAfter": "2026-12-26",
-      "category": "Festive Family Theatre",
-      "dateWindow": "Final Day Today • 14:30 & 18:30",
-      "title": "A Christmas Carol (Closing Day) — Theatre by QE2, Port Rashid",
-      "summary": "Final performances today aboard the historic Queen Elizabeth 2 as Charles Dickens's festive classic closes its December run (~2 hours with interval; ages 3+, under-12s with adult, tickets from AED 99 via Platinumlist).",
+      "expiresAfter": "2026-12-28",
+      "category": "Family Theatre",
+      "dateWindow": "Boxing Day Shows • 14:30 & 18:30",
+      "title": "Snow White and the Seven Dwarfs — Meyana Theatre, Jumeirah Beach Hotel",
+      "summary": "Dubai Panto's festive family musical returns today after Christmas Day off with Boxing Day performances at 14:30 and 18:30 GST (1h 45m with interval, post-show cast meet-and-greet); tickets from AED 125, ages 3+ require a ticket, runs through 28 Dec.",
       "chips": [
-        "Theatre by QE2, Port Rashid",
-        "Final Day • 14:30 & 18:30",
-        "From AED 99 • 3+"
+        "Jumeirah Beach Hotel",
+        "Today • 14:30 & 18:30",
+        "From AED 125 • 3+"
       ]
     },
     {
-      "id": "etisalat-beach-canteen-closing-weekend-dec26",
+      "id": "hatta-honey-agricultural-festival-opening-dec26",
       "status": "happening",
-      "expiresAfter": "2026-12-27",
-      "category": "Beach & Dining",
-      "dateWindow": "Weekend Hours Today • 15:00–00:00 • Ends Tomorrow",
-      "title": "etisalat Beach Canteen (Closing Weekend) — Nessnass Beach",
-      "summary": "Closing weekend on Nessnass Beach, Jumeirah (open 15:00–00:00 today through tomorrow's finale) with 50+ dining pop-ups including L'Industrie Pizzeria, Dough Doughnuts, and Bun n Sum, daily Live Kitchen workshops, and Bluey House; free entry.",
+      "expiresAfter": "2027-01-02",
+      "category": "Seasonal Excursion",
+      "dateWindow": "Opens Today • Runs to 2 Jan • Free Entry",
+      "title": "11th Hatta Honey & Agricultural Festival — Hatta Winter",
+      "summary": "Opening today at Hatta Wedding Hall with 70+ Emirati beekeepers and 40+ local farms offering mountain honey tastings and auctions; pair with Hatta Festival at Leem Lake (Sat 16:00–23:00) and DSF X Hatta at Wadi Hub (Sat 17:00–00:00), free festival entry.",
       "chips": [
-        "Nessnass Beach, Jumeirah",
-        "Today • 15:00–00:00",
-        "Free Entry • Ends Sun"
+        "Hatta, Hajar Mountains",
+        "Opens Today • 90m Drive",
+        "Free Entry"
       ]
     },
     {
-      "id": "madinat-jumeirah-festive-market-closing-weekend-dec26",
+      "id": "pluma-circus-show-festival-city-dec26",
       "status": "happening",
-      "expiresAfter": "2026-12-27",
-      "category": "Festive Market",
-      "dateWindow": "Weekend Hours Today • 12:00–Late • Ends Tomorrow",
-      "title": "Madinat Jumeirah Festive Market (Closing Weekend) — Fort Island",
-      "summary": "Final weekend at Fort Island (open 12:00 midday until late; closes tomorrow Sunday 27 Dec) featuring a 36ft Christmas tree, festive abra rides, snow play, Venetian carousel, live bands, and seasonal stalls; complimentary first-come entry.",
+      "expiresAfter": "2027-01-03",
+      "category": "Family Circus",
+      "dateWindow": "Saturday Double Bill • 17:00 & 20:00",
+      "title": "Pluma Circus Show — Dubai Festival City Mall",
+      "summary": "High-flying acrobatic family circus under the Pluma Circus Tent with Saturday performances today at 17:00 and 20:00 GST (Sun 16:00, runs through 3 Jan); tickets from AED 100, children aged 2 and under enter free.",
       "chips": [
-        "Fort Island, Madinat Jumeirah",
-        "Today • 12:00–Late",
-        "Free Entry • Ends Sun"
+        "Pluma Tent, Festival City",
+        "Today • 17:00 & 20:00",
+        "From AED 100"
       ]
     },
     {
-      "id": "akiro-nikkei-hand-roll-bar-dar-wasl-dec26",
+      "id": "house-of-fix-permanent-store-opening-dec26",
       "status": "new",
       "expiresAfter": "2027-01-31",
-      "category": "New Luxury Dining",
-      "dateWindow": "Newly Opened • Chef-Led Counter",
-      "title": "Akiro Nikkei Hand Roll Bar — Dar Wasl Mall, Al Wasl",
-      "summary": "Madrid-born Japanese-Peruvian hand roll bar by Chef Luis Arévalo has made its Middle East debut at Dar Wasl Mall, serving freshly prepared Nikkei hand rolls, nigiri, and ceviche at an intimate chef-led counter.",
+      "category": "New Opening",
+      "dateWindow": "Grand Opening Today • Saturday 26 Dec",
+      "title": "House of FIX — First Permanent Store Opens Today",
+      "summary": "Home of the original viral Dubai kunafa chocolate bar launches its first-ever permanent physical boutique in Dubai today, eliminating delivery-only wait windows for visiting hotel guests.",
       "chips": [
-        "Dar Wasl Mall, Al Wasl",
-        "Newly Opened",
-        "Nikkei Hand Rolls"
+        "Dubai Flagship Boutique",
+        "Opens Today • 26 Dec",
+        "Signature Gifting"
       ]
     },
     {
-      "id": "max-amini-final-show-coca-cola-arena-dec27",
+      "id": "max-amini-coca-cola-arena-dec27",
       "status": "upcoming",
       "expiresAfter": "2026-12-27",
       "category": "Stand-Up Comedy",
-      "dateWindow": "Tomorrow • Sun 27 Dec • Doors 19:00 • Show 20:30",
-      "title": "Max Amini Live (Final Dubai Show) — Coca-Cola Arena",
-      "summary": "Internationally acclaimed stand-up comedian Max Amini headlines Coca-Cola Arena tomorrow night (Sunday, 27 December) for his final Dubai show of the year; doors 19:00, showtime 20:30 GST (16+ only; no photography or recording).",
+      "dateWindow": "Tomorrow • Sun 27 Dec • Doors 18:30 • Show 20:30",
+      "title": "Max Amini Live (Final 2026 Show) — Coca-Cola Arena",
+      "summary": "Max Amini closes his 2026 Dubai run tomorrow night at City Walk; doors 18:30, show 20:30 GST, strictly 16+ with no photography or phone recording permitted (very limited late-release availability—confirm box office before committing).",
       "chips": [
         "Coca-Cola Arena, City Walk",
         "Tomorrow • 20:30 GST",
-        "16+ • Final 2026 Show"
+        "16+ • Limited Seats"
       ]
     }
   ]
