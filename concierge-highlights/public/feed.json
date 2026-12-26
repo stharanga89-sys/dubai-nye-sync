@@ -1,39 +1,60 @@
 {
   "meta": {
-    "dateDisplay": "Friday, 25 December 2026",
-    "dayOfWeek": "Friday",
-    "statusPill": "Live Christmas Day Highlights • Updated 09:07 GST",
-    "ttlSeconds": 86400
+    "dateDisplay": "Saturday, 26 December 2026",
+    "dayOfWeek": "Saturday",
+    "dubaiDateIso": "2026-12-26",
+    "updatedAt": "2026-12-26T09:20:45.477Z",
+    "statusPill": "Live Saturday Highlights • Updated 13:20 GST",
+    "ttlSeconds": 86400,
+    "syncHealth": {
+      "syncedAt": "2026-12-26T09:20:45.477Z",
+      "dubaiDateIso": "2026-12-26",
+      "sourcesOk": 5,
+      "sourcesTotal": 5,
+      "degradedSources": [],
+      "totalCandidates": 4,
+      "itemsWritten": 7,
+      "durationMs": 478,
+      "sourceDetails": [
+        {
+          "name": "What's On Dubai",
+          "url": "https://whatson.ae/feed/",
+          "ok": true,
+          "items": 0,
+          "durationMs": 261
+        },
+        {
+          "name": "Secret Dubai",
+          "url": "https://secretdubai.co/feed/",
+          "ok": true,
+          "items": 1,
+          "durationMs": 417
+        },
+        {
+          "name": "Emirates Woman",
+          "url": "https://emirateswoman.com/feed/",
+          "ok": true,
+          "items": 0,
+          "durationMs": 233
+        },
+        {
+          "name": "Esquire Middle East",
+          "url": "https://www.esquireme.com/feed",
+          "ok": true,
+          "items": 0,
+          "durationMs": 210
+        },
+        {
+          "name": "Harper's Bazaar Arabia",
+          "url": "https://www.harpersbazaararabia.com/feed",
+          "ok": true,
+          "items": 3,
+          "durationMs": 169
+        }
+      ]
+    }
   },
   "items": [
-    {
-      "id": "kumar-sanu-christmas-day-dwtc-dec25",
-      "status": "happening",
-      "expiresAfter": "2026-12-25",
-      "category": "Live Music",
-      "dateWindow": "Tonight Only • Doors 19:00 • Show 20:00",
-      "title": "Kumar Sanu Live in Concert — Sheikh Rashid Hall, DWTC",
-      "summary": "Bollywood playback legend Kumar Sanu performs his iconic 1990s classics tonight on Christmas Day at Dubai World Trade Centre; doors open 19:00, concert 20:00–22:30 GST (no re-entry), tickets from AED 200 to AED 1,500 via Platinumlist.",
-      "chips": [
-        "Sheikh Rashid Hall, DWTC",
-        "Tonight • 20:00 GST",
-        "From AED 200"
-      ]
-    },
-    {
-      "id": "dubai-basketball-vs-bosna-christmas-dec25",
-      "status": "happening",
-      "expiresAfter": "2026-12-25",
-      "category": "ABA League Sports",
-      "dateWindow": "Tonight Only • Doors 18:00 • Tip-Off 19:30",
-      "title": "Dubai Basketball vs Bosna BH Telecom — Coca-Cola Arena",
-      "summary": "Christmas Day ABA League Round 13 home clash tonight at City Walk as Dubai Basketball hosts Bosna BH Telecom; doors open 18:00, tip-off 19:30 GST, tickets from AED 20 (student pass AED 15).",
-      "chips": [
-        "Coca-Cola Arena, City Walk",
-        "Tonight • Tip-Off 19:30",
-        "From AED 20"
-      ]
-    },
     {
       "id": "max-amini-christmas-day-dubai-opera-dec25",
       "status": "happening",
@@ -46,20 +67,6 @@
         "Dubai Opera, Downtown",
         "Tonight • Christmas Day",
         "From AED 185"
-      ]
-    },
-    {
-      "id": "gymkhana-dubai-christmas-feast-difc-dec25",
-      "status": "happening",
-      "expiresAfter": "2026-12-25",
-      "category": "Christmas Dining",
-      "dateWindow": "Today Only • Christmas Day Menu",
-      "title": "Gymkhana Dubai Christmas Day Feast — Gate Village 7, DIFC",
-      "summary": "Celebrated London-born Indian fine-dining destination in DIFC serving a special Christmas Day festive menu today at AED 345 per person (vegetarian) and AED 445 per person (signature); advance reservations recommended.",
-      "chips": [
-        "Gate Village 7, DIFC",
-        "Today Only • Christmas Day",
-        "AED 345–445"
       ]
     },
     {
@@ -77,17 +84,31 @@
       ]
     },
     {
-      "id": "em-sherif-jumeirah-huna-opening-dec25",
-      "status": "new",
-      "expiresAfter": "2027-01-31",
-      "category": "New Luxury Dining",
-      "dateWindow": "Newly Opened • Open Daily 12:00–00:00",
-      "title": "Em Sherif — Huna, Al Wasl Road, Jumeirah",
-      "summary": "Beirut's acclaimed fine Lebanese dining institution from Mireille and Yasmina Hayek has opened its standalone Jumeirah flagship at Huna on Al Wasl Road; open daily 12:00–00:00.",
+      "id": "madrid-s-celebrated-japanese-peruvian-hand-roll-bar-make",
+      "status": "happening",
+      "expiresAfter": "2026-12-27",
+      "category": "Fine Dining",
+      "dateWindow": "Now Open Daily",
+      "title": "Madrid’s celebrated Japanese-Peruvian hand roll bar makes its Dubai debut",
+      "summary": "Akiro , a celebrated hand roll bar originally born in Madrid, has officially opened its doors in Dubai. Location: Dar Wasl Mall · Timings: Now Open Daily · Entry: Walk-ins Welcome.",
       "chips": [
-        "Huna, Al Wasl Road",
-        "Open Today • 12:00–00:00",
-        "Fine Lebanese"
+        "Dar Wasl Mall",
+        "Now Open Daily",
+        "Walk-ins Welcome"
+      ]
+    },
+    {
+      "id": "mirabelle-encore-the-french-bistro-dubai-loves-is-back-j",
+      "status": "new",
+      "expiresAfter": "2027-01-02",
+      "category": "Fine Dining",
+      "dateWindow": "Now Open in Dubai",
+      "title": "Mirabelle, Encore: The French Bistro Dubai Loves Is Back — Jumeirah",
+      "summary": "Reopened and reimagined, Jumeirah Marsa Al Arab's waterside bistro has a new menu and all the old charm.",
+      "chips": [
+        "Jumeirah",
+        "Fine Dining",
+        "Now Open"
       ]
     },
     {
@@ -102,6 +123,34 @@
         "Coca-Cola Arena, City Walk",
         "Tomorrow • 20:00 GST",
         "From AED 149"
+      ]
+    },
+    {
+      "id": "exclusive-inside-the-carlyle-s-glamorous-history-as-the-",
+      "status": "upcoming",
+      "expiresAfter": "2027-01-02",
+      "category": "Luxury Hospitality",
+      "dateWindow": "Upcoming in Dubai",
+      "title": "Exclusive: Inside The Carlyle’s Glamorous History As The Hotel Heads To Dubai",
+      "summary": "With a guest list that reads like a who’s who of the past century, the legendary Manhattan address is set to open its doors in DIFC in 2029.",
+      "chips": [
+        "DIFC",
+        "Luxury Hospitality",
+        "Upcoming"
+      ]
+    },
+    {
+      "id": "the-season-s-most-wanted-table-jumeirah",
+      "status": "upcoming",
+      "expiresAfter": "2027-01-02",
+      "category": "Festive Season",
+      "dateWindow": "Upcoming in Dubai",
+      "title": "The Season’s Most Wanted Table — Jumeirah",
+      "summary": "The holidays are almost here and Dubai's in-the-know crowd already has its plans. Here's how to see out 2026 at Mandarin Oriental Jumeirah.",
+      "chips": [
+        "Jumeirah",
+        "Festive Season",
+        "Upcoming"
       ]
     }
   ]
