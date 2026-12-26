@@ -2,155 +2,106 @@
   "meta": {
     "dateDisplay": "Saturday, 26 December 2026",
     "dayOfWeek": "Saturday",
-    "dubaiDateIso": "2026-12-26",
-    "updatedAt": "2026-12-26T09:20:45.477Z",
-    "statusPill": "Live Saturday Highlights • Updated 13:20 GST",
-    "ttlSeconds": 86400,
-    "syncHealth": {
-      "syncedAt": "2026-12-26T09:20:45.477Z",
-      "dubaiDateIso": "2026-12-26",
-      "sourcesOk": 5,
-      "sourcesTotal": 5,
-      "degradedSources": [],
-      "totalCandidates": 4,
-      "itemsWritten": 7,
-      "durationMs": 478,
-      "sourceDetails": [
-        {
-          "name": "What's On Dubai",
-          "url": "https://whatson.ae/feed/",
-          "ok": true,
-          "items": 0,
-          "durationMs": 261
-        },
-        {
-          "name": "Secret Dubai",
-          "url": "https://secretdubai.co/feed/",
-          "ok": true,
-          "items": 1,
-          "durationMs": 417
-        },
-        {
-          "name": "Emirates Woman",
-          "url": "https://emirateswoman.com/feed/",
-          "ok": true,
-          "items": 0,
-          "durationMs": 233
-        },
-        {
-          "name": "Esquire Middle East",
-          "url": "https://www.esquireme.com/feed",
-          "ok": true,
-          "items": 0,
-          "durationMs": 210
-        },
-        {
-          "name": "Harper's Bazaar Arabia",
-          "url": "https://www.harpersbazaararabia.com/feed",
-          "ok": true,
-          "items": 3,
-          "durationMs": 169
-        }
-      ]
-    }
+    "statusPill": "Live Boxing Day Highlights • Updated 13:48 GST",
+    "ttlSeconds": 86400
   },
   "items": [
     {
-      "id": "max-amini-christmas-day-dubai-opera-dec25",
-      "status": "happening",
-      "expiresAfter": "2026-12-29",
-      "category": "Stand-Up Comedy",
-      "dateWindow": "Tonight • Christmas Day • Returns 29 Dec",
-      "title": "Max Amini Live — Dubai Opera, Downtown Dubai",
-      "summary": "Iranian-American stand-up comedian Max Amini returns to Dubai Opera tonight for his Christmas Day residency (final Dubai Opera date 29 Dec); tickets from AED 185 via Platinumlist.",
-      "chips": [
-        "Dubai Opera, Downtown",
-        "Tonight • Christmas Day",
-        "From AED 185"
-      ]
-    },
-    {
-      "id": "madinat-jumeirah-festive-market-dec25",
-      "status": "happening",
-      "expiresAfter": "2026-12-31",
-      "category": "Festive Market",
-      "dateWindow": "Extended Weekend Hours • 12:00–00:00",
-      "title": "Madinat Jumeirah Festive Market — Fort Island",
-      "summary": "Extended Friday–Sunday festive market hours run 12:00–00:00 today with a 36ft Christmas tree, abra rides, snow play, live band, and gourmet winter stalls overlooking Burj Al Arab; complimentary entry.",
-      "chips": [
-        "Fort Island, Madinat Jumeirah",
-        "Today • 12:00–00:00",
-        "Free Entry"
-      ]
-    },
-    {
-      "id": "madrid-s-celebrated-japanese-peruvian-hand-roll-bar-make",
-      "status": "happening",
-      "expiresAfter": "2026-12-27",
-      "category": "Fine Dining",
-      "dateWindow": "Now Open Daily",
-      "title": "Madrid’s celebrated Japanese-Peruvian hand roll bar makes its Dubai debut",
-      "summary": "Akiro , a celebrated hand roll bar originally born in Madrid, has officially opened its doors in Dubai. Location: Dar Wasl Mall · Timings: Now Open Daily · Entry: Walk-ins Welcome.",
-      "chips": [
-        "Dar Wasl Mall",
-        "Now Open Daily",
-        "Walk-ins Welcome"
-      ]
-    },
-    {
-      "id": "mirabelle-encore-the-french-bistro-dubai-loves-is-back-j",
-      "status": "new",
-      "expiresAfter": "2027-01-02",
-      "category": "Fine Dining",
-      "dateWindow": "Now Open in Dubai",
-      "title": "Mirabelle, Encore: The French Bistro Dubai Loves Is Back — Jumeirah",
-      "summary": "Reopened and reimagined, Jumeirah Marsa Al Arab's waterside bistro has a new menu and all the old charm.",
-      "chips": [
-        "Jumeirah",
-        "Fine Dining",
-        "Now Open"
-      ]
-    },
-    {
       "id": "rahat-fateh-ali-khan-coca-cola-arena-dec26",
-      "status": "upcoming",
+      "status": "happening",
       "expiresAfter": "2026-12-26",
       "category": "Live Music",
-      "dateWindow": "Tomorrow • Boxing Day • Doors 18:30 • Show 20:00",
+      "dateWindow": "Tonight Only • Doors 18:30 • Show 20:00",
       "title": "Rahat Fateh Ali Khan & Shah Zaman Ali Khan — Coca-Cola Arena",
-      "summary": "Sufi and Qawwali maestro Ustad Rahat Fateh Ali Khan brings the Once Upon a Time World Tour to City Walk tomorrow night (Saturday, 26 December) with Shah Zaman Ali Khan; doors 18:30, show 20:00 GST, tickets from AED 149 (Elevate Deck AED 2,000, no re-entry).",
+      "summary": "Sufi and Qawwali maestro Ustad Rahat Fateh Ali Khan brings the Once Upon a Time World Tour to City Walk tonight with Shah Zaman Ali Khan; doors 18:30, show 20:00 GST (no re-entry, under-16s with 18+ adult), tickets from AED 149 via Coca-Cola Arena.",
       "chips": [
         "Coca-Cola Arena, City Walk",
-        "Tomorrow • 20:00 GST",
+        "Tonight • 20:00 GST",
         "From AED 149"
       ]
     },
     {
-      "id": "exclusive-inside-the-carlyle-s-glamorous-history-as-the-",
-      "status": "upcoming",
-      "expiresAfter": "2027-01-02",
-      "category": "Luxury Hospitality",
-      "dateWindow": "Upcoming in Dubai",
-      "title": "Exclusive: Inside The Carlyle’s Glamorous History As The Hotel Heads To Dubai",
-      "summary": "With a guest list that reads like a who’s who of the past century, the legendary Manhattan address is set to open its doors in DIFC in 2029.",
+      "id": "sven-vath-house-rules-the-penthouse-dec26",
+      "status": "happening",
+      "expiresAfter": "2026-12-26",
+      "category": "Electronic & Nightlife",
+      "dateWindow": "Tonight Only • 22:00–04:00",
+      "title": "Sven Väth: House Rules — The Penthouse, FIVE Palm Jumeirah",
+      "summary": "German techno pioneer and Cocoon founder Sven Väth takes over the rooftop decks at The Penthouse, FIVE Palm Jumeirah tonight for House Rules; session runs 22:00–04:00 GST with Marina skyline views (21+ only).",
       "chips": [
-        "DIFC",
-        "Luxury Hospitality",
-        "Upcoming"
+        "The Penthouse, FIVE Palm",
+        "Tonight • 22:00–04:00",
+        "21+ • Rooftop Club"
       ]
     },
     {
-      "id": "the-season-s-most-wanted-table-jumeirah",
-      "status": "upcoming",
-      "expiresAfter": "2027-01-02",
-      "category": "Festive Season",
-      "dateWindow": "Upcoming in Dubai",
-      "title": "The Season’s Most Wanted Table — Jumeirah",
-      "summary": "The holidays are almost here and Dubai's in-the-know crowd already has its plans. Here's how to see out 2026 at Mandarin Oriental Jumeirah.",
+      "id": "christmas-carol-closing-day-qe2-dec26",
+      "status": "happening",
+      "expiresAfter": "2026-12-26",
+      "category": "Festive Family Theatre",
+      "dateWindow": "Final Day Today • 14:30 & 18:30",
+      "title": "A Christmas Carol (Closing Day) — Theatre by QE2, Port Rashid",
+      "summary": "Final performances today aboard the historic Queen Elizabeth 2 as Charles Dickens's festive classic closes its December run (~2 hours with interval; ages 3+, under-12s with adult, tickets from AED 99 via Platinumlist).",
       "chips": [
-        "Jumeirah",
-        "Festive Season",
-        "Upcoming"
+        "Theatre by QE2, Port Rashid",
+        "Final Day • 14:30 & 18:30",
+        "From AED 99 • 3+"
+      ]
+    },
+    {
+      "id": "etisalat-beach-canteen-closing-weekend-dec26",
+      "status": "happening",
+      "expiresAfter": "2026-12-27",
+      "category": "Beach & Dining",
+      "dateWindow": "Weekend Hours Today • 15:00–00:00 • Ends Tomorrow",
+      "title": "etisalat Beach Canteen (Closing Weekend) — Nessnass Beach",
+      "summary": "Closing weekend on Nessnass Beach, Jumeirah (open 15:00–00:00 today through tomorrow's finale) with 50+ dining pop-ups including L'Industrie Pizzeria, Dough Doughnuts, and Bun n Sum, daily Live Kitchen workshops, and Bluey House; free entry.",
+      "chips": [
+        "Nessnass Beach, Jumeirah",
+        "Today • 15:00–00:00",
+        "Free Entry • Ends Sun"
+      ]
+    },
+    {
+      "id": "madinat-jumeirah-festive-market-closing-weekend-dec26",
+      "status": "happening",
+      "expiresAfter": "2026-12-27",
+      "category": "Festive Market",
+      "dateWindow": "Weekend Hours Today • 12:00–Late • Ends Tomorrow",
+      "title": "Madinat Jumeirah Festive Market (Closing Weekend) — Fort Island",
+      "summary": "Final weekend at Fort Island (open 12:00 midday until late; closes tomorrow Sunday 27 Dec) featuring a 36ft Christmas tree, festive abra rides, snow play, Venetian carousel, live bands, and seasonal stalls; complimentary first-come entry.",
+      "chips": [
+        "Fort Island, Madinat Jumeirah",
+        "Today • 12:00–Late",
+        "Free Entry • Ends Sun"
+      ]
+    },
+    {
+      "id": "akiro-nikkei-hand-roll-bar-dar-wasl-dec26",
+      "status": "new",
+      "expiresAfter": "2027-01-31",
+      "category": "New Luxury Dining",
+      "dateWindow": "Newly Opened • Chef-Led Counter",
+      "title": "Akiro Nikkei Hand Roll Bar — Dar Wasl Mall, Al Wasl",
+      "summary": "Madrid-born Japanese-Peruvian hand roll bar by Chef Luis Arévalo has made its Middle East debut at Dar Wasl Mall, serving freshly prepared Nikkei hand rolls, nigiri, and ceviche at an intimate chef-led counter.",
+      "chips": [
+        "Dar Wasl Mall, Al Wasl",
+        "Newly Opened",
+        "Nikkei Hand Rolls"
+      ]
+    },
+    {
+      "id": "max-amini-final-show-coca-cola-arena-dec27",
+      "status": "upcoming",
+      "expiresAfter": "2026-12-27",
+      "category": "Stand-Up Comedy",
+      "dateWindow": "Tomorrow • Sun 27 Dec • Doors 19:00 • Show 20:30",
+      "title": "Max Amini Live (Final Dubai Show) — Coca-Cola Arena",
+      "summary": "Internationally acclaimed stand-up comedian Max Amini headlines Coca-Cola Arena tomorrow night (Sunday, 27 December) for his final Dubai show of the year; doors 19:00, showtime 20:30 GST (16+ only; no photography or recording).",
+      "chips": [
+        "Coca-Cola Arena, City Walk",
+        "Tomorrow • 20:30 GST",
+        "16+ • Final 2026 Show"
       ]
     }
   ]
