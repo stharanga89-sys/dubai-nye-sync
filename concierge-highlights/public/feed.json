@@ -1,107 +1,107 @@
 {
   "meta": {
-    "dateDisplay": "Saturday, 26 December 2026",
-    "dayOfWeek": "Saturday",
-    "statusPill": "Live Boxing Day Highlights • Updated 09:03 GST",
+    "dateDisplay": "Sunday, 27 December 2026",
+    "dayOfWeek": "Sunday",
+    "statusPill": "Live Sunday Highlights • Updated 09:59 GST",
     "ttlSeconds": 86400
   },
   "items": [
     {
-      "id": "rahat-fateh-ali-khan-coca-cola-arena-dec26",
+      "id": "max-amini-coca-cola-arena-dec27",
       "status": "happening",
-      "expiresAfter": "2026-12-26",
-      "category": "Live Music",
-      "dateWindow": "Tonight Only • Doors 18:30 • Show 20:00",
-      "title": "Rahat Fateh Ali Khan & Shah Zaman Ali Khan — Coca-Cola Arena",
-      "summary": "Sufi and Qawwali maestro Ustad Rahat Fateh Ali Khan headlines City Walk tonight on the Once Upon a Time World Tour with Shah Zaman Ali Khan; doors 18:30, show 20:00 GST, tickets from AED 149 (Elevate Deck VIP 2-seater lounge AED 2,000, under-16s with 18+ adult, no re-entry).",
+      "expiresAfter": "2026-12-27",
+      "category": "Stand-Up Comedy",
+      "dateWindow": "Tonight Only • Doors 18:30 • Show 20:30",
+      "title": "Max Amini Live (Final 2026 Show) — Coca-Cola Arena",
+      "summary": "Internationally acclaimed comedian Max Amini closes his 2026 Dubai run tonight at City Walk; doors 18:30, show 20:30 GST, strictly 16+ with no photography or phone recording permitted (very limited late-release availability from AED 395+—confirm live box office).",
       "chips": [
         "Coca-Cola Arena, City Walk",
-        "Tonight • 20:00 GST",
-        "From AED 149"
+        "Tonight • 20:30 GST",
+        "16+ • Limited Seats"
       ]
     },
     {
-      "id": "bohemia-carlo-the-lo-five-palm-dec26",
+      "id": "abba-reunion-christmas-special-qe2-dec27",
       "status": "happening",
-      "expiresAfter": "2026-12-26",
-      "category": "Beachfront Nightlife",
-      "dateWindow": "Tonight Only • 19:00–01:00 GST",
-      "title": "Bohemia Presents Carlo The Lo, Duvall, Hodges & Tori Levett — FIVE Palm",
-      "summary": "Open-air Boxing Day beachfront house and melodic techno showcase at Bohemia Beach Club tonight from 19:00 to 01:00 overlooking Dubai Marina; 21+ only, ladies AED 125, gents AED 175 (Backstage VIP from AED 300 with drinks).",
+      "expiresAfter": "2026-12-27",
+      "category": "Live Tribute Concert",
+      "dateWindow": "Tonight Only • Show 19:30 GST",
+      "title": "ABBA Reunion: A Christmas Special — Theatre by QE2",
+      "summary": "Beloved UK ABBA tribute concert docks aboard the iconic Queen Elizabeth 2 at Port Rashid tonight at 19:30 GST (strictly 8+); tickets from AED 150 with instant e-ticket entry.",
       "chips": [
-        "Bohemia, FIVE Palm Jumeirah",
-        "Tonight • 19:00–01:00",
-        "AED 125–175 • 21+"
+        "Theatre by QE2, Port Rashid",
+        "Tonight • 19:30 GST",
+        "From AED 150 • 8+"
       ]
     },
     {
-      "id": "snow-white-panto-meyana-theatre-jbh-dec26",
+      "id": "snow-white-panto-meyana-theatre-jbh-dec27",
       "status": "happening",
       "expiresAfter": "2026-12-28",
       "category": "Family Theatre",
-      "dateWindow": "Boxing Day Shows • 14:30 & 18:30",
+      "dateWindow": "Penultimate Day • 10:30 & 14:30",
       "title": "Snow White and the Seven Dwarfs — Meyana Theatre, Jumeirah Beach Hotel",
-      "summary": "Dubai Panto's festive family musical returns today after Christmas Day off with Boxing Day performances at 14:30 and 18:30 GST (1h 45m with interval, post-show cast meet-and-greet); tickets from AED 125, ages 3+ require a ticket, runs through 28 Dec.",
+      "summary": "Second-to-last day for Dubai Panto's festive family musical with Sunday matinees at 10:30 and 14:30 GST (1h 45m with interval, post-show cast meet-and-greet); tickets from AED 125, ages 3+ need a ticket, closes tomorrow 28 Dec.",
       "chips": [
         "Jumeirah Beach Hotel",
-        "Today • 14:30 & 18:30",
+        "Today • 10:30 & 14:30",
         "From AED 125 • 3+"
       ]
     },
     {
-      "id": "hatta-honey-agricultural-festival-opening-dec26",
-      "status": "happening",
-      "expiresAfter": "2027-01-02",
-      "category": "Seasonal Excursion",
-      "dateWindow": "Opens Today • Runs to 2 Jan • Free Entry",
-      "title": "11th Hatta Honey & Agricultural Festival — Hatta Winter",
-      "summary": "Opening today at Hatta Wedding Hall with 70+ Emirati beekeepers and 40+ local farms offering mountain honey tastings and auctions; pair with Hatta Festival at Leem Lake (Sat 16:00–23:00) and DSF X Hatta at Wadi Hub (Sat 17:00–00:00), free festival entry.",
-      "chips": [
-        "Hatta, Hajar Mountains",
-        "Opens Today • 90m Drive",
-        "Free Entry"
-      ]
-    },
-    {
-      "id": "pluma-circus-show-festival-city-dec26",
+      "id": "pluma-circus-show-festival-city-dec27",
       "status": "happening",
       "expiresAfter": "2027-01-03",
       "category": "Family Circus",
-      "dateWindow": "Saturday Double Bill • 17:00 & 20:00",
+      "dateWindow": "Sunday Matinee • 16:00 GST",
       "title": "Pluma Circus Show — Dubai Festival City Mall",
-      "summary": "High-flying acrobatic family circus under the Pluma Circus Tent with Saturday performances today at 17:00 and 20:00 GST (Sun 16:00, runs through 3 Jan); tickets from AED 100, children aged 2 and under enter free.",
+      "summary": "High-flying acrobatic family circus under the Pluma Circus Tent with today's Sunday matinee at 16:00 GST (runs through 3 Jan); tickets from AED 100, children aged 2 and under enter free.",
       "chips": [
         "Pluma Tent, Festival City",
-        "Today • 17:00 & 20:00",
+        "Today • 16:00 GST",
         "From AED 100"
       ]
     },
     {
-      "id": "house-of-fix-permanent-store-opening-dec26",
-      "status": "new",
-      "expiresAfter": "2027-01-31",
-      "category": "New Opening",
-      "dateWindow": "Grand Opening Today • Saturday 26 Dec",
-      "title": "House of FIX — First Permanent Store Opens Today",
-      "summary": "Home of the original viral Dubai kunafa chocolate bar launches its first-ever permanent physical boutique in Dubai today, eliminating delivery-only wait windows for visiting hotel guests.",
+      "id": "hatta-winter-sunday-finale-dec27",
+      "status": "happening",
+      "expiresAfter": "2027-01-03",
+      "category": "Seasonal Excursion",
+      "dateWindow": "Sunday Extended Hours • Leem Lake 16:00–23:00",
+      "title": "Hatta Winter & 11th Honey Festival — Hatta, Dubai",
+      "summary": "Peak Sunday mountain programme featuring the Hatta Trail Run, final day of the AED 10,000 DSF X Hatta Padel Tournament, 11th Hatta Honey Festival, Leem Lake light/drone shows (16:00–23:00), and DSF X Hatta Wadi Hub (17:00–00:00); free festival entry.",
       "chips": [
-        "Dubai Flagship Boutique",
-        "Opens Today • 26 Dec",
-        "Signature Gifting"
+        "Hatta, Hajar Mountains",
+        "Today • 16:00–00:00",
+        "Free Entry"
       ]
     },
     {
-      "id": "max-amini-coca-cola-arena-dec27",
-      "status": "upcoming",
-      "expiresAfter": "2026-12-27",
-      "category": "Stand-Up Comedy",
-      "dateWindow": "Tomorrow • Sun 27 Dec • Doors 18:30 • Show 20:30",
-      "title": "Max Amini Live (Final 2026 Show) — Coca-Cola Arena",
-      "summary": "Max Amini closes his 2026 Dubai run tomorrow night at City Walk; doors 18:30, show 20:30 GST, strictly 16+ with no photography or phone recording permitted (very limited late-release availability—confirm box office before committing).",
+      "id": "buonanotte-by-hesapsiz-reve-jumeirah-dec27",
+      "status": "new",
+      "expiresAfter": "2027-01-31",
+      "category": "New Luxury Dining",
+      "dateWindow": "Newly Opened • Dinner to 03:00 Late-Night",
+      "title": "Buonanotte by Hesapsız & RÊVE — Dubai Marine Beach Resort, Jumeirah 1",
+      "summary": "Brand-new December dual opening pairing elevated Mediterranean dinner with live vocal performances, Burj Khalifa views, and late-night DJs at RÊVE running until 03:00 in Jumeirah 1.",
       "chips": [
-        "Coca-Cola Arena, City Walk",
-        "Tomorrow • 20:30 GST",
-        "16+ • Limited Seats"
+        "Dubai Marine Beach Resort",
+        "Newly Opened • Until 03:00",
+        "Dining & Late-Night"
+      ]
+    },
+    {
+      "id": "lost-frequencies-penthouse-five-palm-dec29",
+      "status": "upcoming",
+      "expiresAfter": "2026-12-29",
+      "category": "Pre-NYE Nightlife",
+      "dateWindow": "Tuesday 29 Dec • 22:00 GST",
+      "title": "Lost Frequencies Live — The Penthouse, FIVE Palm Jumeirah",
+      "summary": "Chart-topping Belgian DJ and producer Lost Frequencies headlines Dubai's iconic Palm Jumeirah rooftop club on Tuesday, 29 December from 22:00 GST ahead of New Year's Eve; 21+ only, tickets via Ticketmaster UAE.",
+      "chips": [
+        "The Penthouse, FIVE Palm",
+        "Tue 29 Dec • 22:00",
+        "21+ • Rooftop Club"
       ]
     }
   ]
