@@ -1,88 +1,60 @@
 {
   "meta": {
-    "dateDisplay": "Sunday, 27 December 2026",
-    "dayOfWeek": "Sunday",
-    "dubaiDateIso": "2026-12-27",
-    "updatedAt": "2026-12-27T09:45:14.533Z",
-    "statusPill": "Live Sunday Highlights • Updated 13:45 GST",
+    "dateDisplay": "Monday, 28 December 2026",
+    "dayOfWeek": "Monday",
+    "dubaiDateIso": "2026-12-28",
+    "updatedAt": "2026-12-28T10:45:31.102Z",
+    "statusPill": "Live Monday Highlights • Updated 14:45 GST",
     "ttlSeconds": 86400,
     "syncHealth": {
-      "syncedAt": "2026-12-27T09:45:14.533Z",
-      "dubaiDateIso": "2026-12-27",
+      "syncedAt": "2026-12-28T10:45:31.102Z",
+      "dubaiDateIso": "2026-12-28",
       "sourcesOk": 5,
       "sourcesTotal": 5,
       "degradedSources": [],
-      "totalCandidates": 2,
-      "itemsWritten": 6,
-      "durationMs": 827,
+      "totalCandidates": 3,
+      "itemsWritten": 5,
+      "durationMs": 713,
       "sourceDetails": [
         {
           "name": "What's On Dubai",
           "url": "https://whatson.ae/feed/",
           "ok": true,
-          "items": 0,
-          "durationMs": 313
+          "items": 1,
+          "durationMs": 416
         },
         {
           "name": "Secret Dubai",
           "url": "https://secretdubai.co/feed/",
           "ok": true,
           "items": 0,
-          "durationMs": 517
+          "durationMs": 529
         },
         {
           "name": "Emirates Woman",
           "url": "https://emirateswoman.com/feed/",
           "ok": true,
           "items": 0,
-          "durationMs": 275
+          "durationMs": 386
         },
         {
           "name": "Esquire Middle East",
           "url": "https://www.esquireme.com/feed",
           "ok": true,
           "items": 0,
-          "durationMs": 470
+          "durationMs": 649
         },
         {
           "name": "Harper's Bazaar Arabia",
           "url": "https://www.harpersbazaararabia.com/feed",
           "ok": true,
           "items": 2,
-          "durationMs": 780
+          "durationMs": 339
         }
       ]
     }
   },
   "items": [
-    {
-      "id": "max-amini-coca-cola-arena-dec27",
-      "status": "happening",
-      "expiresAfter": "2026-12-27",
-      "category": "Stand-Up Comedy",
-      "dateWindow": "Tonight Only • Doors 18:30 • Show 20:30",
-      "title": "Max Amini Live (Final 2026 Show) — Coca-Cola Arena",
-      "summary": "Internationally acclaimed comedian Max Amini closes his 2026 Dubai run tonight at City Walk; doors 18:30, show 20:30 GST, strictly 16+ with no photography or phone recording permitted (very limited late-release availability from AED 395+—confirm live box office).",
-      "chips": [
-        "Coca-Cola Arena, City Walk",
-        "Tonight • 20:30 GST",
-        "16+ • Limited Seats"
-      ]
-    },
-    {
-      "id": "abba-reunion-christmas-special-qe2-dec27",
-      "status": "happening",
-      "expiresAfter": "2026-12-27",
-      "category": "Live Tribute Concert",
-      "dateWindow": "Tonight Only • Show 19:30 GST",
-      "title": "ABBA Reunion: A Christmas Special — Theatre by QE2",
-      "summary": "Beloved UK ABBA tribute concert docks aboard the iconic Queen Elizabeth 2 at Port Rashid tonight at 19:30 GST (strictly 8+); tickets from AED 150 with instant e-ticket entry.",
-      "chips": [
-        "Theatre by QE2, Port Rashid",
-        "Tonight • 19:30 GST",
-        "From AED 150 • 8+"
-      ]
-    },
     {
       "id": "snow-white-panto-meyana-theatre-jbh-dec27",
       "status": "happening",
@@ -126,9 +98,23 @@
       ]
     },
     {
+      "id": "etisalat-is-hosting-a-free-y2k-themed-event-at-the-squar",
+      "status": "new",
+      "expiresAfter": "2027-01-04",
+      "category": "Festive Season",
+      "dateWindow": "Now Open in Dubai",
+      "title": "etisalat is hosting a free Y2K-themed event at The Square in Nad Al Sheba",
+      "summary": "Thankfully Dubai is hosting a massive festival that’s all about the aughts. Location: Nad Al Sheba.",
+      "chips": [
+        "Nad Al Sheba",
+        "Festive Season",
+        "Now Open"
+      ]
+    },
+    {
       "id": "exclusive-inside-the-carlyle-s-glamorous-history-as-the-",
       "status": "upcoming",
-      "expiresAfter": "2027-01-03",
+      "expiresAfter": "2027-01-04",
       "category": "Luxury Hospitality",
       "dateWindow": "Upcoming in Dubai",
       "title": "Exclusive: Inside The Carlyle’s Glamorous History As The Hotel Heads To Dubai",
