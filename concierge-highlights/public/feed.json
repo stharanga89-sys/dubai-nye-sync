@@ -2,127 +2,106 @@
   "meta": {
     "dateDisplay": "Monday, 28 December 2026",
     "dayOfWeek": "Monday",
-    "dubaiDateIso": "2026-12-28",
-    "updatedAt": "2026-12-28T10:45:31.102Z",
-    "statusPill": "Live Monday Highlights • Updated 14:45 GST",
-    "ttlSeconds": 86400,
-    "syncHealth": {
-      "syncedAt": "2026-12-28T10:45:31.102Z",
-      "dubaiDateIso": "2026-12-28",
-      "sourcesOk": 5,
-      "sourcesTotal": 5,
-      "degradedSources": [],
-      "totalCandidates": 3,
-      "itemsWritten": 5,
-      "durationMs": 713,
-      "sourceDetails": [
-        {
-          "name": "What's On Dubai",
-          "url": "https://whatson.ae/feed/",
-          "ok": true,
-          "items": 1,
-          "durationMs": 416
-        },
-        {
-          "name": "Secret Dubai",
-          "url": "https://secretdubai.co/feed/",
-          "ok": true,
-          "items": 0,
-          "durationMs": 529
-        },
-        {
-          "name": "Emirates Woman",
-          "url": "https://emirateswoman.com/feed/",
-          "ok": true,
-          "items": 0,
-          "durationMs": 386
-        },
-        {
-          "name": "Esquire Middle East",
-          "url": "https://www.esquireme.com/feed",
-          "ok": true,
-          "items": 0,
-          "durationMs": 649
-        },
-        {
-          "name": "Harper's Bazaar Arabia",
-          "url": "https://www.harpersbazaararabia.com/feed",
-          "ok": true,
-          "items": 2,
-          "durationMs": 339
-        }
-      ]
-    }
+    "statusPill": "Live Monday Highlights • Updated 09:01 GST",
+    "ttlSeconds": 86400
   },
   "items": [
     {
-      "id": "snow-white-panto-meyana-theatre-jbh-dec27",
+      "id": "globe-soccer-awards-atlantis-dec28",
+      "status": "happening",
+      "expiresAfter": "2026-12-28",
+      "category": "Red-Carpet Gala",
+      "dateWindow": "Tonight Only • Monday 28 Dec",
+      "title": "17th Globe Soccer Awards Gala — Atlantis, The Palm",
+      "summary": "Dubai's premier red-carpet football awards ceremony and afterparty takes place tonight at Atlantis, The Palm with Cristiano Ronaldo, Kylian Mbappé, and Lamine Yamal confirmed to attend; limited public gala packages from AED 5,500 (black tie / smart evening wear, photo ID required).",
+      "chips": [
+        "Atlantis, The Palm",
+        "Tonight Only • 28 Dec",
+        "From AED 5,500 • Black Tie"
+      ]
+    },
+    {
+      "id": "world-sports-summit-madinat-jumeirah-dec28",
+      "status": "happening",
+      "expiresAfter": "2026-12-29",
+      "category": "Global Summit",
+      "dateWindow": "Opens Today • Mon 28 – Tue 29 Dec",
+      "title": "World Sports Summit 2026 — Madinat Jumeirah Arena",
+      "summary": "Dubai Sports Council's two-day global sports summit opens today across 20+ sports, presenting the Mohammed bin Rashid Al Maktoum Global Sports Award and inaugural World Sports Cities Index; in-person access by approved registration, free online live stream.",
+      "chips": [
+        "Madinat Jumeirah Arena",
+        "Today & Tomorrow • 28–29 Dec",
+        "Registration / Free Stream"
+      ]
+    },
+    {
+      "id": "snow-white-panto-closing-day-jbh-dec28",
       "status": "happening",
       "expiresAfter": "2026-12-28",
       "category": "Family Theatre",
-      "dateWindow": "Penultimate Day • 10:30 & 14:30",
-      "title": "Snow White and the Seven Dwarfs — Meyana Theatre, Jumeirah Beach Hotel",
-      "summary": "Second-to-last day for Dubai Panto's festive family musical with Sunday matinees at 10:30 and 14:30 GST (1h 45m with interval, post-show cast meet-and-greet); tickets from AED 125, ages 3+ need a ticket, closes tomorrow 28 Dec.",
+      "dateWindow": "Final Day Today • 10:30 & 14:30",
+      "title": "Snow White and the Seven Dwarfs (Closing Day) — Jumeirah Beach Hotel",
+      "summary": "Last chance to catch Dubai Panto's festive family musical at Meyana Theatre with final performances today at 10:30 and 14:30 GST (1h 45m with interval, doors 30m prior, post-show cast meet-and-greet); tickets from AED 125, ages 3+ require a ticket.",
       "chips": [
-        "Jumeirah Beach Hotel",
-        "Today • 10:30 & 14:30",
+        "Meyana Theatre, JBH",
+        "Final Day • 10:30 & 14:30",
         "From AED 125 • 3+"
       ]
     },
     {
-      "id": "pluma-circus-show-festival-city-dec27",
+      "id": "madinat-jumeirah-festive-market-dec28",
+      "status": "happening",
+      "expiresAfter": "2026-12-31",
+      "category": "Festive Market",
+      "dateWindow": "Monday Hours • 15:00–00:00 • Final 4 Days",
+      "title": "Madinat Jumeirah Festive Market — Fort Island",
+      "summary": "Enters its final four days through New Year's Eve with Monday weekday hours 15:00–00:00 today, featuring the 36ft Christmas tree, abra rides, snow play, live band, and waterfront stalls overlooking Burj Al Arab; complimentary entry.",
+      "chips": [
+        "Fort Island, Madinat Jumeirah",
+        "Today • 15:00–00:00",
+        "Free Entry"
+      ]
+    },
+    {
+      "id": "hatta-winter-weekday-escape-dec28",
       "status": "happening",
       "expiresAfter": "2027-01-03",
-      "category": "Family Circus",
-      "dateWindow": "Sunday Matinee • 16:00 GST",
-      "title": "Pluma Circus Show — Dubai Festival City Mall",
-      "summary": "High-flying acrobatic family circus under the Pluma Circus Tent with today's Sunday matinee at 16:00 GST (runs through 3 Jan); tickets from AED 100, children aged 2 and under enter free.",
+      "category": "Seasonal Excursion",
+      "dateWindow": "Monday Weekday Hours • 16:00–23:00",
+      "title": "Hatta Winter & 11th Honey Festival — Hatta, Dubai",
+      "summary": "Quieter weekday mountain escape featuring 70+ beekeepers at the 11th Hatta Honey Festival (through 2 Jan), Hatta Cultural Nights (16:00–22:00), Leem Lake light/drone shows (Mon–Thu 16:00–22:00), and DSF X Hatta Wadi Hub (Mon–Thu 17:00–23:00); free entry.",
       "chips": [
-        "Pluma Tent, Festival City",
-        "Today • 16:00 GST",
-        "From AED 100"
+        "Hatta, Hajar Mountains",
+        "Today • 16:00–23:00",
+        "Free Entry"
       ]
     },
     {
-      "id": "mirabelle-encore-the-french-bistro-dubai-loves-is-back-j",
+      "id": "avlu-east-palm-views-opening-dec28",
       "status": "new",
-      "expiresAfter": "2027-01-03",
-      "category": "Fine Dining",
-      "dateWindow": "Now Open in Dubai",
-      "title": "Mirabelle, Encore: The French Bistro Dubai Loves Is Back — Jumeirah",
-      "summary": "Reopened and reimagined, Jumeirah Marsa Al Arab's waterside bistro has a new menu and all the old charm.",
+      "expiresAfter": "2027-01-31",
+      "category": "New Luxury Dining",
+      "dateWindow": "Newly Opened • Yacht-Dock Waterfront",
+      "title": "AVLU — East Palm Views, Palm Jumeirah",
+      "summary": "Abu Dhabi's celebrated Aegean-Turkish dining concept has newly opened on Palm Jumeirah overlooking the yacht docks, serving meyhane sharing plates, grilled Greek octopus, salt-baked wild sea bass, and metre-long flatbreads.",
       "chips": [
-        "Jumeirah",
-        "Fine Dining",
-        "Now Open"
+        "East Palm Views, Palm Jumeirah",
+        "Newly Opened • Dec 2026",
+        "Aegean-Turkish"
       ]
     },
     {
-      "id": "etisalat-is-hosting-a-free-y2k-themed-event-at-the-squar",
-      "status": "new",
-      "expiresAfter": "2027-01-04",
-      "category": "Festive Season",
-      "dateWindow": "Now Open in Dubai",
-      "title": "etisalat is hosting a free Y2K-themed event at The Square in Nad Al Sheba",
-      "summary": "Thankfully Dubai is hosting a massive festival that’s all about the aughts. Location: Nad Al Sheba.",
-      "chips": [
-        "Nad Al Sheba",
-        "Festive Season",
-        "Now Open"
-      ]
-    },
-    {
-      "id": "exclusive-inside-the-carlyle-s-glamorous-history-as-the-",
+      "id": "kvartetnik-kvartet-i-dwtc-dec29",
       "status": "upcoming",
-      "expiresAfter": "2027-01-04",
-      "category": "Luxury Hospitality",
-      "dateWindow": "Upcoming in Dubai",
-      "title": "Exclusive: Inside The Carlyle’s Glamorous History As The Hotel Heads To Dubai",
-      "summary": "With a guest list that reads like a who’s who of the past century, the legendary Manhattan address is set to open its doors in DIFC in 2029.",
+      "expiresAfter": "2026-12-29",
+      "category": "Live Comedy",
+      "dateWindow": "Tomorrow • Tue 29 Dec • 18:00 GST",
+      "title": "Kvartetnik by Kvartet I — Sheikh Rashid Hall, DWTC",
+      "summary": "Moscow's renowned comedy quartet brings an unscripted Russian-language evening of live humour and storytelling to Dubai World Trade Centre tomorrow night (Tuesday, 29 December) at 18:00 GST; tickets from AED 250 via Platinumlist.",
       "chips": [
-        "DIFC",
-        "Luxury Hospitality",
-        "Upcoming"
+        "Sheikh Rashid Hall, DWTC",
+        "Tomorrow • 18:00 GST",
+        "From AED 250 • Russian"
       ]
     }
   ]
