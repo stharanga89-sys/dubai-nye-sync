@@ -1,61 +1,75 @@
 {
   "meta": {
-    "dateDisplay": "Monday, 28 December 2026",
-    "dayOfWeek": "Monday",
-    "statusPill": "Live Monday Highlights • Updated 09:01 GST",
+    "dateDisplay": "Tuesday, 29 December 2026",
+    "dayOfWeek": "Tuesday",
+    "statusPill": "Live Tuesday Highlights • Updated 09:33 GST",
     "ttlSeconds": 86400
   },
   "items": [
     {
-      "id": "globe-soccer-awards-atlantis-dec28",
+      "id": "lost-frequencies-penthouse-five-palm-dec29",
       "status": "happening",
-      "expiresAfter": "2026-12-28",
-      "category": "Red-Carpet Gala",
-      "dateWindow": "Tonight Only • Monday 28 Dec",
-      "title": "17th Globe Soccer Awards Gala — Atlantis, The Palm",
-      "summary": "Dubai's premier red-carpet football awards ceremony and afterparty takes place tonight at Atlantis, The Palm with Cristiano Ronaldo, Kylian Mbappé, and Lamine Yamal confirmed to attend; limited public gala packages from AED 5,500 (black tie / smart evening wear, photo ID required).",
+      "expiresAfter": "2026-12-29",
+      "category": "Pre-NYE Nightlife",
+      "dateWindow": "Tonight Only • 22:00–04:00 GST",
+      "title": "Lost Frequencies Live — The Penthouse, FIVE Palm Jumeirah",
+      "summary": "Chart-topping Belgian DJ Félix De Laet headlines Dubai's flagship Palm Jumeirah rooftop club tonight from 22:00 to 04:00 GST; 21+ only, Early Entry before midnight AED 300, General Admission AED 350, Backstage VIP AED 600 with 5 premium drinks.",
       "chips": [
-        "Atlantis, The Palm",
-        "Tonight Only • 28 Dec",
-        "From AED 5,500 • Black Tie"
+        "The Penthouse, FIVE Palm",
+        "Tonight • 22:00–04:00",
+        "From AED 300 • 21+"
       ]
     },
     {
-      "id": "world-sports-summit-madinat-jumeirah-dec28",
+      "id": "kvartetnik-kvartet-i-dwtc-dec29",
+      "status": "happening",
+      "expiresAfter": "2026-12-29",
+      "category": "Live Comedy",
+      "dateWindow": "Tonight Only • Show 18:00 GST",
+      "title": "Kvartetnik by Kvartet I — Sheikh Rashid Hall, DWTC",
+      "summary": "Moscow's renowned comedy quartet brings an unscripted Russian-language evening of live humour and storytelling to Dubai World Trade Centre tonight at 18:00 GST; tickets from AED 250 via Platinumlist.",
+      "chips": [
+        "Sheikh Rashid Hall, DWTC",
+        "Tonight • 18:00 GST",
+        "From AED 250 • Russian"
+      ]
+    },
+    {
+      "id": "world-sports-summit-closing-day-dec29",
       "status": "happening",
       "expiresAfter": "2026-12-29",
       "category": "Global Summit",
-      "dateWindow": "Opens Today • Mon 28 – Tue 29 Dec",
-      "title": "World Sports Summit 2026 — Madinat Jumeirah Arena",
-      "summary": "Dubai Sports Council's two-day global sports summit opens today across 20+ sports, presenting the Mohammed bin Rashid Al Maktoum Global Sports Award and inaugural World Sports Cities Index; in-person access by approved registration, free online live stream.",
+      "dateWindow": "Final Day Today • Tuesday 29 Dec",
+      "title": "World Sports Summit 2026 (Closing Day) — Madinat Jumeirah Arena",
+      "summary": "Closing day of Dubai Sports Council's global summit covering 20+ sports, honouring winners of the Mohammed bin Rashid Al Maktoum Global Sports Award and inaugural World Sports Cities Index; approved registration in person or free online live stream.",
       "chips": [
         "Madinat Jumeirah Arena",
-        "Today & Tomorrow • 28–29 Dec",
+        "Final Day • 29 Dec",
         "Registration / Free Stream"
       ]
     },
     {
-      "id": "snow-white-panto-closing-day-jbh-dec28",
+      "id": "global-village-festive-drone-show-dec29",
       "status": "happening",
-      "expiresAfter": "2026-12-28",
-      "category": "Family Theatre",
-      "dateWindow": "Final Day Today • 10:30 & 14:30",
-      "title": "Snow White and the Seven Dwarfs (Closing Day) — Jumeirah Beach Hotel",
-      "summary": "Last chance to catch Dubai Panto's festive family musical at Meyana Theatre with final performances today at 10:30 and 14:30 GST (1h 45m with interval, doors 30m prior, post-show cast meet-and-greet); tickets from AED 125, ages 3+ require a ticket.",
+      "expiresAfter": "2026-12-30",
+      "category": "Family Spectacle",
+      "dateWindow": "Tonight • Drone Show 20:00 • Open 16:00–00:00",
+      "title": "Global Village Festive Drone Show — Global Village",
+      "summary": "Penultimate night for Global Village's synchronized festive drone show at 20:00 GST (runs through Wed 30 Dec) alongside 30 cultural pavilions; Tuesday hours 16:00–00:00, entry from AED 25 online / AED 30 Any Day.",
       "chips": [
-        "Meyana Theatre, JBH",
-        "Final Day • 10:30 & 14:30",
-        "From AED 125 • 3+"
+        "Global Village, E311",
+        "Tonight • Drone Show 20:00",
+        "From AED 25–30"
       ]
     },
     {
-      "id": "madinat-jumeirah-festive-market-dec28",
+      "id": "madinat-jumeirah-festive-market-dec29",
       "status": "happening",
       "expiresAfter": "2026-12-31",
       "category": "Festive Market",
-      "dateWindow": "Monday Hours • 15:00–00:00 • Final 4 Days",
+      "dateWindow": "Final 3 Days • Today 15:00–00:00",
       "title": "Madinat Jumeirah Festive Market — Fort Island",
-      "summary": "Enters its final four days through New Year's Eve with Monday weekday hours 15:00–00:00 today, featuring the 36ft Christmas tree, abra rides, snow play, live band, and waterfront stalls overlooking Burj Al Arab; complimentary entry.",
+      "summary": "Final three days through New Year's Eve with Tuesday weekday hours 15:00–00:00 today, featuring the 36ft Christmas tree, abra rides, snow play, live music, and waterfront stalls overlooking Burj Al Arab; complimentary entry.",
       "chips": [
         "Fort Island, Madinat Jumeirah",
         "Today • 15:00–00:00",
@@ -63,45 +77,31 @@
       ]
     },
     {
-      "id": "hatta-winter-weekday-escape-dec28",
-      "status": "happening",
-      "expiresAfter": "2027-01-03",
-      "category": "Seasonal Excursion",
-      "dateWindow": "Monday Weekday Hours • 16:00–23:00",
-      "title": "Hatta Winter & 11th Honey Festival — Hatta, Dubai",
-      "summary": "Quieter weekday mountain escape featuring 70+ beekeepers at the 11th Hatta Honey Festival (through 2 Jan), Hatta Cultural Nights (16:00–22:00), Leem Lake light/drone shows (Mon–Thu 16:00–22:00), and DSF X Hatta Wadi Hub (Mon–Thu 17:00–23:00); free entry.",
-      "chips": [
-        "Hatta, Hajar Mountains",
-        "Today • 16:00–23:00",
-        "Free Entry"
-      ]
-    },
-    {
-      "id": "avlu-east-palm-views-opening-dec28",
+      "id": "lpm-sur-mer-jumeirah-beach-hotel-dec29",
       "status": "new",
       "expiresAfter": "2027-01-31",
       "category": "New Luxury Dining",
-      "dateWindow": "Newly Opened • Yacht-Dock Waterfront",
-      "title": "AVLU — East Palm Views, Palm Jumeirah",
-      "summary": "Abu Dhabi's celebrated Aegean-Turkish dining concept has newly opened on Palm Jumeirah overlooking the yacht docks, serving meyhane sharing plates, grilled Greek octopus, salt-baked wild sea bass, and metre-long flatbreads.",
+      "dateWindow": "Newly Opened • Beachfront French Riviera",
+      "title": "LPM-sur-MER — Jumeirah Beach Hotel, Umm Suqeim",
+      "summary": "La Petite Maison's first-ever beachfront restaurant concept in Dubai has newly opened at Jumeirah Beach Hotel, pairing signature Côte d'Azur sharing plates with direct Arabian Gulf and Burj Al Arab views.",
       "chips": [
-        "East Palm Views, Palm Jumeirah",
-        "Newly Opened • Dec 2026",
-        "Aegean-Turkish"
+        "Jumeirah Beach Hotel",
+        "Newly Opened • Beachfront",
+        "French Riviera"
       ]
     },
     {
-      "id": "kvartetnik-kvartet-i-dwtc-dec29",
+      "id": "time-out-market-final-slope-nye-dec31",
       "status": "upcoming",
-      "expiresAfter": "2026-12-29",
-      "category": "Live Comedy",
-      "dateWindow": "Tomorrow • Tue 29 Dec • 18:00 GST",
-      "title": "Kvartetnik by Kvartet I — Sheikh Rashid Hall, DWTC",
-      "summary": "Moscow's renowned comedy quartet brings an unscripted Russian-language evening of live humour and storytelling to Dubai World Trade Centre tomorrow night (Tuesday, 29 December) at 18:00 GST; tickets from AED 250 via Platinumlist.",
+      "expiresAfter": "2026-12-31",
+      "category": "NYE 2027 Gala",
+      "dateWindow": "Thu 31 Dec • Doors 18:30 • Show 20:00",
+      "title": "THE FINAL SLOPE | New Year's Eve — Time Out Market Dubai",
+      "summary": "Alpine-themed NYE countdown at Souk Al Bahar overlooking Burj Khalifa and Dubai Fountain; doors 18:30, show 20:00 GST, tickets from AED 1,000 (50% loaded as food and drink credit; Gold tier adds direct Burj Khalifa terrace access; under-5s free).",
       "chips": [
-        "Sheikh Rashid Hall, DWTC",
-        "Tomorrow • 18:00 GST",
-        "From AED 250 • Russian"
+        "Souk Al Bahar, Downtown",
+        "Thu 31 Dec • Doors 18:30",
+        "From AED 1,000"
       ]
     }
   ]
