@@ -2,8 +2,57 @@
   "meta": {
     "dateDisplay": "Wednesday, 30 December 2026",
     "dayOfWeek": "Wednesday",
-    "statusPill": "Live Pre-NYE Highlights • Updated 15:14 GST",
-    "ttlSeconds": 86400
+    "dubaiDateIso": "2026-12-30",
+    "updatedAt": "2026-12-30T11:17:35.921Z",
+    "statusPill": "Live Wednesday Highlights • Updated 15:17 GST",
+    "ttlSeconds": 86400,
+    "syncHealth": {
+      "syncedAt": "2026-12-30T11:17:35.921Z",
+      "dubaiDateIso": "2026-12-30",
+      "sourcesOk": 5,
+      "sourcesTotal": 5,
+      "degradedSources": [],
+      "totalCandidates": 4,
+      "itemsWritten": 7,
+      "durationMs": 1278,
+      "sourceDetails": [
+        {
+          "name": "What's On Dubai",
+          "url": "https://whatson.ae/feed/",
+          "ok": true,
+          "items": 1,
+          "durationMs": 399
+        },
+        {
+          "name": "Secret Dubai",
+          "url": "https://secretdubai.co/feed/",
+          "ok": true,
+          "items": 0,
+          "durationMs": 695
+        },
+        {
+          "name": "Emirates Woman",
+          "url": "https://emirateswoman.com/feed/",
+          "ok": true,
+          "items": 1,
+          "durationMs": 370
+        },
+        {
+          "name": "Esquire Middle East",
+          "url": "https://www.esquireme.com/feed",
+          "ok": true,
+          "items": 0,
+          "durationMs": 321
+        },
+        {
+          "name": "Harper's Bazaar Arabia",
+          "url": "https://www.harpersbazaararabia.com/feed",
+          "ok": true,
+          "items": 2,
+          "durationMs": 1212
+        }
+      ]
+    }
   },
   "items": [
     {
@@ -63,45 +112,45 @@
       ]
     },
     {
-      "id": "six-senses-roka-the-palm-opening-dec30",
+      "id": "all-the-live-entertainment-to-look-forward-to-in-dubai-t",
       "status": "new",
-      "expiresAfter": "2027-01-31",
-      "category": "New Luxury Resort",
-      "dateWindow": "Newly Opened • West Crescent, Palm Jumeirah",
-      "title": "Six Senses The Palm & ROKA The Palm — Palm Jumeirah",
-      "summary": "Six Senses' debut UAE wellness resort (61 suites and a 5,500 sqm spa and longevity clinic) is now open on the West Crescent alongside rooftop robatayaki flagship ROKA The Palm.",
+      "expiresAfter": "2027-01-06",
+      "category": "Festive Season",
+      "dateWindow": "Now Open in Dubai",
+      "title": "All the live entertainment to look forward to in Dubai this January",
+      "summary": "New year, new diary, new plans From big-name concerts and comedy gigs to cultural experiences, there’s plenty to look forward to this January 2027. Location: Dubai Opera, Downtown Dubai.",
       "chips": [
-        "West Crescent, Palm Jumeirah",
-        "Newly Opened • Luxury",
-        "Wellness & Robatayaki"
+        "Dubai Opera, Downtown Dubai",
+        "Festive Season",
+        "Now Open"
       ]
     },
     {
-      "id": "katy-perry-nye-gala-atlantis-dec31",
-      "status": "upcoming",
-      "expiresAfter": "2026-12-31",
-      "category": "NYE 2027 Headline Gala",
-      "dateWindow": "Tomorrow • Thu 31 Dec • From 19:00 GST",
-      "title": "New Year's Eve Gala Featuring Katy Perry — Atlantis, The Palm",
-      "summary": "Dubai's headline NYE 2027 gala tomorrow night features Katy Perry with a 30-piece live band, open-air luxury gala dinner, Champagne, and midnight Palm fireworks from 19:00 GST; tickets from AED 6,500.",
+      "id": "a-slower-pace-of-life-at-caravan-hatta-by-our-habitas-du",
+      "status": "new",
+      "expiresAfter": "2027-01-06",
+      "category": "Lifestyle & Dining",
+      "dateWindow": "Now Open in Dubai",
+      "title": "A slower pace of life at Caravan Hatta by Our Habitas, Dubai",
+      "summary": "There is something about being surrounded by mountains that makes the pace of everyday life feel less urgent. Location: Hatta, Dubai.",
       "chips": [
-        "Atlantis, The Palm",
-        "Tomorrow • From 19:00",
-        "From AED 6,500"
+        "Hatta, Dubai",
+        "Lifestyle & Dining",
+        "Now Open"
       ]
     },
     {
-      "id": "sonny-fodera-bohemia-nye-five-palm-dec31",
-      "status": "upcoming",
-      "expiresAfter": "2026-12-31",
-      "category": "NYE 2027 Beachfront",
-      "dateWindow": "Tomorrow • Thu 31 Dec • From 19:00 GST",
-      "title": "Sonny Fodera at Bohemia | NYE Special Edition — FIVE Palm Jumeirah",
-      "summary": "Open-air beachfront house music countdown tomorrow night on Palm Jumeirah with midnight Marina and Palm fireworks from 19:00 GST; dance-floor tickets from AED 260 via Platinumlist.",
+      "id": "mirabelle-encore-the-french-bistro-dubai-loves-is-back-j",
+      "status": "new",
+      "expiresAfter": "2027-01-06",
+      "category": "Fine Dining",
+      "dateWindow": "Now Open in Dubai",
+      "title": "Mirabelle, Encore: The French Bistro Dubai Loves Is Back — Jumeirah",
+      "summary": "Reopened and reimagined, Jumeirah Marsa Al Arab's waterside bistro has a new menu and all the old charm.",
       "chips": [
-        "Bohemia, FIVE Palm Jumeirah",
-        "Tomorrow • From 19:00",
-        "From AED 260"
+        "Jumeirah",
+        "Fine Dining",
+        "Now Open"
       ]
     }
   ]
