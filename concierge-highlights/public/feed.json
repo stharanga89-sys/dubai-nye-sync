@@ -2,8 +2,57 @@
   "meta": {
     "dateDisplay": "Thursday, 31 December 2026",
     "dayOfWeek": "Thursday",
-    "statusPill": "Live NYE Highlights • Updated 09:48 GST",
-    "ttlSeconds": 86400
+    "dubaiDateIso": "2026-12-31",
+    "updatedAt": "2026-12-31T10:05:27.232Z",
+    "statusPill": "Live Thursday Highlights • Updated 14:05 GST",
+    "ttlSeconds": 86400,
+    "syncHealth": {
+      "syncedAt": "2026-12-31T10:05:27.232Z",
+      "dubaiDateIso": "2026-12-31",
+      "sourcesOk": 5,
+      "sourcesTotal": 5,
+      "degradedSources": [],
+      "totalCandidates": 2,
+      "itemsWritten": 6,
+      "durationMs": 2117,
+      "sourceDetails": [
+        {
+          "name": "What's On Dubai",
+          "url": "https://whatson.ae/feed/",
+          "ok": true,
+          "items": 0,
+          "durationMs": 2112
+        },
+        {
+          "name": "Secret Dubai",
+          "url": "https://secretdubai.co/feed/",
+          "ok": true,
+          "items": 0,
+          "durationMs": 429
+        },
+        {
+          "name": "Emirates Woman",
+          "url": "https://emirateswoman.com/feed/",
+          "ok": true,
+          "items": 0,
+          "durationMs": 256
+        },
+        {
+          "name": "Esquire Middle East",
+          "url": "https://www.esquireme.com/feed",
+          "ok": true,
+          "items": 0,
+          "durationMs": 755
+        },
+        {
+          "name": "Harper's Bazaar Arabia",
+          "url": "https://www.harpersbazaararabia.com/feed",
+          "ok": true,
+          "items": 2,
+          "durationMs": 187
+        }
+      ]
+    }
   },
   "items": [
     {
@@ -63,45 +112,31 @@
       ]
     },
     {
-      "id": "winter-city-kids-countdown-expo-city-dec31",
-      "status": "happening",
-      "expiresAfter": "2026-12-31",
-      "category": "Final Day",
-      "dateWindow": "Final Night • 16:00–22:00 • Kids Countdown 21:00",
-      "title": "Winter City & Disney+ Final Night (9 PM Kids Countdown) — Expo City Dubai",
-      "summary": "Final evening of Winter City under the Al Wasl Dome featuring a 21:00 children's confetti countdown with live kids DJ (no fireworks, closes 22:00); today's NYE entry is AED 100 per person (ages 3 and under free).",
-      "chips": [
-        "Al Wasl Plaza, Expo City",
-        "Final Night • 16:00–22:00",
-        "AED 100 (Under 3s Free)"
-      ]
-    },
-    {
-      "id": "roka-the-palm-six-senses-opening-dec31",
+      "id": "mirabelle-encore-the-french-bistro-dubai-loves-is-back-j",
       "status": "new",
       "expiresAfter": "2027-01-07",
-      "category": "New Luxury Dining",
-      "dateWindow": "Newly Opened • West Crescent",
-      "title": "ROKA The Palm at Six Senses — Palm Jumeirah",
-      "summary": "ROKA's new Palm Jumeirah waterfront outpost inside Six Senses The Palm debuts exclusive robatayaki dishes including king crab tempura and whole grilled lobster alongside panoramic Gulf views; reservations essential.",
+      "category": "Fine Dining",
+      "dateWindow": "Now Open in Dubai",
+      "title": "Mirabelle, Encore: The French Bistro Dubai Loves Is Back — Jumeirah",
+      "summary": "Reopened and reimagined, Jumeirah Marsa Al Arab's waterside bistro has a new menu and all the old charm.",
       "chips": [
-        "Six Senses The Palm",
-        "Newly Opened",
-        "Japanese Robatayaki"
+        "Jumeirah",
+        "Fine Dining",
+        "Now Open"
       ]
     },
     {
-      "id": "michael-mcintyre-dubai-opera-jan05",
+      "id": "exclusive-inside-the-carlyle-s-glamorous-history-as-the-",
       "status": "upcoming",
-      "expiresAfter": "2027-01-05",
-      "category": "Live Comedy",
-      "dateWindow": "Tue 5 Jan 2027 • 21:30 GST",
-      "title": "Michael McIntyre Live — Dubai Opera",
-      "summary": "Acclaimed British stand-up comedian Michael McIntyre brings his world tour to Downtown Dubai's flagship theatre for a New Year headline performance; showtime 21:30 GST, tickets from AED 395.",
+      "expiresAfter": "2027-01-07",
+      "category": "Luxury Hospitality",
+      "dateWindow": "Upcoming in Dubai",
+      "title": "Exclusive: Inside The Carlyle’s Glamorous History As The Hotel Heads To Dubai",
+      "summary": "With a guest list that reads like a who’s who of the past century, the legendary Manhattan address is set to open its doors in DIFC in 2029.",
       "chips": [
-        "Dubai Opera, Downtown",
-        "Tue 5 Jan • 21:30",
-        "From AED 395"
+        "DIFC",
+        "Luxury Hospitality",
+        "Upcoming"
       ]
     }
   ]
