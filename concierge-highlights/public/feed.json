@@ -1,116 +1,60 @@
 {
   "meta": {
-    "dateDisplay": "Thursday, 31 December 2026",
-    "dayOfWeek": "Thursday",
-    "dubaiDateIso": "2026-12-31",
-    "updatedAt": "2026-12-31T10:05:27.232Z",
-    "statusPill": "Live Thursday Highlights • Updated 14:05 GST",
+    "dateDisplay": "Friday, 1 January 2027",
+    "dayOfWeek": "Friday",
+    "dubaiDateIso": "2027-01-01",
+    "updatedAt": "2027-01-01T10:36:19.250Z",
+    "statusPill": "Live Friday Highlights • Updated 14:36 GST",
     "ttlSeconds": 86400,
     "syncHealth": {
-      "syncedAt": "2026-12-31T10:05:27.232Z",
-      "dubaiDateIso": "2026-12-31",
+      "syncedAt": "2027-01-01T10:36:19.250Z",
+      "dubaiDateIso": "2027-01-01",
       "sourcesOk": 5,
       "sourcesTotal": 5,
       "degradedSources": [],
-      "totalCandidates": 2,
-      "itemsWritten": 6,
-      "durationMs": 2117,
+      "totalCandidates": 3,
+      "itemsWritten": 3,
+      "durationMs": 1028,
       "sourceDetails": [
         {
           "name": "What's On Dubai",
           "url": "https://whatson.ae/feed/",
           "ok": true,
-          "items": 0,
-          "durationMs": 2112
+          "items": 1,
+          "durationMs": 249
         },
         {
           "name": "Secret Dubai",
           "url": "https://secretdubai.co/feed/",
           "ok": true,
           "items": 0,
-          "durationMs": 429
+          "durationMs": 571
         },
         {
           "name": "Emirates Woman",
           "url": "https://emirateswoman.com/feed/",
           "ok": true,
           "items": 0,
-          "durationMs": 256
+          "durationMs": 259
         },
         {
           "name": "Esquire Middle East",
           "url": "https://www.esquireme.com/feed",
           "ok": true,
           "items": 0,
-          "durationMs": 755
+          "durationMs": 186
         },
         {
           "name": "Harper's Bazaar Arabia",
           "url": "https://www.harpersbazaararabia.com/feed",
           "ok": true,
           "items": 2,
-          "durationMs": 187
+          "durationMs": 980
         }
       ]
     }
   },
   "items": [
-    {
-      "id": "emaar-nye-2027-burj-khalifa-dec31",
-      "status": "happening",
-      "expiresAfter": "2026-12-31",
-      "category": "NYE Spectacle",
-      "dateWindow": "Tonight • Show 23:25 • Fireworks 00:00",
-      "title": "Emaar NYE 2027 — Burj Khalifa & Dubai Fountain",
-      "summary": "Cirque du Soleil performs on the Dubai Fountain lake at 23:25 GST ahead of the 23:59 Burj Khalifa facade countdown and midnight fireworks, drone, and light show; free public viewing zones open across Downtown Dubai (ticketed Burj Park sold out).",
-      "chips": [
-        "Downtown Dubai",
-        "Tonight • 23:25–00:35",
-        "Free Public Viewing"
-      ]
-    },
-    {
-      "id": "katy-perry-nye-gala-atlantis-dec31",
-      "status": "happening",
-      "expiresAfter": "2026-12-31",
-      "category": "NYE Gala",
-      "dateWindow": "Tonight • Doors 19:00 • Midnight Fireworks",
-      "title": "New Year's Eve Gala Dinner Featuring Katy Perry — Atlantis, The Palm",
-      "summary": "Black-tie open-air gala dinner beneath the stars headlined by Katy Perry with Champagne, live culinary stations, and four Palm fireworks displays; Premium Seating from AED 8,500 adults / AED 6,500 kids (4–13), ages 0–3 complimentary.",
-      "chips": [
-        "Atlantis, The Palm",
-        "Tonight • From 19:00",
-        "From AED 8,500 / 6,500"
-      ]
-    },
-    {
-      "id": "global-village-nye-seven-countdowns-dec31",
-      "status": "happening",
-      "expiresAfter": "2026-12-31",
-      "category": "Family Spectacle",
-      "dateWindow": "Tonight • 7 Fireworks 20:00–01:00 • Open 16:00–02:00",
-      "title": "Global Village NYE: Seven Midnight Countdowns — Global Village",
-      "summary": "Seven international midnight countdowns with synchronized fireworks and drone shows from 20:00 (Philippines) through 00:00 (UAE) and 01:00 (Turkey) plus Main Stage DJ; extended NYE hours 16:00–02:00, entry AED 30 (under 3s free).",
-      "chips": [
-        "Global Village, E311",
-        "Tonight • 16:00–02:00",
-        "AED 30 (Under 3s Free)"
-      ]
-    },
-    {
-      "id": "argy-neworld-nye-ushuaia-dubai-harbour-dec31",
-      "status": "happening",
-      "expiresAfter": "2026-12-31",
-      "category": "NYE Nightlife",
-      "dateWindow": "Tonight • Doors 19:00 • 21+ Only",
-      "title": "Argy Presents NEWORLD (NYE) — Ushuaïa Dubai Harbour Experience",
-      "summary": "Open-air melodic techno audiovisual countdown to 2027 by Argy alongside Chloé Caillet, Hardt Antoine, and Solance overlooking Dubai Harbour; doors 19:00 GST, 21+ with original ID/passport, tickets from AED 400.",
-      "chips": [
-        "Ushuaïa Dubai Harbour",
-        "Tonight • Doors 19:00",
-        "From AED 400 • 21+"
-      ]
-    },
     {
       "id": "mirabelle-encore-the-french-bistro-dubai-loves-is-back-j",
       "status": "new",
@@ -126,9 +70,23 @@
       ]
     },
     {
+      "id": "happy-new-year-watch-burj-khalifa-welcome-2027-with-spec",
+      "status": "new",
+      "expiresAfter": "2027-01-08",
+      "category": "Festive Season",
+      "dateWindow": "Now Open in Dubai",
+      "title": "Happy New Year: Watch Burj Khalifa welcome 2027 with spectacular fireworks",
+      "summary": "Dubai has officially welcomed 2027, and the celebrations did not disappoint. Location: Downtown Dubai.",
+      "chips": [
+        "Downtown Dubai",
+        "Festive Season",
+        "Now Open"
+      ]
+    },
+    {
       "id": "exclusive-inside-the-carlyle-s-glamorous-history-as-the-",
       "status": "upcoming",
-      "expiresAfter": "2027-01-07",
+      "expiresAfter": "2027-01-08",
       "category": "Luxury Hospitality",
       "dateWindow": "Upcoming in Dubai",
       "title": "Exclusive: Inside The Carlyle’s Glamorous History As The Hotel Heads To Dubai",
