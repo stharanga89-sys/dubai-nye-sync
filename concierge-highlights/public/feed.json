@@ -1,55 +1,55 @@
 {
   "meta": {
-    "dateDisplay": "Friday, 1 January 2027",
-    "dayOfWeek": "Friday",
-    "dubaiDateIso": "2027-01-01",
-    "updatedAt": "2027-01-01T10:36:19.250Z",
-    "statusPill": "Live Friday Highlights • Updated 14:36 GST",
+    "dateDisplay": "Saturday, 2 January 2027",
+    "dayOfWeek": "Saturday",
+    "dubaiDateIso": "2027-01-02",
+    "updatedAt": "2027-01-02T09:50:33.608Z",
+    "statusPill": "Live Saturday Highlights • Updated 13:50 GST",
     "ttlSeconds": 86400,
     "syncHealth": {
-      "syncedAt": "2027-01-01T10:36:19.250Z",
-      "dubaiDateIso": "2027-01-01",
+      "syncedAt": "2027-01-02T09:50:33.608Z",
+      "dubaiDateIso": "2027-01-02",
       "sourcesOk": 5,
       "sourcesTotal": 5,
       "degradedSources": [],
-      "totalCandidates": 3,
-      "itemsWritten": 3,
-      "durationMs": 1028,
+      "totalCandidates": 2,
+      "itemsWritten": 2,
+      "durationMs": 831,
       "sourceDetails": [
         {
           "name": "What's On Dubai",
           "url": "https://whatson.ae/feed/",
           "ok": true,
           "items": 1,
-          "durationMs": 249
+          "durationMs": 271
         },
         {
           "name": "Secret Dubai",
           "url": "https://secretdubai.co/feed/",
           "ok": true,
           "items": 0,
-          "durationMs": 571
+          "durationMs": 412
         },
         {
           "name": "Emirates Woman",
           "url": "https://emirateswoman.com/feed/",
           "ok": true,
           "items": 0,
-          "durationMs": 259
+          "durationMs": 282
         },
         {
           "name": "Esquire Middle East",
           "url": "https://www.esquireme.com/feed",
           "ok": true,
           "items": 0,
-          "durationMs": 186
+          "durationMs": 780
         },
         {
           "name": "Harper's Bazaar Arabia",
           "url": "https://www.harpersbazaararabia.com/feed",
           "ok": true,
-          "items": 2,
-          "durationMs": 980
+          "items": 1,
+          "durationMs": 228
         }
       ]
     }
@@ -81,20 +81,6 @@
         "Downtown Dubai",
         "Festive Season",
         "Now Open"
-      ]
-    },
-    {
-      "id": "exclusive-inside-the-carlyle-s-glamorous-history-as-the-",
-      "status": "upcoming",
-      "expiresAfter": "2027-01-08",
-      "category": "Luxury Hospitality",
-      "dateWindow": "Upcoming in Dubai",
-      "title": "Exclusive: Inside The Carlyle’s Glamorous History As The Hotel Heads To Dubai",
-      "summary": "With a guest list that reads like a who’s who of the past century, the legendary Manhattan address is set to open its doors in DIFC in 2029.",
-      "chips": [
-        "DIFC",
-        "Luxury Hospitality",
-        "Upcoming"
       ]
     }
   ]
